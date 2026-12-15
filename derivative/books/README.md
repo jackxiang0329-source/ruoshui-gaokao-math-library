@@ -1,6 +1,6 @@
 # 高考数学教辅书目（导数及其他专题）
 
-参照[复变函数仓库](https://github.com/jackxiang0329-source/ruoshui-complex-analysis)：每书独立目录、source.md 与唯一 main.tex，最多六个 TeX 文件，不按单题拆文件。
+参照[复变函数仓库](https://github.com/jackxiang0329-source/ruoshui-academic-library/tree/main/mathematics/complex-analysis)：每书独立目录、source.md 与唯一 main.tex，最多六个 TeX 文件，不按单题拆文件。
 
 | 书籍 | 源行 | 目录 |
 |---|---:|---|
