@@ -2,7 +2,7 @@
 
 [统一目录与命名规范](docs/library-layout-standard.md)
 
-**主要入口** · [历年试卷](papers/) · [卷目与命名](catalog/README.md) · [专题索引](topics/INDEX.md)
+**主要入口** · [统一检索目录](catalog/README.md) · [历年试卷](papers/) · [专题索引](topics/INDEX.md)
 
 **主分支用于查找、下载和重新编译已发布资料；历史导入文件不在这里重复堆放。**
 
@@ -26,7 +26,13 @@
 
 ## 按内容检索
 
-[775 份真题按年份查找](catalog/YEAR_INDEX.md) · [专题分类](catalog/TOPICS.md) · [导数逐题索引](index/DERIVATIVE_PROBLEMS_2010_2026.md) · [逐题 JSON](index/derivative-problems-2010-2026.json) · [逐题 CSV](index/derivative-problems-2010-2026.csv) · [重复题复核](catalog/QUESTION_DEDUP.md) · [文件来源与 SHA](catalog/normalized_files.csv) · [命名规则](catalog/NAMING.md)。
+| 目录 | 唯一职责与入口 |
+| --- | --- |
+| [catalog/](catalog/README.md) | 文档级索引、年份与专题分类、原路径与 SHA、去重及命名规则；以该目录为统一人工检索入口。 |
+| [index/](index/) | 题目级索引：[导数逐题索引](index/DERIVATIVE_PROBLEMS_2010_2026.md)、[JSON](index/derivative-problems-2010-2026.json)、[CSV](index/derivative-problems-2010-2026.csv)、[重复审计数据](index/duplicate-audit.json)。 |
+| [metadata/](metadata/) | 数学审核及溯源：[质量发现](metadata/quality-findings.json)、[审核来源](metadata/review-provenance.json)、[题源说明](metadata/source-attribution.md)。 |
+
+三类目录数据粒度不同，不复制相同索引；既有自动生成路径保留，避免破坏脚本及链接。
 
 ## 文件怎么放
 
