@@ -1,0 +1,53 @@
+name: 圆锥曲线千题双版本编译
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'conic/advanced-1000/**/*.tex'
+      - 'conic/advanced-1000/build.py'
+      - 'conic/advanced-1000/organize.py'
+      - 'conic/advanced-1000/classification/**'
+      - '.github/workflows/conic-advanced-1000.yml'
+      - 'derivative/advanced-1000/elegantbook.cls'
+      - 'derivative/advanced-1000/book-style.tex'
+permissions:
+  contents: write
+concurrency:
+  group: conic-advanced-1000-build
+  cancel-in-progress: true
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: 检查千题专题顺序及原题完整性
+        run: python3 conic/advanced-1000/build.py --preflight-only
+      - name: 安装 XeLaTeX 与中文字体
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y texlive-xetex texlive-lang-chinese texlive-latex-extra texlive-fonts-recommended texlive-fonts-extra texlive-science texlive-bibtex-extra biber poppler-utils
+      - name: 构建双版本并校验
+        run: python3 conic/advanced-1000/build.py
+      - name: 保存编译结果与失败日志
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: conic-advanced-1000
+          path: conic/advanced-1000/dist/
+          if-no-files-found: warn
+      - name: 提交已通过编译检查的 PDF 和报告
+        if: github.ref == 'refs/heads/main'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f conic/advanced-1000/dist/conic-1000-questions.pdf conic/advanced-1000/dist/conic-1000-solutions.pdf conic/advanced-1000/dist/build-report.json
+          git diff --cached --quiet && exit 0
+          git fetch origin main
+          if ! git diff --quiet "$GITHUB_SHA" origin/main -- conic/advanced-1000/batches conic/advanced-1000/main.tex conic/advanced-1000/preface.tex conic/advanced-1000/build.py conic/advanced-1000/organize.py conic/advanced-1000/classification derivative/advanced-1000/elegantbook.cls derivative/advanced-1000/book-style.tex; then
+            echo "源码已更新；只保留本次构建归档，不覆盖新源码对应 PDF"
+            exit 0
+          fi
+          git commit -m "更新圆锥曲线千题双版本编译产物"
+          git rebase origin/main
+          git push origin HEAD:main
