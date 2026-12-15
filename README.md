@@ -1,5 +1,7 @@
 # 三千弱水 · 高考数学题库
 
+[统一目录与命名规范](docs/library-layout-standard.md)
+
 **主要入口** · [历年试卷](papers/) · [卷目与命名](catalog/README.md) · [专题索引](topics/INDEX.md)
 
 **主分支用于查找、下载和重新编译已发布资料；历史导入文件不在这里重复堆放。**
