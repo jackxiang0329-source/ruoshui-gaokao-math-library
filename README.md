@@ -8,11 +8,20 @@
 
 ## 直接进入
 
+### 历年试卷与专题
+
 - **[历年高考真题 PDF](papers/)**：775 份，按 1950s—2020s 共 8 个年代目录归档；文件名写明年份、卷别、科类。
 - **[专题 TeX/PDF](topics/INDEX.md)**：143 对同主文件名的源码和 PDF，按学科/用途分类；2024 新高考排版工程保留图形依赖。
+
+### 压轴专项与教辅
+
 - **[高中数学导数压轴1000题（ElegantBook，1000题）](derivative/advanced-1000/main.tex)**：15章58节，1000题及1000份解析；连续交叉终审已复阅全部1000题；第109轮全书相似筛查78组候选、1000条题源记录一致（深层同构核查、正式双版编译及出版终验尚未放行）。前言、统一中文样式已并入主稿，历史审校与小问复核已合并至[综合终验报告](derivative/advanced-1000/FINAL_REVIEW.md)，结构化[题源审计表](derivative/advanced-1000/source-audit.tsv)保留原始来源并同步最新版字段。741道显式一级多问题解编号一致（源码检查）。[正式构建脚本](derivative/advanced-1000/build.py)；正式全书双版编译与逐页验收尚未完成。
+- **[高中数学圆锥曲线压轴1000题](conic/advanced-1000/README.md)**：十章、40个题型分节，1000题及解析；实际编审与构建状态以子项目说明为准。
 - **[已审核导数题解答](derivative/reviewed/)**：13 份证明汇成 1 个 TeX 编译入口。
 - **[高考数学教辅书目](derivative/books/)**：原有5010页资料及新增强基综评上、下册审校入口（旧卷已补齐）；[重构进度](derivative/books/PROGRESS.md)。
+
+### 试卷精排
+
 - **[上世纪旧卷 LaTeX 精排（1952—1999）](typeset/README.md)**：只对老试卷建立排版候选，原始 PDF 不动；2025、2026 年保留原版排版。
 
 ## 按内容检索
@@ -24,6 +33,8 @@
 ```text
 papers/                 真题 PDF（8 个年代目录）
 topics/                 专题 TeX + 对应 PDF
+conic/advanced-1000/    圆锥曲线压轴专题工程
+derivative/advanced-1000/ 导数压轴专题工程
 derivative/reviewed/     已审核数学证明合订
 derivative/books/        二十四份数学教辅与强基综评审校稿
 catalog/                 可检索目录、去重与原路径映射
