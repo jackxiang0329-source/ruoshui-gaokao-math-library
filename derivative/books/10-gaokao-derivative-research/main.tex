@@ -1,0 +1,36 @@
+\documentclass[UTF8,11pt,openany,fontset=fandol]{ctexbook}
+\usepackage[a4paper,margin=25mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{microtype}
+\usepackage[colorlinks=true,linkcolor=black]{hyperref}
+\allowdisplaybreaks[2]
+\title{高考导数解题研究\\\large 审校重构稿（未完）}
+\author{呆哥、钟铭伟（原文署名）}
+\date{}
+\begin{document}
+\maketitle
+\tableofcontents
+\chapter{函数零点问题}
+% 原分卷1--200，第118--224行。原图暂未核验。
+\section{函数极限与零点}
+连续函数在闭区间端点异号时，至少存在一个内点零点；若函数在该区间严格单调，则至多有一个零点。连续性不能省略；端点极限为零也不意味着端点在定义域内或存在零点。
+\paragraph{原例} $f(x)=(x+1)e^x$。因 $e^x>0$，唯一零点为 $-1$。另有 $f'(x)=(x+2)e^x$，故在 $(-\infty,-2)$ 递减，在 $(-2,\infty)$ 递增，极小值为 $-e^{-2}$。当 $x\to-\infty$ 时 $f(x)\to0$ 且从负侧趋近。这与唯一零点结论一致。
+\section{洛必达法则（拓展）}
+在单侧去心邻域内，设 $f,g$ 可导，$g'\ne0$，且商属于 $0/0$ 或 $\infty/\infty$ 未定型。若 $f'/g'$ 的极限存在（可为带符号的无穷大），则原商具有同一极限。反复求导须逐次重新检查条件；并不保证有限次求导后消除未定型。
+\paragraph{原例} 当 $x\to+\infty$，$\ln x/x\to0$，因为导数之比为 $1/x$；$e^x/x\to+\infty$，因为导数之比为 $e^x$。
+\paragraph{勘误} $\lim_{x\to0}(x+1)/(x+2)=1/2$，不适用洛必达。$\lim_{x\to0^+}(x+1)/x=+\infty$，而左极限为 $-\infty$，故双侧极限不存在。不能把 $1/0$ 当作数值。
+\section{麦克劳林展开（拓展）}
+在各自收敛域内，
+\begin{align*}
+ e^x&=\sum_{k=0}^{\infty}\frac{x^k}{k!},&
+ \ln(1+x)&=\sum_{k=1}^{\infty}\frac{(-1)^{k+1}x^k}{k}\quad(|x|<1),\\
+ \sin x&=\sum_{k=0}^{\infty}\frac{(-1)^kx^{2k+1}}{(2k+1)!},&
+ \cos x&=\sum_{k=0}^{\infty}\frac{(-1)^kx^{2k}}{(2k)!}.
+\end{align*}
+对实数 $a$，$(1+x)^a=\sum_{k\ge0}\binom ak x^k$（$|x|<1$），其中 $\binom a0=1$，$\binom ak=a(a-1)\cdots(a-k+1)/k!$。原文二项式系数下标需修正；几何级数展开要求 $|ax|<1$。
+\paragraph{原例} $e^x-1-x=x^2/2+O(x^3)$，$\ln(1+x)=x+O(x^2)$，因此
+\[
+ \lim_{x\to0}\frac{(e^x-1-x)\ln(1+x)}{x^3}=\frac12.
+\]
+余项相乘后为 $O(x^4)$，除以 $x^3$ 后趋于0；不能仅以两个函数极限相等为由替换未定型中的因子。
+\end{document}

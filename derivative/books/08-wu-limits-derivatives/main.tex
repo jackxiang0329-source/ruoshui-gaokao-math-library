@@ -1,0 +1,29 @@
+\documentclass[UTF8,11pt,openany,fontset=fandol]{ctexbook}
+\usepackage[a4paper,margin=25mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{microtype}
+\usepackage[colorlinks=true,linkcolor=black]{hyperref}
+\allowdisplaybreaks[2]
+\title{点击金牌专题：高中数学·极限与导数\\\large 审校重构稿（未完）}
+\author{原书：武秀琴主编}
+\date{}
+\begin{document}
+\maketitle
+\tableofcontents
+\chapter{概率与统计}
+% 原分卷401--600第107--175行；保持原书章节，不仅抽取导数。
+\section{离散型随机变量的分布列}
+随机变量的取值集有限或可数时为离散型。其概率质量满足 $p_k\ge0$、$\sum_kp_k=1$。不能仅凭可能取值落在实数区间，就断定其分布为连续型。
+\paragraph{例1} 2005张编号卡片抽一张，号码有限，故离散；首次命中次数取正整数，在假定最终命中概率为1时为离散型；抽三张号码和有限，亦为离散型。钢管外径误差在通常的连续测量模型下可建模为连续型，但连续性依赖分布假设，不是区间取值本身的必然结果。
+\paragraph{例2} 从1至5号球中不放回取3只，最大号码 $M$ 取3、4、5。等可能抽取时
+\[
+ P(M=k)=\frac{\binom{k-1}{2}}{\binom53},\quad k=3,4,5,
+\]
+概率依次为 $1/10,3/10,6/10$，总和为1。电话呼叫次数可为0，取值为非负整数（修正原解漏写0）。
+\paragraph{例3} 客流人数是非负整数型；降雨量、候车时间及单位面积产量在适当连续模型下可为连续型。候车时间可能包含0，最大等待时间的端点是否可取须由到站规则确定。不能从取值范围直接推出密度存在。
+\paragraph{例4} 从1至5取3个不同整数且每个三元子集等可能，最大值的分布列为
+\[
+ \begin{array}{c|ccc}M&3&4&5\\\hline P&1/10&3/10&6/10\end{array}.
+\]
+理由是固定最大值 $k$ 后从其下方 $k-1$ 个整数选2个。原图未核验，不确认图示选项编号。
+\end{document}

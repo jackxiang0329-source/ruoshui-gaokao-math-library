@@ -1,0 +1,32 @@
+\documentclass[UTF8,11pt,openany,fontset=fandol]{ctexbook}
+\usepackage[a4paper,margin=25mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{microtype}
+\usepackage[colorlinks=true,linkcolor=black]{hyperref}
+\allowdisplaybreaks[2]
+\title{数列与导数教辅（暂名）\\\large 审校重构稿（未完）}
+\author{书名页、作者待核}
+\date{}
+\begin{document}
+\maketitle
+\tableofcontents
+\part{等差数列与等比数列}
+\chapter{数列的概念与函数性质}
+% 原分卷201--400，第2361--2439行。
+\section{数列是一种函数}
+数列是定义在正整数集或有限初始段上的函数，按下标排列。项可重复，不具有集合元素的互异性。有限多个数值不能唯一确定无限数列的通项。
+\subsection{正方形数与三角形数}
+\paragraph{典例（按源文文字数据，图待核）} 正方形数为 $n^2$，第六项36；三角形数为
+\[
+ T_n=1+2+\cdots+n=\frac{n(n+1)}2,
+\]
+第六项21。将自然数序号与相应点数对应，得到定义在正整数集上的函数；其图像为离散点集。
+\paragraph{挑战1} 以刚出生的第一对兔子所在月份为第1个月，第3个月首次繁殖，且每月繁殖一对并全部成活，则 $a_1=a_2=1$，$a_n=a_{n-1}+a_{n-2}$（$n\ge3$）。逐月为 $1,1,2,3,5,8$，第6个月8对。若另以满月计时，则需重新约定月份，不能混用起点。
+\paragraph{挑战2} 对 $1,3,6,10,15,21,\ldots$，可取 $a_n=n(n+1)/2$，定义域为 $\mathbb N^*$，图像为 $(n,n(n+1)/2)$ 构成的离散点集。此式是符合已给规律的一个通项，不由有限前缀唯一确定。
+\subsection{图形数列}
+\paragraph{典例（条件性核验）} 源文给出的三组图形通项分别为 $5n-4,3n-2,n^2+2n$；原图未取得，不能确认图形递推关系。若着色块满足 $a_1=1$ 且 $a_{n+1}=8a_n+1$，则
+\[
+ a_{n+1}+\frac17=8\left(a_n+\frac17\right),\qquad a_n=\frac{8^n-1}{7}.
+\]
+前五项为 $1,9,73,585,4681$。该代数推导已核验，递推的几何依据待原图核实。
+\end{document}

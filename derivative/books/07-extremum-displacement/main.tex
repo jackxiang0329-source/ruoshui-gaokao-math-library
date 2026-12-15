@@ -1,0 +1,34 @@
+\documentclass[UTF8,11pt,openany,fontset=fandol]{ctexbook}
+\usepackage[a4paper,margin=25mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{microtype}
+\usepackage[colorlinks=true,linkcolor=black]{hyperref}
+\allowdisplaybreaks[2]
+\title{导数压轴大题：极值点偏移问题（5.9专题）\\\large 审校重构稿（未完）}
+\author{原书：作者待核}
+\date{}
+\begin{document}
+\maketitle
+\tableofcontents
+\chapter{基础知识}
+% 原分卷201--400第5770--5824行。
+\section{极值点偏移与对称比较}
+设 $f$ 在极大值点 $a$ 左侧严格递增、右侧严格递减，并有 $x_1<a<x_2$ 及 $f(x_1)=f(x_2)$。若反射点 $2a-x_1$ 属于右侧定义域，则
+\[
+ f(x_1)>f(2a-x_1)
+ \Longleftrightarrow x_2<2a-x_1
+ \Longleftrightarrow x_1+x_2<2a.
+\]
+若函数右侧严格递增（极小值情形），比较方向反转。没有单调性及反射点定义域条件时，不得直接套用此结论。
+\section{乘积型与对数平均}
+当 $0<x_1<a<x_2$，将右侧比较点替换为 $a^2/x_1$（须属于定义域），同理可以确定 $x_1x_2$ 与 $a^2$ 的大小。令 $u,v>0$ 且 $u\ne v$，则
+\[
+ \sqrt{uv}<\frac{u-v}{\ln u-\ln v}<\frac{u+v}{2}.
+\]
+证明：不妨设 $u>v$，令 $t=\tfrac12\ln(u/v)>0$，中项等于 $\sqrt{uv}\sinh(t)/t$，右项等于 $\sqrt{uv}\cosh(t)$。由 $\cosh t>1$ 得 $\sinh t>t$，又 $(t\cosh t-\sinh t)'=t\sinh t>0$，故 $\sinh t<t\cosh t$。两端均严格。
+\paragraph{原文模型核验} $g(x)=xe^{-x}$ 在正半轴于1取最大值。若 $0<x_1<1<x_2$ 且 $g(x_1)=g(x_2)$，取对数得 $\ln x_2-\ln x_1=x_2-x_1$，故对数平均为1。由上述严格不等式，
+\[
+ x_1+x_2>2,\qquad x_1x_2<1.
+\]
+这才给出极值点左偏结论，不能仅由单峰性推出。
+\end{document}

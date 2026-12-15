@@ -1,0 +1,253 @@
+# 专题分类合订目录
+
+只通过原文件名/路径进行初筛；不是对试卷内各题的数学审核。
+
+## calculus
+
+- [一模题目汇总.tex](https://github.com/jackxiang0329-source/ruoshui-gaokao-math-archive/blob/full-source-archive/mirror/first-round-review/chapters/%E5%AF%BC%E6%95%B0/%E4%B8%80%E6%A8%A1%E9%A2%98%E7%9B%AE%E6%B1%87%E6%80%BB.tex) · 未知年份 · first-round-review
+- [三角函数.tex](https://github.com/jackxiang0329-source/ruoshui-gaokao-math-archive/blob/full-source-archive/mirror/first-round-review/chapters/%E5%AF%BC%E6%95%B0/%E4%B8%89%E8%A7%92%E5%87%BD%E6%95%B0.tex) · 未知年份 · first-round-review
+- [不等式.tex](https://github.com/jackxiang0329-source/ruoshui-gaokao-math-archive/blob/full-source-archive/mirror/first-round-review/chapters/%E5%AF%BC%E6%95%B0/%E4%B8%8D%E7%AD%89%E5%BC%8F.tex) · 未知年份 · first-round-review
+- [二模题目汇总.tex](https://github.com/jackxiang0329-source/ruoshui-gaokao-math-archive/blob/full-source-archive/mirror/first-round-review/chapters/%E5%AF%BC%E6%95%B0/%E4%BA%8C%E6%A8%A1%E9%A2%98%E7%9B%AE%E6%B1%87%E6%80%BB.tex) · 未知年份 · first-round-review
+- [函数单调性.tex](https://github.com/jackxiang0329-source/ruoshui-gaokao-math-archive/blob/full-source-archive/mirror/first-round-review/chapters/%E5%AF%BC%E6%95%B0/%E5%87%BD%E6%95%B0%E5%8D%95%E8%B0%83%E6%80%A7.tex) · 未知年份 · first-round-review
+- [切线.tex](https://github.com/jackxiang0329-source/ruoshui-gaokao-math-archive/blob/full-source-archive/mirror/first-round-review/chapters/%E5%AF%BC%E6%95%B0/%E5%88%87%E7%BA%BF.tex) · 未知年份 · first-round-review
+- [初等函数性质.tex](https://github.com/jackxiang0329-source/ruoshui-gaokao-math-archive/blob/full-source-archive/mirror/first-round-review/chapters/%E5%AF%BC%E6%95%B0/%E5%88%9D%E7%AD%89%E5%87%BD%E6%95%B0%E6%80%A7%E8%B4%A8.tex) · 未知年份 · first-round-review
+- [期中题目汇总.tex](https://github.com/jackxiang0329-source/ruoshui-gaokao-math-archive/blob/full-source-archive/mirror/first-round-review/chapters/%E5%AF%BC%E6%95%B0/%E6%9C%9F%E4%B8%AD%E9%A2%98%E7%9B%AE%E6%B1%87%E6%80%BB.tex) · 未知年份 · first-round-review
+- [期末题目汇总.tex](https://github.com/jackxiang0329-source/ruoshui-gaokao-math-archive/blob/full-source-archive/mirror/first-round-review/chapters/%E5%AF%BC%E6%95%B0/%E6%9C%9F%E6%9C%AB%E9%A2%98%E7%9B%AE%E6%B1%87%E6%80%BB.tex) · 未知年份 · first-round-review
+- [等式.tex](https://github.com/jackxiang0329-source/ruoshui-gaokao-math-archive/blob/full-source-archive/mirror/first-round-review/chapters/%E5%AF%BC%E6%95%B0/%E7%AD%89%E5%BC%8F.tex) · 未知年份 · first-round-review
+- [topic-calculus-advanced-problems-guide.pdf](../topics/calculus/topic-calculus-advanced-problems-guide.pdf) · 未知年份 · math-lecture-notes
+- [topic-calculus-advanced-problems-guide.tex](../topics/calculus/topic-calculus-advanced-problems-guide.tex) · 未知年份 · math-lecture-notes
+- [topic-calculus-advanced-problems-test.pdf](../topics/calculus/topic-calculus-advanced-problems-test.pdf) · 未知年份 · math-lecture-notes
+- [topic-calculus-advanced-problems-test.tex](../topics/calculus/topic-calculus-advanced-problems-test.tex) · 未知年份 · math-lecture-notes
+- [topic-calculus-selective-2-ch05-test.pdf](../topics/calculus/topic-calculus-selective-2-ch05-test.pdf) · 未知年份 · math-lecture-notes
+- [topic-calculus-selective-2-ch05-test.tex](../topics/calculus/topic-calculus-selective-2-ch05-test.tex) · 未知年份 · math-lecture-notes
+- [topic-calculus-deep-concepts-test.pdf](../topics/calculus/topic-calculus-deep-concepts-test.pdf) · 未知年份 · math-lecture-notes
+- [topic-calculus-deep-concepts-test.tex](../topics/calculus/topic-calculus-deep-concepts-test.tex) · 未知年份 · math-lecture-notes
+- [topic-calculus-selective-2-ch05-guide.pdf](../topics/calculus/topic-calculus-selective-2-ch05-guide.pdf) · 未知年份 · math-lecture-notes
+- [topic-calculus-selective-2-ch05-guide.tex](../topics/calculus/topic-calculus-selective-2-ch05-guide.tex) · 未知年份 · math-lecture-notes
+- [topic-calculus-deep-concepts-guide.pdf](../topics/calculus/topic-calculus-deep-concepts-guide.pdf) · 未知年份 · math-lecture-notes
+- [topic-calculus-deep-concepts-guide.tex](../topics/calculus/topic-calculus-deep-concepts-guide.tex) · 未知年份 · math-lecture-notes
+- [函数与导数.tex](https://github.com/jackxiang0329-source/ruoshui-gaokao-math-archive/blob/full-source-archive/mirror/mathex/chapters/%E5%87%BD%E6%95%B0%E4%B8%8E%E5%AF%BC%E6%95%B0.tex) · 未知年份 · mathex
+- [choice_001.tex](https://github.com/jackxiang0329-source/ruoshui-gaokao-math-archive/blob/full-source-archive/mirror/mathex/database/%E5%87%BD%E6%95%B0%E4%B8%8E%E5%AF%BC%E6%95%B0/choice_001.tex) · 未知年份 · mathex
+- [choice_002.tex](https://github.com/jackxiang0329-source/ruoshui-gaokao-math-archive/blob/full-source-archive/mirror/mathex/database/%E5%87%BD%E6%95%B0%E4%B8%8E%E5%AF%BC%E6%95%B0/choice_002.tex) · 未知年份 · mathex
+
+## functions
+
+- [三角函数.tex](https://github.com/jackxiang0329-source/ruoshui-gaokao-math-archive/blob/full-source-archive/mirror/first-round-review/chapters/%E5%AF%BC%E6%95%B0/%E4%B8%89%E8%A7%92%E5%87%BD%E6%95%B0.tex) · 未知年份 · first-round-review
+- [函数单调性.tex](https://github.com/jackxiang0329-source/ruoshui-gaokao-math-archive/blob/full-source-archive/mirror/first-round-review/chapters/%E5%AF%BC%E6%95%B0/%E5%87%BD%E6%95%B0%E5%8D%95%E8%B0%83%E6%80%A7.tex) · 未知年份 · first-round-review
+- [初等函数性质.tex](https://github.com/jackxiang0329-source/ruoshui-gaokao-math-archive/blob/full-source-archive/mirror/first-round-review/chapters/%E5%AF%BC%E6%95%B0/%E5%88%9D%E7%AD%89%E5%87%BD%E6%95%B0%E6%80%A7%E8%B4%A8.tex) · 未知年份 · first-round-review
+- [topic-advanced-培优专题11-函数方程与抽象函数-guide.pdf](../topics/advanced/topic-advanced-%E5%9F%B9%E4%BC%98%E4%B8%93%E9%A2%9811-%E5%87%BD%E6%95%B0%E6%96%B9%E7%A8%8B%E4%B8%8E%E6%8A%BD%E8%B1%A1%E5%87%BD%E6%95%B0-guide.pdf) · 未知年份 · math-lecture-notes
+- [topic-advanced-培优专题11-函数方程与抽象函数-guide.tex](../topics/advanced/topic-advanced-%E5%9F%B9%E4%BC%98%E4%B8%93%E9%A2%9811-%E5%87%BD%E6%95%B0%E6%96%B9%E7%A8%8B%E4%B8%8E%E6%8A%BD%E8%B1%A1%E5%87%BD%E6%95%B0-guide.tex) · 未知年份 · math-lecture-notes
+- [topic-advanced-培优专题19-凸函数与琴生不等式-guide.pdf](../topics/advanced/topic-advanced-%E5%9F%B9%E4%BC%98%E4%B8%93%E9%A2%9819-%E5%87%B8%E5%87%BD%E6%95%B0%E4%B8%8E%E7%90%B4%E7%94%9F%E4%B8%8D%E7%AD%89%E5%BC%8F-guide.pdf) · 未知年份 · math-lecture-notes
+- [topic-advanced-培优专题19-凸函数与琴生不等式-guide.tex](../topics/advanced/topic-advanced-%E5%9F%B9%E4%BC%98%E4%B8%93%E9%A2%9819-%E5%87%B8%E5%87%BD%E6%95%B0%E4%B8%8E%E7%90%B4%E7%94%9F%E4%B8%8D%E7%AD%89%E5%BC%8F-guide.tex) · 未知年份 · math-lecture-notes
+- [topic-advanced-培优专题3-函数与动点综合-guide.pdf](../topics/advanced/topic-advanced-%E5%9F%B9%E4%BC%98%E4%B8%93%E9%A2%983-%E5%87%BD%E6%95%B0%E4%B8%8E%E5%8A%A8%E7%82%B9%E7%BB%BC%E5%90%88-guide.pdf) · 未知年份 · math-lecture-notes
+- [topic-advanced-培优专题3-函数与动点综合-guide.tex](../topics/advanced/topic-advanced-%E5%9F%B9%E4%BC%98%E4%B8%93%E9%A2%983-%E5%87%BD%E6%95%B0%E4%B8%8E%E5%8A%A8%E7%82%B9%E7%BB%BC%E5%90%88-guide.tex) · 未知年份 · math-lecture-notes
+- [topic-advanced-培优11-函数方程与抽象函数-test.pdf](../topics/advanced/topic-advanced-%E5%9F%B9%E4%BC%9811-%E5%87%BD%E6%95%B0%E6%96%B9%E7%A8%8B%E4%B8%8E%E6%8A%BD%E8%B1%A1%E5%87%BD%E6%95%B0-test.pdf) · 未知年份 · math-lecture-notes
+- [topic-advanced-培优11-函数方程与抽象函数-test.tex](../topics/advanced/topic-advanced-%E5%9F%B9%E4%BC%9811-%E5%87%BD%E6%95%B0%E6%96%B9%E7%A8%8B%E4%B8%8E%E6%8A%BD%E8%B1%A1%E5%87%BD%E6%95%B0-test.tex) · 未知年份 · math-lecture-notes
+- [topic-advanced-培优19-凸函数与琴生不等式-test.pdf](../topics/advanced/topic-advanced-%E5%9F%B9%E4%BC%9819-%E5%87%B8%E5%87%BD%E6%95%B0%E4%B8%8E%E7%90%B4%E7%94%9F%E4%B8%8D%E7%AD%89%E5%BC%8F-test.pdf) · 未知年份 · math-lecture-notes
+- [topic-advanced-培优19-凸函数与琴生不等式-test.tex](../topics/advanced/topic-advanced-%E5%9F%B9%E4%BC%9819-%E5%87%B8%E5%87%BD%E6%95%B0%E4%B8%8E%E7%90%B4%E7%94%9F%E4%B8%8D%E7%AD%89%E5%BC%8F-test.tex) · 未知年份 · math-lecture-notes
+- [topic-advanced-培优3-函数与动点综合-test.pdf](../topics/advanced/topic-advanced-%E5%9F%B9%E4%BC%983-%E5%87%BD%E6%95%B0%E4%B8%8E%E5%8A%A8%E7%82%B9%E7%BB%BC%E5%90%88-test.pdf) · 未知年份 · math-lecture-notes
+- [topic-advanced-培优3-函数与动点综合-test.tex](../topics/advanced/topic-advanced-%E5%9F%B9%E4%BC%983-%E5%87%BD%E6%95%B0%E4%B8%8E%E5%8A%A8%E7%82%B9%E7%BB%BC%E5%90%88-test.tex) · 未知年份 · math-lecture-notes
+- [topic-high-school-第2章-一元二次函数方程与不等式-test.pdf](../topics/high-school/topic-high-school-%E7%AC%AC2%E7%AB%A0-%E4%B8%80%E5%85%83%E4%BA%8C%E6%AC%A1%E5%87%BD%E6%95%B0%E6%96%B9%E7%A8%8B%E4%B8%8E%E4%B8%8D%E7%AD%89%E5%BC%8F-test.pdf) · 未知年份 · math-lecture-notes
+- [topic-high-school-第2章-一元二次函数方程与不等式-test.tex](../topics/high-school/topic-high-school-%E7%AC%AC2%E7%AB%A0-%E4%B8%80%E5%85%83%E4%BA%8C%E6%AC%A1%E5%87%BD%E6%95%B0%E6%96%B9%E7%A8%8B%E4%B8%8E%E4%B8%8D%E7%AD%89%E5%BC%8F-test.tex) · 未知年份 · math-lecture-notes
+- [topic-high-school-第3章-函数的概念与性质-test.pdf](../topics/high-school/topic-high-school-%E7%AC%AC3%E7%AB%A0-%E5%87%BD%E6%95%B0%E7%9A%84%E6%A6%82%E5%BF%B5%E4%B8%8E%E6%80%A7%E8%B4%A8-test.pdf) · 未知年份 · math-lecture-notes
+- [topic-high-school-第3章-函数的概念与性质-test.tex](../topics/high-school/topic-high-school-%E7%AC%AC3%E7%AB%A0-%E5%87%BD%E6%95%B0%E7%9A%84%E6%A6%82%E5%BF%B5%E4%B8%8E%E6%80%A7%E8%B4%A8-test.tex) · 未知年份 · math-lecture-notes
+- [topic-high-school-第4章-指数函数与对数函数-test.pdf](../topics/high-school/topic-high-school-%E7%AC%AC4%E7%AB%A0-%E6%8C%87%E6%95%B0%E5%87%BD%E6%95%B0%E4%B8%8E%E5%AF%B9%E6%95%B0%E5%87%BD%E6%95%B0-test.pdf) · 未知年份 · math-lecture-notes
+- [topic-high-school-第4章-指数函数与对数函数-test.tex](../topics/high-school/topic-high-school-%E7%AC%AC4%E7%AB%A0-%E6%8C%87%E6%95%B0%E5%87%BD%E6%95%B0%E4%B8%8E%E5%AF%B9%E6%95%B0%E5%87%BD%E6%95%B0-test.tex) · 未知年份 · math-lecture-notes
+- [topic-high-school-第5章-三角函数-test.pdf](../topics/high-school/topic-high-school-%E7%AC%AC5%E7%AB%A0-%E4%B8%89%E8%A7%92%E5%87%BD%E6%95%B0-test.pdf) · 未知年份 · math-lecture-notes
+- [topic-high-school-第5章-三角函数-test.tex](../topics/high-school/topic-high-school-%E7%AC%AC5%E7%AB%A0-%E4%B8%89%E8%A7%92%E5%87%BD%E6%95%B0-test.tex) · 未知年份 · math-lecture-notes
+- [topic-calculus-selective-2-ch05-test.pdf](../topics/calculus/topic-calculus-selective-2-ch05-test.pdf) · 未知年份 · math-lecture-notes
+- [topic-calculus-selective-2-ch05-test.tex](../topics/calculus/topic-calculus-selective-2-ch05-test.tex) · 未知年份 · math-lecture-notes
+- [topic-gaokao-advanced-满分突破5-函数分析与高考-test.pdf](../topics/gaokao-advanced/topic-gaokao-advanced-%E6%BB%A1%E5%88%86%E7%AA%81%E7%A0%B45-%E5%87%BD%E6%95%B0%E5%88%86%E6%9E%90%E4%B8%8E%E9%AB%98%E8%80%83-test.pdf) · 未知年份 · math-lecture-notes
+- [topic-gaokao-advanced-满分突破5-函数分析与高考-test.tex](../topics/gaokao-advanced/topic-gaokao-advanced-%E6%BB%A1%E5%88%86%E7%AA%81%E7%A0%B45-%E5%87%BD%E6%95%B0%E5%88%86%E6%9E%90%E4%B8%8E%E9%AB%98%E8%80%83-test.tex) · 未知年份 · math-lecture-notes
+- [topic-junior-high-第19章-一次函数-guide.pdf](../topics/junior-high/topic-junior-high-%E7%AC%AC19%E7%AB%A0-%E4%B8%80%E6%AC%A1%E5%87%BD%E6%95%B0-guide.pdf) · 未知年份 · math-lecture-notes
+- [topic-junior-high-第19章-一次函数-guide.tex](../topics/junior-high/topic-junior-high-%E7%AC%AC19%E7%AB%A0-%E4%B8%80%E6%AC%A1%E5%87%BD%E6%95%B0-guide.tex) · 未知年份 · math-lecture-notes
+- [topic-junior-high-第22章-二次函数-guide.pdf](../topics/junior-high/topic-junior-high-%E7%AC%AC22%E7%AB%A0-%E4%BA%8C%E6%AC%A1%E5%87%BD%E6%95%B0-guide.pdf) · 未知年份 · math-lecture-notes
+- [topic-junior-high-第22章-二次函数-guide.tex](../topics/junior-high/topic-junior-high-%E7%AC%AC22%E7%AB%A0-%E4%BA%8C%E6%AC%A1%E5%87%BD%E6%95%B0-guide.tex) · 未知年份 · math-lecture-notes
+- [topic-junior-high-第26章-反比例函数-guide.pdf](../topics/junior-high/topic-junior-high-%E7%AC%AC26%E7%AB%A0-%E5%8F%8D%E6%AF%94%E4%BE%8B%E5%87%BD%E6%95%B0-guide.pdf) · 未知年份 · math-lecture-notes
+- [topic-junior-high-第26章-反比例函数-guide.tex](../topics/junior-high/topic-junior-high-%E7%AC%AC26%E7%AB%A0-%E5%8F%8D%E6%AF%94%E4%BE%8B%E5%87%BD%E6%95%B0-guide.tex) · 未知年份 · math-lecture-notes
+- [topic-junior-high-第28章-锐角三角函数-guide.pdf](../topics/junior-high/topic-junior-high-%E7%AC%AC28%E7%AB%A0-%E9%94%90%E8%A7%92%E4%B8%89%E8%A7%92%E5%87%BD%E6%95%B0-guide.pdf) · 未知年份 · math-lecture-notes
+- [topic-junior-high-第28章-锐角三角函数-guide.tex](../topics/junior-high/topic-junior-high-%E7%AC%AC28%E7%AB%A0-%E9%94%90%E8%A7%92%E4%B8%89%E8%A7%92%E5%87%BD%E6%95%B0-guide.tex) · 未知年份 · math-lecture-notes
+- [topic-bridge-衔接1-一元二次方程与二次函数-guide.pdf](../topics/bridge/topic-bridge-%E8%A1%94%E6%8E%A51-%E4%B8%80%E5%85%83%E4%BA%8C%E6%AC%A1%E6%96%B9%E7%A8%8B%E4%B8%8E%E4%BA%8C%E6%AC%A1%E5%87%BD%E6%95%B0-guide.pdf) · 未知年份 · math-lecture-notes
+- [topic-bridge-衔接1-一元二次方程与二次函数-guide.tex](../topics/bridge/topic-bridge-%E8%A1%94%E6%8E%A51-%E4%B8%80%E5%85%83%E4%BA%8C%E6%AC%A1%E6%96%B9%E7%A8%8B%E4%B8%8E%E4%BA%8C%E6%AC%A1%E5%87%BD%E6%95%B0-guide.tex) · 未知年份 · math-lecture-notes
+- [topic-bridge-衔接5-锐角三角函数巩固-guide.pdf](../topics/bridge/topic-bridge-%E8%A1%94%E6%8E%A55-%E9%94%90%E8%A7%92%E4%B8%89%E8%A7%92%E5%87%BD%E6%95%B0%E5%B7%A9%E5%9B%BA-guide.pdf) · 未知年份 · math-lecture-notes
+- [topic-bridge-衔接5-锐角三角函数巩固-guide.tex](../topics/bridge/topic-bridge-%E8%A1%94%E6%8E%A55-%E9%94%90%E8%A7%92%E4%B8%89%E8%A7%92%E5%87%BD%E6%95%B0%E5%B7%A9%E5%9B%BA-guide.tex) · 未知年份 · math-lecture-notes
+- [topic-bridge-衔接6-坐标系与函数思想入门-guide.pdf](../topics/bridge/topic-bridge-%E8%A1%94%E6%8E%A56-%E5%9D%90%E6%A0%87%E7%B3%BB%E4%B8%8E%E5%87%BD%E6%95%B0%E6%80%9D%E6%83%B3%E5%85%A5%E9%97%A8-guide.pdf) · 未知年份 · math-lecture-notes
+- [topic-bridge-衔接6-坐标系与函数思想入门-guide.tex](../topics/bridge/topic-bridge-%E8%A1%94%E6%8E%A56-%E5%9D%90%E6%A0%87%E7%B3%BB%E4%B8%8E%E5%87%BD%E6%95%B0%E6%80%9D%E6%83%B3%E5%85%A5%E9%97%A8-guide.tex) · 未知年份 · math-lecture-notes
+- [topic-high-school-高一必修1-第2章-一元二次函数方程和不等式-guide.pdf](../topics/high-school/topic-high-school-%E9%AB%98%E4%B8%80%E5%BF%85%E4%BF%AE1-%E7%AC%AC2%E7%AB%A0-%E4%B8%80%E5%85%83%E4%BA%8C%E6%AC%A1%E5%87%BD%E6%95%B0%E6%96%B9%E7%A8%8B%E5%92%8C%E4%B8%8D%E7%AD%89%E5%BC%8F-guide.pdf) · 未知年份 · math-lecture-notes
+- [topic-high-school-高一必修1-第2章-一元二次函数方程和不等式-guide.tex](../topics/high-school/topic-high-school-%E9%AB%98%E4%B8%80%E5%BF%85%E4%BF%AE1-%E7%AC%AC2%E7%AB%A0-%E4%B8%80%E5%85%83%E4%BA%8C%E6%AC%A1%E5%87%BD%E6%95%B0%E6%96%B9%E7%A8%8B%E5%92%8C%E4%B8%8D%E7%AD%89%E5%BC%8F-guide.tex) · 未知年份 · math-lecture-notes
+- [topic-high-school-高一必修1-第3章-函数的概念与性质-guide.pdf](../topics/high-school/topic-high-school-%E9%AB%98%E4%B8%80%E5%BF%85%E4%BF%AE1-%E7%AC%AC3%E7%AB%A0-%E5%87%BD%E6%95%B0%E7%9A%84%E6%A6%82%E5%BF%B5%E4%B8%8E%E6%80%A7%E8%B4%A8-guide.pdf) · 未知年份 · math-lecture-notes
+- [topic-high-school-高一必修1-第3章-函数的概念与性质-guide.tex](../topics/high-school/topic-high-school-%E9%AB%98%E4%B8%80%E5%BF%85%E4%BF%AE1-%E7%AC%AC3%E7%AB%A0-%E5%87%BD%E6%95%B0%E7%9A%84%E6%A6%82%E5%BF%B5%E4%B8%8E%E6%80%A7%E8%B4%A8-guide.tex) · 未知年份 · math-lecture-notes
+- [topic-high-school-高一必修1-第4章-指数函数与对数函数-guide.pdf](../topics/high-school/topic-high-school-%E9%AB%98%E4%B8%80%E5%BF%85%E4%BF%AE1-%E7%AC%AC4%E7%AB%A0-%E6%8C%87%E6%95%B0%E5%87%BD%E6%95%B0%E4%B8%8E%E5%AF%B9%E6%95%B0%E5%87%BD%E6%95%B0-guide.pdf) · 未知年份 · math-lecture-notes
+- [topic-high-school-高一必修1-第4章-指数函数与对数函数-guide.tex](../topics/high-school/topic-high-school-%E9%AB%98%E4%B8%80%E5%BF%85%E4%BF%AE1-%E7%AC%AC4%E7%AB%A0-%E6%8C%87%E6%95%B0%E5%87%BD%E6%95%B0%E4%B8%8E%E5%AF%B9%E6%95%B0%E5%87%BD%E6%95%B0-guide.tex) · 未知年份 · math-lecture-notes
+- [topic-high-school-高一必修1-第5章-三角函数-guide.pdf](../topics/high-school/topic-high-school-%E9%AB%98%E4%B8%80%E5%BF%85%E4%BF%AE1-%E7%AC%AC5%E7%AB%A0-%E4%B8%89%E8%A7%92%E5%87%BD%E6%95%B0-guide.pdf) · 未知年份 · math-lecture-notes
+- [topic-high-school-高一必修1-第5章-三角函数-guide.tex](../topics/high-school/topic-high-school-%E9%AB%98%E4%B8%80%E5%BF%85%E4%BF%AE1-%E7%AC%AC5%E7%AB%A0-%E4%B8%89%E8%A7%92%E5%87%BD%E6%95%B0-guide.tex) · 未知年份 · math-lecture-notes
+- [topic-calculus-selective-2-ch05-guide.pdf](../topics/calculus/topic-calculus-selective-2-ch05-guide.pdf) · 未知年份 · math-lecture-notes
+- [topic-calculus-selective-2-ch05-guide.tex](../topics/calculus/topic-calculus-selective-2-ch05-guide.tex) · 未知年份 · math-lecture-notes
+- [topic-gaokao-advanced-高考满分突破5-函数分析与高考-guide.pdf](../topics/gaokao-advanced/topic-gaokao-advanced-%E9%AB%98%E8%80%83%E6%BB%A1%E5%88%86%E7%AA%81%E7%A0%B45-%E5%87%BD%E6%95%B0%E5%88%86%E6%9E%90%E4%B8%8E%E9%AB%98%E8%80%83-guide.pdf) · 未知年份 · math-lecture-notes
+- [topic-gaokao-advanced-高考满分突破5-函数分析与高考-guide.tex](../topics/gaokao-advanced/topic-gaokao-advanced-%E9%AB%98%E8%80%83%E6%BB%A1%E5%88%86%E7%AA%81%E7%A0%B45-%E5%87%BD%E6%95%B0%E5%88%86%E6%9E%90%E4%B8%8E%E9%AB%98%E8%80%83-guide.tex) · 未知年份 · math-lecture-notes
+- [函数与导数.tex](https://github.com/jackxiang0329-source/ruoshui-gaokao-math-archive/blob/full-source-archive/mirror/mathex/chapters/%E5%87%BD%E6%95%B0%E4%B8%8E%E5%AF%BC%E6%95%B0.tex) · 未知年份 · mathex
+- [choice_001.tex](https://github.com/jackxiang0329-source/ruoshui-gaokao-math-archive/blob/full-source-archive/mirror/mathex/database/%E5%87%BD%E6%95%B0%E4%B8%8E%E5%AF%BC%E6%95%B0/choice_001.tex) · 未知年份 · mathex
+- [choice_002.tex](https://github.com/jackxiang0329-source/ruoshui-gaokao-math-archive/blob/full-source-archive/mirror/mathex/database/%E5%87%BD%E6%95%B0%E4%B8%8E%E5%AF%BC%E6%95%B0/choice_002.tex) · 未知年份 · mathex
+- [2022-05-15-解三角形.docx](https://github.com/jackxiang0329-source/ruoshui-gaokao-math-archive/blob/full-source-archive/mirror/mathpaper/%E4%B8%93%E9%A2%98/%E4%B8%89%E8%A7%92%E5%87%BD%E6%95%B0/2022-05-15-%E8%A7%A3%E4%B8%89%E8%A7%92%E5%BD%A2.docx) · 2022 · mathpaper
+
+## geometry
+
+- [一模题目汇总.tex](https://github.com/jackxiang0329-source/ruoshui-gaokao-math-archive/blob/full-source-archive/mirror/first-round-review/chapters/%E8%A7%A3%E6%9E%90%E5%87%A0%E4%BD%95%E8%A7%A3%E7%AD%94%E9%A2%98/%E4%B8%80%E6%A8%A1%E9%A2%98%E7%9B%AE%E6%B1%87%E6%80%BB.tex) · 未知年份 · first-round-review
+- [二模题目汇总.tex](https://github.com/jackxiang0329-source/ruoshui-gaokao-math-archive/blob/full-source-archive/mirror/first-round-review/chapters/%E8%A7%A3%E6%9E%90%E5%87%A0%E4%BD%95%E8%A7%A3%E7%AD%94%E9%A2%98/%E4%BA%8C%E6%A8%A1%E9%A2%98%E7%9B%AE%E6%B1%87%E6%80%BB.tex) · 未知年份 · first-round-review
+- [入题思路.tex](https://github.com/jackxiang0329-source/ruoshui-gaokao-math-archive/blob/full-source-archive/mirror/first-round-review/chapters/%E8%A7%A3%E6%9E%90%E5%87%A0%E4%BD%95%E8%A7%A3%E7%AD%94%E9%A2%98/%E5%85%A5%E9%A2%98%E6%80%9D%E8%B7%AF.tex) · 未知年份 · first-round-review
+- [定值定点与非对称韦达.tex](https://github.com/jackxiang0329-source/ruoshui-gaokao-math-archive/blob/full-source-archive/mirror/first-round-review/chapters/%E8%A7%A3%E6%9E%90%E5%87%A0%E4%BD%95%E8%A7%A3%E7%AD%94%E9%A2%98/%E5%AE%9A%E5%80%BC%E5%AE%9A%E7%82%B9%E4%B8%8E%E9%9D%9E%E5%AF%B9%E7%A7%B0%E9%9F%A6%E8%BE%BE.tex) · 未知年份 · first-round-review
+- [期末题目汇总.tex](https://github.com/jackxiang0329-source/ruoshui-gaokao-math-archive/blob/full-source-archive/mirror/first-round-review/chapters/%E8%A7%A3%E6%9E%90%E5%87%A0%E4%BD%95%E8%A7%A3%E7%AD%94%E9%A2%98/%E6%9C%9F%E6%9C%AB%E9%A2%98%E7%9B%AE%E6%B1%87%E6%80%BB.tex) · 未知年份 · first-round-review
+- [条件翻译.tex](https://github.com/jackxiang0329-source/ruoshui-gaokao-math-archive/blob/full-source-archive/mirror/first-round-review/chapters/%E8%A7%A3%E6%9E%90%E5%87%A0%E4%BD%95%E8%A7%A3%E7%AD%94%E9%A2%98/%E6%9D%A1%E4%BB%B6%E7%BF%BB%E8%AF%91.tex) · 未知年份 · first-round-review
+- [练习题目.tex](https://github.com/jackxiang0329-source/ruoshui-gaokao-math-archive/blob/full-source-archive/mirror/first-round-review/chapters/%E8%A7%A3%E6%9E%90%E5%87%A0%E4%BD%95%E8%A7%A3%E7%AD%94%E9%A2%98/%E7%BB%83%E4%B9%A0%E9%A2%98%E7%9B%AE.tex) · 未知年份 · first-round-review
+- [题目详解.tex](https://github.com/jackxiang0329-source/ruoshui-gaokao-math-archive/blob/full-source-archive/mirror/first-round-review/chapters/%E8%A7%A3%E6%9E%90%E5%87%A0%E4%BD%95%E8%A7%A3%E7%AD%94%E9%A2%98/%E9%A2%98%E7%9B%AE%E8%AF%A6%E8%A7%A3.tex) · 未知年份 · first-round-review
+- [topic-advanced-培优专题10-极点极线与射影几何初步-guide.pdf](../topics/advanced/topic-advanced-%E5%9F%B9%E4%BC%98%E4%B8%93%E9%A2%9810-%E6%9E%81%E7%82%B9%E6%9E%81%E7%BA%BF%E4%B8%8E%E5%B0%84%E5%BD%B1%E5%87%A0%E4%BD%95%E5%88%9D%E6%AD%A5-guide.pdf) · 未知年份 · math-lecture-notes
+- [topic-advanced-培优专题10-极点极线与射影几何初步-guide.tex](../topics/advanced/topic-advanced-%E5%9F%B9%E4%BC%98%E4%B8%93%E9%A2%9810-%E6%9E%81%E7%82%B9%E6%9E%81%E7%BA%BF%E4%B8%8E%E5%B0%84%E5%BD%B1%E5%87%A0%E4%BD%95%E5%88%9D%E6%AD%A5-guide.tex) · 未知年份 · math-lecture-notes
+- [topic-advanced-培优专题18-反演变换与几何变换-guide.pdf](../topics/advanced/topic-advanced-%E5%9F%B9%E4%BC%98%E4%B8%93%E9%A2%9818-%E5%8F%8D%E6%BC%94%E5%8F%98%E6%8D%A2%E4%B8%8E%E5%87%A0%E4%BD%95%E5%8F%98%E6%8D%A2-guide.pdf) · 未知年份 · math-lecture-notes
+- [topic-advanced-培优专题18-反演变换与几何变换-guide.tex](../topics/advanced/topic-advanced-%E5%9F%B9%E4%BC%98%E4%B8%93%E9%A2%9818-%E5%8F%8D%E6%BC%94%E5%8F%98%E6%8D%A2%E4%B8%8E%E5%87%A0%E4%BD%95%E5%8F%98%E6%8D%A2-guide.tex) · 未知年份 · math-lecture-notes
+- [topic-advanced-培优专题1-几何辅助线八大技巧-guide.pdf](../topics/advanced/topic-advanced-%E5%9F%B9%E4%BC%98%E4%B8%93%E9%A2%981-%E5%87%A0%E4%BD%95%E8%BE%85%E5%8A%A9%E7%BA%BF%E5%85%AB%E5%A4%A7%E6%8A%80%E5%B7%A7-guide.pdf) · 未知年份 · math-lecture-notes
+- [topic-advanced-培优专题1-几何辅助线八大技巧-guide.tex](../topics/advanced/topic-advanced-%E5%9F%B9%E4%BC%98%E4%B8%93%E9%A2%981-%E5%87%A0%E4%BD%95%E8%BE%85%E5%8A%A9%E7%BA%BF%E5%85%AB%E5%A4%A7%E6%8A%80%E5%B7%A7-guide.tex) · 未知年份 · math-lecture-notes
+- [topic-advanced-培优专题20-向量恒等式与几何证明-guide.pdf](../topics/advanced/topic-advanced-%E5%9F%B9%E4%BC%98%E4%B8%93%E9%A2%9820-%E5%90%91%E9%87%8F%E6%81%92%E7%AD%89%E5%BC%8F%E4%B8%8E%E5%87%A0%E4%BD%95%E8%AF%81%E6%98%8E-guide.pdf) · 未知年份 · math-lecture-notes
+- [topic-advanced-培优专题20-向量恒等式与几何证明-guide.tex](../topics/advanced/topic-advanced-%E5%9F%B9%E4%BC%98%E4%B8%93%E9%A2%9820-%E5%90%91%E9%87%8F%E6%81%92%E7%AD%89%E5%BC%8F%E4%B8%8E%E5%87%A0%E4%BD%95%E8%AF%81%E6%98%8E-guide.tex) · 未知年份 · math-lecture-notes
+- [topic-advanced-培优专题7-韦达定理与圆锥曲线高级应用-guide.pdf](../topics/advanced/topic-advanced-%E5%9F%B9%E4%BC%98%E4%B8%93%E9%A2%987-%E9%9F%A6%E8%BE%BE%E5%AE%9A%E7%90%86%E4%B8%8E%E5%9C%86%E9%94%A5%E6%9B%B2%E7%BA%BF%E9%AB%98%E7%BA%A7%E5%BA%94%E7%94%A8-guide.pdf) · 未知年份 · math-lecture-notes
+- [topic-advanced-培优专题7-韦达定理与圆锥曲线高级应用-guide.tex](../topics/advanced/topic-advanced-%E5%9F%B9%E4%BC%98%E4%B8%93%E9%A2%987-%E9%9F%A6%E8%BE%BE%E5%AE%9A%E7%90%86%E4%B8%8E%E5%9C%86%E9%94%A5%E6%9B%B2%E7%BA%BF%E9%AB%98%E7%BA%A7%E5%BA%94%E7%94%A8-guide.tex) · 未知年份 · math-lecture-notes
+- [topic-advanced-培优10-极点极线与射影几何-test.pdf](../topics/advanced/topic-advanced-%E5%9F%B9%E4%BC%9810-%E6%9E%81%E7%82%B9%E6%9E%81%E7%BA%BF%E4%B8%8E%E5%B0%84%E5%BD%B1%E5%87%A0%E4%BD%95-test.pdf) · 未知年份 · math-lecture-notes
+- [topic-advanced-培优10-极点极线与射影几何-test.tex](../topics/advanced/topic-advanced-%E5%9F%B9%E4%BC%9810-%E6%9E%81%E7%82%B9%E6%9E%81%E7%BA%BF%E4%B8%8E%E5%B0%84%E5%BD%B1%E5%87%A0%E4%BD%95-test.tex) · 未知年份 · math-lecture-notes
+- [topic-advanced-培优18-反演变换与几何变换-test.pdf](../topics/advanced/topic-advanced-%E5%9F%B9%E4%BC%9818-%E5%8F%8D%E6%BC%94%E5%8F%98%E6%8D%A2%E4%B8%8E%E5%87%A0%E4%BD%95%E5%8F%98%E6%8D%A2-test.pdf) · 未知年份 · math-lecture-notes
+- [topic-advanced-培优18-反演变换与几何变换-test.tex](../topics/advanced/topic-advanced-%E5%9F%B9%E4%BC%9818-%E5%8F%8D%E6%BC%94%E5%8F%98%E6%8D%A2%E4%B8%8E%E5%87%A0%E4%BD%95%E5%8F%98%E6%8D%A2-test.tex) · 未知年份 · math-lecture-notes
+- [topic-advanced-培优1-几何辅助线技巧-test.pdf](../topics/advanced/topic-advanced-%E5%9F%B9%E4%BC%981-%E5%87%A0%E4%BD%95%E8%BE%85%E5%8A%A9%E7%BA%BF%E6%8A%80%E5%B7%A7-test.pdf) · 未知年份 · math-lecture-notes
+- [topic-advanced-培优1-几何辅助线技巧-test.tex](../topics/advanced/topic-advanced-%E5%9F%B9%E4%BC%981-%E5%87%A0%E4%BD%95%E8%BE%85%E5%8A%A9%E7%BA%BF%E6%8A%80%E5%B7%A7-test.tex) · 未知年份 · math-lecture-notes
+- [topic-advanced-培优20-向量恒等式与几何证明-test.pdf](../topics/advanced/topic-advanced-%E5%9F%B9%E4%BC%9820-%E5%90%91%E9%87%8F%E6%81%92%E7%AD%89%E5%BC%8F%E4%B8%8E%E5%87%A0%E4%BD%95%E8%AF%81%E6%98%8E-test.pdf) · 未知年份 · math-lecture-notes
+- [topic-advanced-培优20-向量恒等式与几何证明-test.tex](../topics/advanced/topic-advanced-%E5%9F%B9%E4%BC%9820-%E5%90%91%E9%87%8F%E6%81%92%E7%AD%89%E5%BC%8F%E4%B8%8E%E5%87%A0%E4%BD%95%E8%AF%81%E6%98%8E-test.tex) · 未知年份 · math-lecture-notes
+- [topic-advanced-培优7-韦达定理与圆锥曲线-test.pdf](../topics/advanced/topic-advanced-%E5%9F%B9%E4%BC%987-%E9%9F%A6%E8%BE%BE%E5%AE%9A%E7%90%86%E4%B8%8E%E5%9C%86%E9%94%A5%E6%9B%B2%E7%BA%BF-test.pdf) · 未知年份 · math-lecture-notes
+- [topic-advanced-培优7-韦达定理与圆锥曲线-test.tex](../topics/advanced/topic-advanced-%E5%9F%B9%E4%BC%987-%E9%9F%A6%E8%BE%BE%E5%AE%9A%E7%90%86%E4%B8%8E%E5%9C%86%E9%94%A5%E6%9B%B2%E7%BA%BF-test.tex) · 未知年份 · math-lecture-notes
+- [topic-high-school-第8章-立体几何初步-test.pdf](../topics/high-school/topic-high-school-%E7%AC%AC8%E7%AB%A0-%E7%AB%8B%E4%BD%93%E5%87%A0%E4%BD%95%E5%88%9D%E6%AD%A5-test.pdf) · 未知年份 · math-lecture-notes
+- [topic-high-school-第8章-立体几何初步-test.tex](../topics/high-school/topic-high-school-%E7%AC%AC8%E7%AB%A0-%E7%AB%8B%E4%BD%93%E5%87%A0%E4%BD%95%E5%88%9D%E6%AD%A5-test.tex) · 未知年份 · math-lecture-notes
+- [topic-high-school-选必1第1章-空间向量与立体几何-test.pdf](../topics/high-school/topic-high-school-%E9%80%89%E5%BF%851%E7%AC%AC1%E7%AB%A0-%E7%A9%BA%E9%97%B4%E5%90%91%E9%87%8F%E4%B8%8E%E7%AB%8B%E4%BD%93%E5%87%A0%E4%BD%95-test.pdf) · 未知年份 · math-lecture-notes
+- [topic-high-school-选必1第1章-空间向量与立体几何-test.tex](../topics/high-school/topic-high-school-%E9%80%89%E5%BF%851%E7%AC%AC1%E7%AB%A0-%E7%A9%BA%E9%97%B4%E5%90%91%E9%87%8F%E4%B8%8E%E7%AB%8B%E4%BD%93%E5%87%A0%E4%BD%95-test.tex) · 未知年份 · math-lecture-notes
+- [topic-high-school-选必1第3章-圆锥曲线的方程-test.pdf](../topics/high-school/topic-high-school-%E9%80%89%E5%BF%851%E7%AC%AC3%E7%AB%A0-%E5%9C%86%E9%94%A5%E6%9B%B2%E7%BA%BF%E7%9A%84%E6%96%B9%E7%A8%8B-test.pdf) · 未知年份 · math-lecture-notes
+- [topic-high-school-选必1第3章-圆锥曲线的方程-test.tex](../topics/high-school/topic-high-school-%E9%80%89%E5%BF%851%E7%AC%AC3%E7%AB%A0-%E5%9C%86%E9%94%A5%E6%9B%B2%E7%BA%BF%E7%9A%84%E6%96%B9%E7%A8%8B-test.tex) · 未知年份 · math-lecture-notes
+- [topic-gaokao-advanced-满分突破4-解析几何代数化-test.pdf](../topics/gaokao-advanced/topic-gaokao-advanced-%E6%BB%A1%E5%88%86%E7%AA%81%E7%A0%B44-%E8%A7%A3%E6%9E%90%E5%87%A0%E4%BD%95%E4%BB%A3%E6%95%B0%E5%8C%96-test.pdf) · 未知年份 · math-lecture-notes
+- [topic-gaokao-advanced-满分突破4-解析几何代数化-test.tex](../topics/gaokao-advanced/topic-gaokao-advanced-%E6%BB%A1%E5%88%86%E7%AA%81%E7%A0%B44-%E8%A7%A3%E6%9E%90%E5%87%A0%E4%BD%95%E4%BB%A3%E6%95%B0%E5%8C%96-test.tex) · 未知年份 · math-lecture-notes
+- [topic-junior-high-第4章-几何初步认识-guide.pdf](../topics/junior-high/topic-junior-high-%E7%AC%AC4%E7%AB%A0-%E5%87%A0%E4%BD%95%E5%88%9D%E6%AD%A5%E8%AE%A4%E8%AF%86-guide.pdf) · 未知年份 · math-lecture-notes
+- [topic-junior-high-第4章-几何初步认识-guide.tex](../topics/junior-high/topic-junior-high-%E7%AC%AC4%E7%AB%A0-%E5%87%A0%E4%BD%95%E5%88%9D%E6%AD%A5%E8%AE%A4%E8%AF%86-guide.tex) · 未知年份 · math-lecture-notes
+- [topic-bridge-衔接4-平面几何证明综合-guide.pdf](../topics/bridge/topic-bridge-%E8%A1%94%E6%8E%A54-%E5%B9%B3%E9%9D%A2%E5%87%A0%E4%BD%95%E8%AF%81%E6%98%8E%E7%BB%BC%E5%90%88-guide.pdf) · 未知年份 · math-lecture-notes
+- [topic-bridge-衔接4-平面几何证明综合-guide.tex](../topics/bridge/topic-bridge-%E8%A1%94%E6%8E%A54-%E5%B9%B3%E9%9D%A2%E5%87%A0%E4%BD%95%E8%AF%81%E6%98%8E%E7%BB%BC%E5%90%88-guide.tex) · 未知年份 · math-lecture-notes
+- [topic-high-school-高一必修2-第8章-立体几何初步-guide.pdf](../topics/high-school/topic-high-school-%E9%AB%98%E4%B8%80%E5%BF%85%E4%BF%AE2-%E7%AC%AC8%E7%AB%A0-%E7%AB%8B%E4%BD%93%E5%87%A0%E4%BD%95%E5%88%9D%E6%AD%A5-guide.pdf) · 未知年份 · math-lecture-notes
+- [topic-high-school-高一必修2-第8章-立体几何初步-guide.tex](../topics/high-school/topic-high-school-%E9%AB%98%E4%B8%80%E5%BF%85%E4%BF%AE2-%E7%AC%AC8%E7%AB%A0-%E7%AB%8B%E4%BD%93%E5%87%A0%E4%BD%95%E5%88%9D%E6%AD%A5-guide.tex) · 未知年份 · math-lecture-notes
+- [topic-high-school-高二选必1-第1章-空间向量与立体几何-guide.pdf](../topics/high-school/topic-high-school-%E9%AB%98%E4%BA%8C%E9%80%89%E5%BF%851-%E7%AC%AC1%E7%AB%A0-%E7%A9%BA%E9%97%B4%E5%90%91%E9%87%8F%E4%B8%8E%E7%AB%8B%E4%BD%93%E5%87%A0%E4%BD%95-guide.pdf) · 未知年份 · math-lecture-notes
+- [topic-high-school-高二选必1-第1章-空间向量与立体几何-guide.tex](../topics/high-school/topic-high-school-%E9%AB%98%E4%BA%8C%E9%80%89%E5%BF%851-%E7%AC%AC1%E7%AB%A0-%E7%A9%BA%E9%97%B4%E5%90%91%E9%87%8F%E4%B8%8E%E7%AB%8B%E4%BD%93%E5%87%A0%E4%BD%95-guide.tex) · 未知年份 · math-lecture-notes
+- [topic-high-school-高二选必1-第3章-圆锥曲线与方程-guide.pdf](../topics/high-school/topic-high-school-%E9%AB%98%E4%BA%8C%E9%80%89%E5%BF%851-%E7%AC%AC3%E7%AB%A0-%E5%9C%86%E9%94%A5%E6%9B%B2%E7%BA%BF%E4%B8%8E%E6%96%B9%E7%A8%8B-guide.pdf) · 未知年份 · math-lecture-notes
+- [topic-high-school-高二选必1-第3章-圆锥曲线与方程-guide.tex](../topics/high-school/topic-high-school-%E9%AB%98%E4%BA%8C%E9%80%89%E5%BF%851-%E7%AC%AC3%E7%AB%A0-%E5%9C%86%E9%94%A5%E6%9B%B2%E7%BA%BF%E4%B8%8E%E6%96%B9%E7%A8%8B-guide.tex) · 未知年份 · math-lecture-notes
+- [topic-gaokao-advanced-高考满分突破4-解析几何的代数化-guide.pdf](../topics/gaokao-advanced/topic-gaokao-advanced-%E9%AB%98%E8%80%83%E6%BB%A1%E5%88%86%E7%AA%81%E7%A0%B44-%E8%A7%A3%E6%9E%90%E5%87%A0%E4%BD%95%E7%9A%84%E4%BB%A3%E6%95%B0%E5%8C%96-guide.pdf) · 未知年份 · math-lecture-notes
+- [topic-gaokao-advanced-高考满分突破4-解析几何的代数化-guide.tex](../topics/gaokao-advanced/topic-gaokao-advanced-%E9%AB%98%E8%80%83%E6%BB%A1%E5%88%86%E7%AA%81%E7%A0%B44-%E8%A7%A3%E6%9E%90%E5%87%A0%E4%BD%95%E7%9A%84%E4%BB%A3%E6%95%B0%E5%8C%96-guide.tex) · 未知年份 · math-lecture-notes
+- [圆锥曲线.tex](https://github.com/jackxiang0329-source/ruoshui-gaokao-math-archive/blob/full-source-archive/mirror/mathex/chapters/%E5%9C%86%E9%94%A5%E6%9B%B2%E7%BA%BF.tex) · 未知年份 · mathex
+- [立体几何.tex](https://github.com/jackxiang0329-source/ruoshui-gaokao-math-archive/blob/full-source-archive/mirror/mathex/chapters/%E7%AB%8B%E4%BD%93%E5%87%A0%E4%BD%95.tex) · 未知年份 · mathex
+- [choice_001.tex](https://github.com/jackxiang0329-source/ruoshui-gaokao-math-archive/blob/full-source-archive/mirror/mathex/database/%E5%9C%86%E9%94%A5%E6%9B%B2%E7%BA%BF/choice_001.tex) · 未知年份 · mathex
+- [choice_002.tex](https://github.com/jackxiang0329-source/ruoshui-gaokao-math-archive/blob/full-source-archive/mirror/mathex/database/%E5%9C%86%E9%94%A5%E6%9B%B2%E7%BA%BF/choice_002.tex) · 未知年份 · mathex
+- [choice_003.tex](https://github.com/jackxiang0329-source/ruoshui-gaokao-math-archive/blob/full-source-archive/mirror/mathex/database/%E5%9C%86%E9%94%A5%E6%9B%B2%E7%BA%BF/choice_003.tex) · 未知年份 · mathex
+- [exercise_001.tex](https://github.com/jackxiang0329-source/ruoshui-gaokao-math-archive/blob/full-source-archive/mirror/mathex/database/%E5%9C%86%E9%94%A5%E6%9B%B2%E7%BA%BF/exercise_001.tex) · 未知年份 · mathex
+- [choice_001.tex](https://github.com/jackxiang0329-source/ruoshui-gaokao-math-archive/blob/full-source-archive/mirror/mathex/database/%E7%AB%8B%E4%BD%93%E5%87%A0%E4%BD%95/choice_001.tex) · 未知年份 · mathex
+- [choice_002.tex](https://github.com/jackxiang0329-source/ruoshui-gaokao-math-archive/blob/full-source-archive/mirror/mathex/database/%E7%AB%8B%E4%BD%93%E5%87%A0%E4%BD%95/choice_002.tex) · 未知年份 · mathex
+- [choice_003.tex](https://github.com/jackxiang0329-source/ruoshui-gaokao-math-archive/blob/full-source-archive/mirror/mathex/database/%E7%AB%8B%E4%BD%93%E5%87%A0%E4%BD%95/choice_003.tex) · 未知年份 · mathex
+- [choice_004.tex](https://github.com/jackxiang0329-source/ruoshui-gaokao-math-archive/blob/full-source-archive/mirror/mathex/database/%E7%AB%8B%E4%BD%93%E5%87%A0%E4%BD%95/choice_004.tex) · 未知年份 · mathex
+
+## inequalities
+
+- [不等式.tex](https://github.com/jackxiang0329-source/ruoshui-gaokao-math-archive/blob/full-source-archive/mirror/first-round-review/chapters/%E5%AF%BC%E6%95%B0/%E4%B8%8D%E7%AD%89%E5%BC%8F.tex) · 未知年份 · first-round-review
+- [topic-advanced-培优专题14-柯西不等式与排序不等式-guide.pdf](../topics/advanced/topic-advanced-%E5%9F%B9%E4%BC%98%E4%B8%93%E9%A2%9814-%E6%9F%AF%E8%A5%BF%E4%B8%8D%E7%AD%89%E5%BC%8F%E4%B8%8E%E6%8E%92%E5%BA%8F%E4%B8%8D%E7%AD%89%E5%BC%8F-guide.pdf) · 未知年份 · math-lecture-notes
+- [topic-advanced-培优专题14-柯西不等式与排序不等式-guide.tex](../topics/advanced/topic-advanced-%E5%9F%B9%E4%BC%98%E4%B8%93%E9%A2%9814-%E6%9F%AF%E8%A5%BF%E4%B8%8D%E7%AD%89%E5%BC%8F%E4%B8%8E%E6%8E%92%E5%BA%8F%E4%B8%8D%E7%AD%89%E5%BC%8F-guide.tex) · 未知年份 · math-lecture-notes
+- [topic-advanced-培优专题19-凸函数与琴生不等式-guide.pdf](../topics/advanced/topic-advanced-%E5%9F%B9%E4%BC%98%E4%B8%93%E9%A2%9819-%E5%87%B8%E5%87%BD%E6%95%B0%E4%B8%8E%E7%90%B4%E7%94%9F%E4%B8%8D%E7%AD%89%E5%BC%8F-guide.pdf) · 未知年份 · math-lecture-notes
+- [topic-advanced-培优专题19-凸函数与琴生不等式-guide.tex](../topics/advanced/topic-advanced-%E5%9F%B9%E4%BC%98%E4%B8%93%E9%A2%9819-%E5%87%B8%E5%87%BD%E6%95%B0%E4%B8%8E%E7%90%B4%E7%94%9F%E4%B8%8D%E7%AD%89%E5%BC%8F-guide.tex) · 未知年份 · math-lecture-notes
+- [topic-advanced-培优专题8-不等式放缩技巧-guide.pdf](../topics/advanced/topic-advanced-%E5%9F%B9%E4%BC%98%E4%B8%93%E9%A2%988-%E4%B8%8D%E7%AD%89%E5%BC%8F%E6%94%BE%E7%BC%A9%E6%8A%80%E5%B7%A7-guide.pdf) · 未知年份 · math-lecture-notes
+- [topic-advanced-培优专题8-不等式放缩技巧-guide.tex](../topics/advanced/topic-advanced-%E5%9F%B9%E4%BC%98%E4%B8%93%E9%A2%988-%E4%B8%8D%E7%AD%89%E5%BC%8F%E6%94%BE%E7%BC%A9%E6%8A%80%E5%B7%A7-guide.tex) · 未知年份 · math-lecture-notes
+- [topic-advanced-培优专题9-数列递推与不等式-guide.pdf](../topics/advanced/topic-advanced-%E5%9F%B9%E4%BC%98%E4%B8%93%E9%A2%989-%E6%95%B0%E5%88%97%E9%80%92%E6%8E%A8%E4%B8%8E%E4%B8%8D%E7%AD%89%E5%BC%8F-guide.pdf) · 未知年份 · math-lecture-notes
+- [topic-advanced-培优专题9-数列递推与不等式-guide.tex](../topics/advanced/topic-advanced-%E5%9F%B9%E4%BC%98%E4%B8%93%E9%A2%989-%E6%95%B0%E5%88%97%E9%80%92%E6%8E%A8%E4%B8%8E%E4%B8%8D%E7%AD%89%E5%BC%8F-guide.tex) · 未知年份 · math-lecture-notes
+- [topic-advanced-培优14-柯西不等式与排序不等式-test.pdf](../topics/advanced/topic-advanced-%E5%9F%B9%E4%BC%9814-%E6%9F%AF%E8%A5%BF%E4%B8%8D%E7%AD%89%E5%BC%8F%E4%B8%8E%E6%8E%92%E5%BA%8F%E4%B8%8D%E7%AD%89%E5%BC%8F-test.pdf) · 未知年份 · math-lecture-notes
+- [topic-advanced-培优14-柯西不等式与排序不等式-test.tex](../topics/advanced/topic-advanced-%E5%9F%B9%E4%BC%9814-%E6%9F%AF%E8%A5%BF%E4%B8%8D%E7%AD%89%E5%BC%8F%E4%B8%8E%E6%8E%92%E5%BA%8F%E4%B8%8D%E7%AD%89%E5%BC%8F-test.tex) · 未知年份 · math-lecture-notes
+- [topic-advanced-培优19-凸函数与琴生不等式-test.pdf](../topics/advanced/topic-advanced-%E5%9F%B9%E4%BC%9819-%E5%87%B8%E5%87%BD%E6%95%B0%E4%B8%8E%E7%90%B4%E7%94%9F%E4%B8%8D%E7%AD%89%E5%BC%8F-test.pdf) · 未知年份 · math-lecture-notes
+- [topic-advanced-培优19-凸函数与琴生不等式-test.tex](../topics/advanced/topic-advanced-%E5%9F%B9%E4%BC%9819-%E5%87%B8%E5%87%BD%E6%95%B0%E4%B8%8E%E7%90%B4%E7%94%9F%E4%B8%8D%E7%AD%89%E5%BC%8F-test.tex) · 未知年份 · math-lecture-notes
+- [topic-advanced-培优8-不等式放缩技巧-test.pdf](../topics/advanced/topic-advanced-%E5%9F%B9%E4%BC%988-%E4%B8%8D%E7%AD%89%E5%BC%8F%E6%94%BE%E7%BC%A9%E6%8A%80%E5%B7%A7-test.pdf) · 未知年份 · math-lecture-notes
+- [topic-advanced-培优8-不等式放缩技巧-test.tex](../topics/advanced/topic-advanced-%E5%9F%B9%E4%BC%988-%E4%B8%8D%E7%AD%89%E5%BC%8F%E6%94%BE%E7%BC%A9%E6%8A%80%E5%B7%A7-test.tex) · 未知年份 · math-lecture-notes
+- [topic-advanced-培优9-数列递推与不等式-test.pdf](../topics/advanced/topic-advanced-%E5%9F%B9%E4%BC%989-%E6%95%B0%E5%88%97%E9%80%92%E6%8E%A8%E4%B8%8E%E4%B8%8D%E7%AD%89%E5%BC%8F-test.pdf) · 未知年份 · math-lecture-notes
+- [topic-advanced-培优9-数列递推与不等式-test.tex](../topics/advanced/topic-advanced-%E5%9F%B9%E4%BC%989-%E6%95%B0%E5%88%97%E9%80%92%E6%8E%A8%E4%B8%8E%E4%B8%8D%E7%AD%89%E5%BC%8F-test.tex) · 未知年份 · math-lecture-notes
+- [topic-high-school-第2章-一元二次函数方程与不等式-test.pdf](../topics/high-school/topic-high-school-%E7%AC%AC2%E7%AB%A0-%E4%B8%80%E5%85%83%E4%BA%8C%E6%AC%A1%E5%87%BD%E6%95%B0%E6%96%B9%E7%A8%8B%E4%B8%8E%E4%B8%8D%E7%AD%89%E5%BC%8F-test.pdf) · 未知年份 · math-lecture-notes
+- [topic-high-school-第2章-一元二次函数方程与不等式-test.tex](../topics/high-school/topic-high-school-%E7%AC%AC2%E7%AB%A0-%E4%B8%80%E5%85%83%E4%BA%8C%E6%AC%A1%E5%87%BD%E6%95%B0%E6%96%B9%E7%A8%8B%E4%B8%8E%E4%B8%8D%E7%AD%89%E5%BC%8F-test.tex) · 未知年份 · math-lecture-notes
+- [topic-gaokao-advanced-满分突破8-不等式统一视角-test.pdf](../topics/gaokao-advanced/topic-gaokao-advanced-%E6%BB%A1%E5%88%86%E7%AA%81%E7%A0%B48-%E4%B8%8D%E7%AD%89%E5%BC%8F%E7%BB%9F%E4%B8%80%E8%A7%86%E8%A7%92-test.pdf) · 未知年份 · math-lecture-notes
+- [topic-gaokao-advanced-满分突破8-不等式统一视角-test.tex](../topics/gaokao-advanced/topic-gaokao-advanced-%E6%BB%A1%E5%88%86%E7%AA%81%E7%A0%B48-%E4%B8%8D%E7%AD%89%E5%BC%8F%E7%BB%9F%E4%B8%80%E8%A7%86%E8%A7%92-test.tex) · 未知年份 · math-lecture-notes
+- [topic-junior-high-第9章-不等式与不等式组-guide.pdf](../topics/junior-high/topic-junior-high-%E7%AC%AC9%E7%AB%A0-%E4%B8%8D%E7%AD%89%E5%BC%8F%E4%B8%8E%E4%B8%8D%E7%AD%89%E5%BC%8F%E7%BB%84-guide.pdf) · 未知年份 · math-lecture-notes
+- [topic-junior-high-第9章-不等式与不等式组-guide.tex](../topics/junior-high/topic-junior-high-%E7%AC%AC9%E7%AB%A0-%E4%B8%8D%E7%AD%89%E5%BC%8F%E4%B8%8E%E4%B8%8D%E7%AD%89%E5%BC%8F%E7%BB%84-guide.tex) · 未知年份 · math-lecture-notes
+- [topic-bridge-衔接3-不等式与二次不等式-guide.pdf](../topics/bridge/topic-bridge-%E8%A1%94%E6%8E%A53-%E4%B8%8D%E7%AD%89%E5%BC%8F%E4%B8%8E%E4%BA%8C%E6%AC%A1%E4%B8%8D%E7%AD%89%E5%BC%8F-guide.pdf) · 未知年份 · math-lecture-notes
+- [topic-bridge-衔接3-不等式与二次不等式-guide.tex](../topics/bridge/topic-bridge-%E8%A1%94%E6%8E%A53-%E4%B8%8D%E7%AD%89%E5%BC%8F%E4%B8%8E%E4%BA%8C%E6%AC%A1%E4%B8%8D%E7%AD%89%E5%BC%8F-guide.tex) · 未知年份 · math-lecture-notes
+- [topic-high-school-高一必修1-第2章-一元二次函数方程和不等式-guide.pdf](../topics/high-school/topic-high-school-%E9%AB%98%E4%B8%80%E5%BF%85%E4%BF%AE1-%E7%AC%AC2%E7%AB%A0-%E4%B8%80%E5%85%83%E4%BA%8C%E6%AC%A1%E5%87%BD%E6%95%B0%E6%96%B9%E7%A8%8B%E5%92%8C%E4%B8%8D%E7%AD%89%E5%BC%8F-guide.pdf) · 未知年份 · math-lecture-notes
+- [topic-high-school-高一必修1-第2章-一元二次函数方程和不等式-guide.tex](../topics/high-school/topic-high-school-%E9%AB%98%E4%B8%80%E5%BF%85%E4%BF%AE1-%E7%AC%AC2%E7%AB%A0-%E4%B8%80%E5%85%83%E4%BA%8C%E6%AC%A1%E5%87%BD%E6%95%B0%E6%96%B9%E7%A8%8B%E5%92%8C%E4%B8%8D%E7%AD%89%E5%BC%8F-guide.tex) · 未知年份 · math-lecture-notes
+- [topic-gaokao-advanced-高考满分突破8-不等式的统一视角-guide.pdf](../topics/gaokao-advanced/topic-gaokao-advanced-%E9%AB%98%E8%80%83%E6%BB%A1%E5%88%86%E7%AA%81%E7%A0%B48-%E4%B8%8D%E7%AD%89%E5%BC%8F%E7%9A%84%E7%BB%9F%E4%B8%80%E8%A7%86%E8%A7%92-guide.pdf) · 未知年份 · math-lecture-notes
+- [topic-gaokao-advanced-高考满分突破8-不等式的统一视角-guide.tex](../topics/gaokao-advanced/topic-gaokao-advanced-%E9%AB%98%E8%80%83%E6%BB%A1%E5%88%86%E7%AA%81%E7%A0%B48-%E4%B8%8D%E7%AD%89%E5%BC%8F%E7%9A%84%E7%BB%9F%E4%B8%80%E8%A7%86%E8%A7%92-guide.tex) · 未知年份 · math-lecture-notes
+
+## probability
+
+- [概率第三问.tex](https://github.com/jackxiang0329-source/ruoshui-gaokao-math-archive/blob/full-source-archive/mirror/first-round-review/chapters/%E6%A6%82%E7%8E%87%E7%BB%9F%E8%AE%A1/%E6%A6%82%E7%8E%87%E7%AC%AC%E4%B8%89%E9%97%AE.tex) · 未知年份 · first-round-review
+- [topic-high-school-第10章-概率-test.pdf](../topics/high-school/topic-high-school-%E7%AC%AC10%E7%AB%A0-%E6%A6%82%E7%8E%87-test.pdf) · 未知年份 · math-lecture-notes
+- [topic-high-school-第10章-概率-test.tex](../topics/high-school/topic-high-school-%E7%AC%AC10%E7%AB%A0-%E6%A6%82%E7%8E%87-test.tex) · 未知年份 · math-lecture-notes
+- [topic-high-school-第9章-统计-test.pdf](../topics/high-school/topic-high-school-%E7%AC%AC9%E7%AB%A0-%E7%BB%9F%E8%AE%A1-test.pdf) · 未知年份 · math-lecture-notes
+- [topic-high-school-第9章-统计-test.tex](../topics/high-school/topic-high-school-%E7%AC%AC9%E7%AB%A0-%E7%BB%9F%E8%AE%A1-test.tex) · 未知年份 · math-lecture-notes
+- [topic-high-school-选必3第7章-随机变量及其分布-test.pdf](../topics/high-school/topic-high-school-%E9%80%89%E5%BF%853%E7%AC%AC7%E7%AB%A0-%E9%9A%8F%E6%9C%BA%E5%8F%98%E9%87%8F%E5%8F%8A%E5%85%B6%E5%88%86%E5%B8%83-test.pdf) · 未知年份 · math-lecture-notes
+- [topic-high-school-选必3第7章-随机变量及其分布-test.tex](../topics/high-school/topic-high-school-%E9%80%89%E5%BF%853%E7%AC%AC7%E7%AB%A0-%E9%9A%8F%E6%9C%BA%E5%8F%98%E9%87%8F%E5%8F%8A%E5%85%B6%E5%88%86%E5%B8%83-test.tex) · 未知年份 · math-lecture-notes
+- [topic-high-school-选必3第8章-成对数据的统计分析-test.pdf](../topics/high-school/topic-high-school-%E9%80%89%E5%BF%853%E7%AC%AC8%E7%AB%A0-%E6%88%90%E5%AF%B9%E6%95%B0%E6%8D%AE%E7%9A%84%E7%BB%9F%E8%AE%A1%E5%88%86%E6%9E%90-test.pdf) · 未知年份 · math-lecture-notes
+- [topic-high-school-选必3第8章-成对数据的统计分析-test.tex](../topics/high-school/topic-high-school-%E9%80%89%E5%BF%853%E7%AC%AC8%E7%AB%A0-%E6%88%90%E5%AF%B9%E6%95%B0%E6%8D%AE%E7%9A%84%E7%BB%9F%E8%AE%A1%E5%88%86%E6%9E%90-test.tex) · 未知年份 · math-lecture-notes
+- [topic-gaokao-advanced-满分突破6-概率论公理化视角-test.pdf](../topics/gaokao-advanced/topic-gaokao-advanced-%E6%BB%A1%E5%88%86%E7%AA%81%E7%A0%B46-%E6%A6%82%E7%8E%87%E8%AE%BA%E5%85%AC%E7%90%86%E5%8C%96%E8%A7%86%E8%A7%92-test.pdf) · 未知年份 · math-lecture-notes
+- [topic-gaokao-advanced-满分突破6-概率论公理化视角-test.tex](../topics/gaokao-advanced/topic-gaokao-advanced-%E6%BB%A1%E5%88%86%E7%AA%81%E7%A0%B46-%E6%A6%82%E7%8E%87%E8%AE%BA%E5%85%AC%E7%90%86%E5%8C%96%E8%A7%86%E8%A7%92-test.tex) · 未知年份 · math-lecture-notes
+- [topic-junior-high-第25章-概率初步-guide.pdf](../topics/junior-high/topic-junior-high-%E7%AC%AC25%E7%AB%A0-%E6%A6%82%E7%8E%87%E5%88%9D%E6%AD%A5-guide.pdf) · 未知年份 · math-lecture-notes
+- [topic-junior-high-第25章-概率初步-guide.tex](../topics/junior-high/topic-junior-high-%E7%AC%AC25%E7%AB%A0-%E6%A6%82%E7%8E%87%E5%88%9D%E6%AD%A5-guide.tex) · 未知年份 · math-lecture-notes
+- [topic-high-school-高一必修2-第10章-概率-guide.pdf](../topics/high-school/topic-high-school-%E9%AB%98%E4%B8%80%E5%BF%85%E4%BF%AE2-%E7%AC%AC10%E7%AB%A0-%E6%A6%82%E7%8E%87-guide.pdf) · 未知年份 · math-lecture-notes
+- [topic-high-school-高一必修2-第10章-概率-guide.tex](../topics/high-school/topic-high-school-%E9%AB%98%E4%B8%80%E5%BF%85%E4%BF%AE2-%E7%AC%AC10%E7%AB%A0-%E6%A6%82%E7%8E%87-guide.tex) · 未知年份 · math-lecture-notes
+- [topic-high-school-高一必修2-第9章-统计-guide.pdf](../topics/high-school/topic-high-school-%E9%AB%98%E4%B8%80%E5%BF%85%E4%BF%AE2-%E7%AC%AC9%E7%AB%A0-%E7%BB%9F%E8%AE%A1-guide.pdf) · 未知年份 · math-lecture-notes
+- [topic-high-school-高一必修2-第9章-统计-guide.tex](../topics/high-school/topic-high-school-%E9%AB%98%E4%B8%80%E5%BF%85%E4%BF%AE2-%E7%AC%AC9%E7%AB%A0-%E7%BB%9F%E8%AE%A1-guide.tex) · 未知年份 · math-lecture-notes
+- [topic-high-school-高三选必3-第7章-随机变量及其分布-guide.pdf](../topics/high-school/topic-high-school-%E9%AB%98%E4%B8%89%E9%80%89%E5%BF%853-%E7%AC%AC7%E7%AB%A0-%E9%9A%8F%E6%9C%BA%E5%8F%98%E9%87%8F%E5%8F%8A%E5%85%B6%E5%88%86%E5%B8%83-guide.pdf) · 未知年份 · math-lecture-notes
+- [topic-high-school-高三选必3-第7章-随机变量及其分布-guide.tex](../topics/high-school/topic-high-school-%E9%AB%98%E4%B8%89%E9%80%89%E5%BF%853-%E7%AC%AC7%E7%AB%A0-%E9%9A%8F%E6%9C%BA%E5%8F%98%E9%87%8F%E5%8F%8A%E5%85%B6%E5%88%86%E5%B8%83-guide.tex) · 未知年份 · math-lecture-notes
+- [topic-high-school-高三选必3-第8章-成对数据的统计分析-guide.pdf](../topics/high-school/topic-high-school-%E9%AB%98%E4%B8%89%E9%80%89%E5%BF%853-%E7%AC%AC8%E7%AB%A0-%E6%88%90%E5%AF%B9%E6%95%B0%E6%8D%AE%E7%9A%84%E7%BB%9F%E8%AE%A1%E5%88%86%E6%9E%90-guide.pdf) · 未知年份 · math-lecture-notes
+- [topic-high-school-高三选必3-第8章-成对数据的统计分析-guide.tex](../topics/high-school/topic-high-school-%E9%AB%98%E4%B8%89%E9%80%89%E5%BF%853-%E7%AC%AC8%E7%AB%A0-%E6%88%90%E5%AF%B9%E6%95%B0%E6%8D%AE%E7%9A%84%E7%BB%9F%E8%AE%A1%E5%88%86%E6%9E%90-guide.tex) · 未知年份 · math-lecture-notes
+- [topic-gaokao-advanced-高考满分突破6-概率论的公理化视角-guide.pdf](../topics/gaokao-advanced/topic-gaokao-advanced-%E9%AB%98%E8%80%83%E6%BB%A1%E5%88%86%E7%AA%81%E7%A0%B46-%E6%A6%82%E7%8E%87%E8%AE%BA%E7%9A%84%E5%85%AC%E7%90%86%E5%8C%96%E8%A7%86%E8%A7%92-guide.pdf) · 未知年份 · math-lecture-notes
+- [topic-gaokao-advanced-高考满分突破6-概率论的公理化视角-guide.tex](../topics/gaokao-advanced/topic-gaokao-advanced-%E9%AB%98%E8%80%83%E6%BB%A1%E5%88%86%E7%AA%81%E7%A0%B46-%E6%A6%82%E7%8E%87%E8%AE%BA%E7%9A%84%E5%85%AC%E7%90%86%E5%8C%96%E8%A7%86%E8%A7%92-guide.tex) · 未知年份 · math-lecture-notes
+- [概率与统计.tex](https://github.com/jackxiang0329-source/ruoshui-gaokao-math-archive/blob/full-source-archive/mirror/mathex/chapters/%E6%A6%82%E7%8E%87%E4%B8%8E%E7%BB%9F%E8%AE%A1.tex) · 未知年份 · mathex
+- [choice_001.tex](https://github.com/jackxiang0329-source/ruoshui-gaokao-math-archive/blob/full-source-archive/mirror/mathex/database/%E6%A6%82%E7%8E%87%E4%B8%8E%E7%BB%9F%E8%AE%A1/choice_001.tex) · 未知年份 · mathex
+- [exercise_001.tex](https://github.com/jackxiang0329-source/ruoshui-gaokao-math-archive/blob/full-source-archive/mirror/mathex/database/%E6%A6%82%E7%8E%87%E4%B8%8E%E7%BB%9F%E8%AE%A1/exercise_001.tex) · 未知年份 · mathex
+
+## sequences
+
+- [topic-advanced-培优专题9-数列递推与不等式-guide.pdf](../topics/advanced/topic-advanced-%E5%9F%B9%E4%BC%98%E4%B8%93%E9%A2%989-%E6%95%B0%E5%88%97%E9%80%92%E6%8E%A8%E4%B8%8E%E4%B8%8D%E7%AD%89%E5%BC%8F-guide.pdf) · 未知年份 · math-lecture-notes
+- [topic-advanced-培优专题9-数列递推与不等式-guide.tex](../topics/advanced/topic-advanced-%E5%9F%B9%E4%BC%98%E4%B8%93%E9%A2%989-%E6%95%B0%E5%88%97%E9%80%92%E6%8E%A8%E4%B8%8E%E4%B8%8D%E7%AD%89%E5%BC%8F-guide.tex) · 未知年份 · math-lecture-notes
+- [topic-advanced-培优9-数列递推与不等式-test.pdf](../topics/advanced/topic-advanced-%E5%9F%B9%E4%BC%989-%E6%95%B0%E5%88%97%E9%80%92%E6%8E%A8%E4%B8%8E%E4%B8%8D%E7%AD%89%E5%BC%8F-test.pdf) · 未知年份 · math-lecture-notes
+- [topic-advanced-培优9-数列递推与不等式-test.tex](../topics/advanced/topic-advanced-%E5%9F%B9%E4%BC%989-%E6%95%B0%E5%88%97%E9%80%92%E6%8E%A8%E4%B8%8E%E4%B8%8D%E7%AD%89%E5%BC%8F-test.tex) · 未知年份 · math-lecture-notes
+- [topic-high-school-选必2第4章-数列-test.pdf](../topics/high-school/topic-high-school-%E9%80%89%E5%BF%852%E7%AC%AC4%E7%AB%A0-%E6%95%B0%E5%88%97-test.pdf) · 未知年份 · math-lecture-notes
+- [topic-high-school-选必2第4章-数列-test.tex](../topics/high-school/topic-high-school-%E9%80%89%E5%BF%852%E7%AC%AC4%E7%AB%A0-%E6%95%B0%E5%88%97-test.tex) · 未知年份 · math-lecture-notes
+- [topic-high-school-高二选必2-第4章-数列-guide.pdf](../topics/high-school/topic-high-school-%E9%AB%98%E4%BA%8C%E9%80%89%E5%BF%852-%E7%AC%AC4%E7%AB%A0-%E6%95%B0%E5%88%97-guide.pdf) · 未知年份 · math-lecture-notes
+- [topic-high-school-高二选必2-第4章-数列-guide.tex](../topics/high-school/topic-high-school-%E9%AB%98%E4%BA%8C%E9%80%89%E5%BF%852-%E7%AC%AC4%E7%AB%A0-%E6%95%B0%E5%88%97-guide.tex) · 未知年份 · math-lecture-notes
+- [数列.tex](https://github.com/jackxiang0329-source/ruoshui-gaokao-math-archive/blob/full-source-archive/mirror/mathex/chapters/%E6%95%B0%E5%88%97.tex) · 未知年份 · mathex
+- [exercise_001.tex](https://github.com/jackxiang0329-source/ruoshui-gaokao-math-archive/blob/full-source-archive/mirror/mathex/database/%E6%95%B0%E5%88%97/exercise_001.tex) · 未知年份 · mathex
+- [exercise_002.tex](https://github.com/jackxiang0329-source/ruoshui-gaokao-math-archive/blob/full-source-archive/mirror/mathex/database/%E6%95%B0%E5%88%97/exercise_002.tex) · 未知年份 · mathex
+- [exercise_003.tex](https://github.com/jackxiang0329-source/ruoshui-gaokao-math-archive/blob/full-source-archive/mirror/mathex/database/%E6%95%B0%E5%88%97/exercise_003.tex) · 未知年份 · mathex
+
+## trigonometry
+
+- [三角函数.tex](https://github.com/jackxiang0329-source/ruoshui-gaokao-math-archive/blob/full-source-archive/mirror/first-round-review/chapters/%E5%AF%BC%E6%95%B0/%E4%B8%89%E8%A7%92%E5%87%BD%E6%95%B0.tex) · 未知年份 · first-round-review
+- [topic-high-school-第5章-三角函数-test.pdf](../topics/high-school/topic-high-school-%E7%AC%AC5%E7%AB%A0-%E4%B8%89%E8%A7%92%E5%87%BD%E6%95%B0-test.pdf) · 未知年份 · math-lecture-notes
+- [topic-high-school-第5章-三角函数-test.tex](../topics/high-school/topic-high-school-%E7%AC%AC5%E7%AB%A0-%E4%B8%89%E8%A7%92%E5%87%BD%E6%95%B0-test.tex) · 未知年份 · math-lecture-notes
+- [topic-junior-high-第11章-三角形-guide.pdf](../topics/junior-high/topic-junior-high-%E7%AC%AC11%E7%AB%A0-%E4%B8%89%E8%A7%92%E5%BD%A2-guide.pdf) · 未知年份 · math-lecture-notes
+- [topic-junior-high-第11章-三角形-guide.tex](../topics/junior-high/topic-junior-high-%E7%AC%AC11%E7%AB%A0-%E4%B8%89%E8%A7%92%E5%BD%A2-guide.tex) · 未知年份 · math-lecture-notes
+- [topic-junior-high-第12章-全等三角形-guide.pdf](../topics/junior-high/topic-junior-high-%E7%AC%AC12%E7%AB%A0-%E5%85%A8%E7%AD%89%E4%B8%89%E8%A7%92%E5%BD%A2-guide.pdf) · 未知年份 · math-lecture-notes
+- [topic-junior-high-第12章-全等三角形-guide.tex](../topics/junior-high/topic-junior-high-%E7%AC%AC12%E7%AB%A0-%E5%85%A8%E7%AD%89%E4%B8%89%E8%A7%92%E5%BD%A2-guide.tex) · 未知年份 · math-lecture-notes
+- [topic-junior-high-第28章-锐角三角函数-guide.pdf](../topics/junior-high/topic-junior-high-%E7%AC%AC28%E7%AB%A0-%E9%94%90%E8%A7%92%E4%B8%89%E8%A7%92%E5%87%BD%E6%95%B0-guide.pdf) · 未知年份 · math-lecture-notes
+- [topic-junior-high-第28章-锐角三角函数-guide.tex](../topics/junior-high/topic-junior-high-%E7%AC%AC28%E7%AB%A0-%E9%94%90%E8%A7%92%E4%B8%89%E8%A7%92%E5%87%BD%E6%95%B0-guide.tex) · 未知年份 · math-lecture-notes
+- [topic-bridge-衔接5-锐角三角函数巩固-guide.pdf](../topics/bridge/topic-bridge-%E8%A1%94%E6%8E%A55-%E9%94%90%E8%A7%92%E4%B8%89%E8%A7%92%E5%87%BD%E6%95%B0%E5%B7%A9%E5%9B%BA-guide.pdf) · 未知年份 · math-lecture-notes
+- [topic-bridge-衔接5-锐角三角函数巩固-guide.tex](../topics/bridge/topic-bridge-%E8%A1%94%E6%8E%A55-%E9%94%90%E8%A7%92%E4%B8%89%E8%A7%92%E5%87%BD%E6%95%B0%E5%B7%A9%E5%9B%BA-guide.tex) · 未知年份 · math-lecture-notes
+- [topic-high-school-高一必修1-第5章-三角函数-guide.pdf](../topics/high-school/topic-high-school-%E9%AB%98%E4%B8%80%E5%BF%85%E4%BF%AE1-%E7%AC%AC5%E7%AB%A0-%E4%B8%89%E8%A7%92%E5%87%BD%E6%95%B0-guide.pdf) · 未知年份 · math-lecture-notes
+- [topic-high-school-高一必修1-第5章-三角函数-guide.tex](../topics/high-school/topic-high-school-%E9%AB%98%E4%B8%80%E5%BF%85%E4%BF%AE1-%E7%AC%AC5%E7%AB%A0-%E4%B8%89%E8%A7%92%E5%87%BD%E6%95%B0-guide.tex) · 未知年份 · math-lecture-notes
+- [解三角形.tex](https://github.com/jackxiang0329-source/ruoshui-gaokao-math-archive/blob/full-source-archive/mirror/mathex/chapters/%E8%A7%A3%E4%B8%89%E8%A7%92%E5%BD%A2.tex) · 未知年份 · mathex
+- [exercise_001.tex](https://github.com/jackxiang0329-source/ruoshui-gaokao-math-archive/blob/full-source-archive/mirror/mathex/database/%E8%A7%A3%E4%B8%89%E8%A7%92%E5%BD%A2/exercise_001.tex) · 未知年份 · mathex
+- [exercise_002.tex](https://github.com/jackxiang0329-source/ruoshui-gaokao-math-archive/blob/full-source-archive/mirror/mathex/database/%E8%A7%A3%E4%B8%89%E8%A7%92%E5%BD%A2/exercise_002.tex) · 未知年份 · mathex
+- [exercise_003.tex](https://github.com/jackxiang0329-source/ruoshui-gaokao-math-archive/blob/full-source-archive/mirror/mathex/database/%E8%A7%A3%E4%B8%89%E8%A7%92%E5%BD%A2/exercise_003.tex) · 未知年份 · mathex
+- [exercise_004.tex](https://github.com/jackxiang0329-source/ruoshui-gaokao-math-archive/blob/full-source-archive/mirror/mathex/database/%E8%A7%A3%E4%B8%89%E8%A7%92%E5%BD%A2/exercise_004.tex) · 未知年份 · mathex
+- [exercise_005.tex](https://github.com/jackxiang0329-source/ruoshui-gaokao-math-archive/blob/full-source-archive/mirror/mathex/database/%E8%A7%A3%E4%B8%89%E8%A7%92%E5%BD%A2/exercise_005.tex) · 未知年份 · mathex
+- [exercise_006.tex](https://github.com/jackxiang0329-source/ruoshui-gaokao-math-archive/blob/full-source-archive/mirror/mathex/database/%E8%A7%A3%E4%B8%89%E8%A7%92%E5%BD%A2/exercise_006.tex) · 未知年份 · mathex
+- [2022-05-15-解三角形.docx](https://github.com/jackxiang0329-source/ruoshui-gaokao-math-archive/blob/full-source-archive/mirror/mathpaper/%E4%B8%93%E9%A2%98/%E4%B8%89%E8%A7%92%E5%87%BD%E6%95%B0/2022-05-15-%E8%A7%A3%E4%B8%89%E8%A7%92%E5%BD%A2.docx) · 2022 · mathpaper
+

@@ -1,0 +1,45 @@
+\documentclass[UTF8,11pt,openany,fontset=fandol]{ctexbook}
+\usepackage[a4paper,margin=25mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{microtype}
+\usepackage[colorlinks=true,linkcolor=black]{hyperref}
+\allowdisplaybreaks[2]
+\setlength{\parindent}{2em}
+\title{高中数学各个击破19：导数的应用\\\large 审校重构稿（未完）}
+\author{原书：陈茂慧}
+\date{}
+\begin{document}
+\maketitle
+\tableofcontents
+\chapter{导数与函数的单调性}
+% 原分卷0101-0200，第26--163行。
+\section{导数判定单调性}
+由中值定理，$f'>0$ 推出严格递增，$f'<0$ 推出严格递减。$f'\ge0$ 直接推出非减；若任一非空子区间上导数不恒为零，则严格递增。定义域有间断时须分开讨论。
+\paragraph{原例1（待核图）} $f(x)=x/2-2\sin x$ 是奇函数，$f'(2\pi)=-3/2$，且 $x>2\pi$ 时 $f(x)\ge x/2-2>0$；未核原图选项。
+\paragraph{原例2} $f(x)=\sqrt{x^2+1}/(x-1)$，定义域为 $\mathbb R\setminus\{1\}$。求导得
+\[
+ f'(x)=-\frac{x+1}{(x-1)^2\sqrt{x^2+1}}.
+\]
+分母恒正，故递减区间为 $(-1,1)$、$(1,+\infty)$，不得跨越间断点合并。
+\paragraph{原例3（勘误）} 记 $c=5/2$。对称条件 $f(c+t)=f(c-t)$ 与 $(x-c)f'(x)<0$ 应限定后者在 $x\ne c$ 时成立，否则题设矛盾。由对称性和严格单调性，$f$ 随 $|x-c|$ 严格递减。对 $x_1<x_2$，
+\[
+ f(x_1)>f(x_2)\iff |x_1-c|<|x_2-c|
+ \iff (x_2-x_1)(x_1+x_2-5)>0.
+\]
+故等价于 $x_1+x_2>5$，选 C。原解断定两点都在对称轴右侧不成立。
+\paragraph{原例4} $f(x)=x-\tfrac13\sin2x+a\sin x$。令 $t=\cos x$，则
+\[
+ f'(x)=q(t)=5/3+at-4t^2/3.
+\]
+必要条件 $q(\pm1)\ge0$ 给出 $|a|\le1/3$。反之由凹二次函数端点最小值及内部严格正性，$f'\ge0$ 且不在任何区间恒零，故严格递增。答案 $[-1/3,1/3]$。
+\paragraph{原例5} $f(x)=(x-1)e^x-ax^2+b$，$f'(x)=x(e^x-2a)$。当 $a\le0$，先减后增，分界为0。若 $a>0$，记 $r=\ln(2a)$；两因子的符号分别在0与$r$变换。
+\[
+\begin{array}{c|c|c}
+a&\text{递增}&\text{递减}\\\hline
+0<a<1/2&(-\infty,r),(0,\infty)&(r,0)\\
+a=1/2&\mathbb R&\text{无}\\
+a>1/2&(-\infty,0),(r,\infty)&(0,r)
+\end{array}
+\]
+临界情形 $x(e^x-1)>0$ 对 $x\ne0$ 成立；常数 $b$ 不影响结论。
+\end{document}

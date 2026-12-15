@@ -1,0 +1,32 @@
+\documentclass[UTF8,11pt,openany,fontset=fandol]{ctexbook}
+\usepackage[a4paper,margin=25mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{microtype}
+\usepackage[colorlinks=true,linkcolor=black]{hyperref}
+\allowdisplaybreaks[2]
+\title{十年经典：函数与导数（理科）\\\large 审校重构稿（未完）}
+\author{原书封面及作者待核}
+\date{}
+\begin{document}
+\maketitle
+\tableofcontents
+\chapter{函数与导数：2010}
+% 原分卷201--400，第4358--4398行有识别缺失；先审校可独立核实部分。
+\section{题干缺失登记与可验证结论}
+\paragraph{第1题（待核题干）} 已知 $0<a<b$、$|\lg a|=|\lg b|$。因对数严格递增，必有 $\lg a=-\lg b$，故 $ab=1$、$a<1<b$。原文所求表达式缺失，不依据残存选项猜测答案。
+\paragraph{第2--4、6题（待核）} 条件、选项或所求量存在缺字，保留原文及来源位置，不推造题干。
+\paragraph{第5题} 已知 $f(1)=1/4$ 及 $4f(x)f(y)=f(x+y)+f(x-y)$。代 $x=1,y=0$ 得 $f(0)=1/2$。记 $u_n=2f(n)$，则 $u_0=1,u_1=1/2$，且 $u_{n+1}=u_n-u_{n-1}$。顺次得 $1,1/2,-1/2,-1,-1/2,1/2$，随后初始两项重现，因此周期为6。$2010=6\cdot335$，故 $f(2010)=1/2$。
+\section{后附解析的先行复审}
+% 原分卷401--600，第43--136行。
+\paragraph{第17题（按解析可见函数，参数条件待核）} $f(x)=\ln(1+x)-x+kx^2/2$，$x>-1$。当 $k=2$，$f(1)=\ln2$、$f'(1)=3/2$，切线 $y-\ln2=3(x-1)/2$。一般地，
+\[
+ f'(x)=\frac{x[k(x+1)-1]}{x+1}.
+\]
+若 $k\le0$，括号恒负，故在 $(-1,0)$ 增、$(0,\infty)$ 减；若 $0<k<1$，令 $r=(1-k)/k>0$，则在 $(-1,0),(r,\infty)$ 增、$(0,r)$ 减；$k=1$ 时全域严格增；$k>1$ 时 $-1<r<0$，在 $(-1,r),(0,\infty)$ 增、$(r,0)$ 减。是否允许 $k<0$ 以完整题干为准。
+\paragraph{第18题第一问（补全参数分支）} $f(x)=\ln x-ax+(1-a)/x-1$，$x>0$，有
+\[
+ f'(x)=-\frac{(x-1)(ax+a-1)}{x^2}.
+\]
+$a\le0$ 时在 $(0,1)$ 减、$(1,\infty)$ 增。$0<a<1/2$ 时令 $r=1/a-1>1$，在 $(0,1),(r,\infty)$ 减、$(1,r)$ 增。$a=1/2$ 时全域严格减。$1/2<a<1$ 时 $0<r<1$，在 $(0,r),(1,\infty)$ 减、$(r,1)$ 增。$a\ge1$ 时在 $(0,1)$ 增、$(1,\infty)$ 减。后两类原解析未列出，若完整题干另有参数限制，应以其为准。
+\paragraph{第19题} $f(x)=e^x-2x+2a$，$f'=e^x-2$，故先减后增，极小值 $2(1-\ln2+a)$ 在 $\ln2$ 取得，无极大值。设 $g=e^x-x^2+2ax-1$，则 $g'=f$。当 $a>\ln2-1$，$g'>0$，故 $x>0$ 时 $g(x)>g(0)=0$。实际在边界 $a=\ln2-1$ 时仍严格递增，因为导数仅在一个点为零；这是对原充分条件的补充，不宣称已求出使不等式成立的全部参数。
+\end{document}

@@ -1,0 +1,1001 @@
+题号	原始题源（LaTeX）	最新版题源（LaTeX）	迁出的审校说明（LaTeX）	最新版题面显式小问序列	最新版解析显式小问序列
+1	\srcA{第1章例3（原资料标2011浙江理）}	\srcA{第1章例3}		1,2	1,2
+2	\srcA{第1章例4（2013全国I理第21题第2问）}	\srcA{第1章例4}			
+3	\srcA{第1章例5}	\srcA{第1章例5}			
+4	\srcA{第1章例6}	\srcA{第1章例6}			
+5	\srcA{第1章例7}	\srcA{第1章例7}			
+6	\srcA{第1章例9}	\srcA{第1章例9}			
+7	\srcA{第1章例10}	\srcA{第1章例10}		1,2	1,2
+8	\srcB{第02题，原资料标2019西安一模；与2013广东理第21题同函数}	\srcB{第02题，与2013广东理第21题同函数}		1,2	1,2
+9	\srcA{第1章例8（原资料标2017全国II理）}	\srcA{第1章例8}			
+10	\srcA{第2章例17（原资料标2020浙江）}	\srcA{第2章例17}		1,2	1,2
+11	\srcA{第2章例21（原资料标2016天津理）}	\srcA{第2章例21}		1,2,3	1,2,3
+12	\srcC{专题一例1-1，原资料标2015--2016朝阳一模理18}	\srcC{专题一例1-1}		1,2,3	1,2,3
+13	\srcA{第3章例9，源文2180行}	\srcA{第3章例9}		1,2	1,2
+14	\srcA{第3章例10，源文2194行}	\srcA{第3章例10}			
+15	\srcA{第3章例12，源文2232行}	\srcA{第3章例12}			
+16	\srcA{第3章例13，源文2238行}	\srcA{第3章例13}			
+17	\srcA{第3章例14，源文2248行}	\srcA{第3章例14；第二问编者重构}	，不另计题数	1,2	1,2
+18	\srcA{第3章例17，源文2337行}	\srcA{第3章例17}		1,2	1,2
+19	\srcA{第3章例18（原资料标2018全国I理）}	\srcA{第3章例18}		1,2	1,2
+20	\srcA{第3章例19（原资料标2014湖南理）}	\srcA{第3章例19}		1,2	1,2
+21	\srcB{03题，源文99行；与2013福建理第17题共享函数}	\srcB{03题，与2013福建理第17题共享函数}		1,2,3	1,2,3
+22	\srcB{25题，源文1380行，原资料标2019福州一模}	\srcB{25题；编者重构}	原资料求导的中间行有符号误植，按正确导数展开。	1,2	1,2
+23	\srcB{05题，源文229行}	\srcB{05题}		1,2	1,2
+24	\srcB{06题，源文277行}	\srcB{06题}		1,2	1,2
+25	\srcB{07题，源文335行}	\srcB{07题}		1,2	1,2
+26	\srcB{09题，源文467行}	\srcB{09题}		1,2	1,2
+27	\srcB{10题，源文513行}	\srcB{10题}		1,2	1,2
+28	\srcB{12题，源文645行}	\srcB{12题}		1,2	1,2
+29	\srcB{13题，源文695行}	\srcB{13题}		1,2	1,2
+30	\srcB{15题，源文777行（原资料标2014天津）}	\srcB{15题}		1,2	1,2
+31	\srcB{16题，源文817行（原资料标2018新课标I）}	\srcB{16题}		1,2	1,2
+32	\srcB{17题，源文863行（原资料标2018新课标III）}	\srcB{17题}		1,2	1,2
+33	\srcB{19题，源文978行（原资料标2017新课标III）}	\srcB{19题}		1,2	1,2
+34	\srcB{20题，源文1028行（原资料标2015新课标I）}	\srcB{20题}		1,2	1,2
+35	\srcB{23题，源文1208行}	\srcB{23题}		1,2	1,2
+36	\srcB{24题，源文1294行（原资料标2015天津；含2015天津文科第20题的推广模型）}	\srcB{24题，改编}		1,2,3	1,2,3
+37	\srcB{26题，源文1436行}	\srcB{26题}		1,2	1,2
+38	\srcB{27题，源文1484行；与21号书第2章例22同核心}	\srcB{27题，与21号书第2章例22同核心}		1,2	1,2
+39	\srcB{34题，源文1811行}	\srcB{34题}	原资料末行的右开区间应改为右闭。	1,2	1,2
+40	\srcB{35题，源文1865行}	\srcB{35题；第二问编者扩展}		1,2	1,2
+41	\srcB{36题，源文1942行（原资料标2016新课标I）；合并21号书重复出处}	\srcB{36题}		1,2	1,2
+42	\srcA{第2章例23，源文1561行（原资料标2020全国III理）}	\srcA{第2章例23}		1,2	1,2
+43	\srcA{第2章例24，源文1583行（原资料标2015全国I理）}	\srcA{第2章例24}			
+44	\srcA{第2章例25，源文1603行}	\srcA{第2章例25}		1,2	1,2
+45	\srcA{第2章例27，源文1653行（原资料标2017全国I理）}	\srcA{第2章例27}		1,2	1,2
+46	\srcA{第2章例31，源文1807行}	\srcA{第2章例31}			
+47	\srcA{第2章例32，源文1823行（原资料标2018浙江）}	\srcA{第2章例32}		1,2	1,2
+48	\srcA{第4章例8，源文2864行（原资料标2014全国I理）}	\srcA{第4章例8}		1,2	1,2
+49	\srcA{第4章例10，源文2899行（原资料标2012山东理）}	\srcA{第4章例10}		1,2,3	1,2,3
+50	\srcA{第4章例14，源文3010行（原资料标2012辽宁理）}	\srcA{第4章例14}		1,2	1,2
+51	\srcA{第4章例18，源文3115行（原资料标2011湖北理）}	\srcA{第4章例18}		1,2,3	1,2,3
+52	\srcA{第4章例19，源文3155行（原资料标2012湖北理）}	\srcA{第4章例19；第二、三问编者重构}		1,2,3	1,2,3
+53	\srcA{第4章例31，源文3533行（原资料标2020全国II理）}	\srcA{第4章例31}		1,2,3	1,2,3
+54	\srcA{第4章例34，源文3590行（原资料标2015湖北理）}	\srcA{第4章例34}		1,2,3	1,2,3
+55	\srcA{第4章例41，源文3716行}	\srcA{第4章例41}		1,2	1,2
+56	\srcA{第4章例42，源文3732行}	\srcA{第4章例42}		1,2,3	1,2,3
+57	\srcA{第1章例16，417行}	\srcA{第1章例16}		1,2	1,2
+58	\srcA{第1章例20，519行（原资料标2016四川理）}	\srcA{第1章例20}		1,2	1,2
+59	\srcA{第1章例21，535行（原资料标2013辽宁文）}	\srcA{第1章例21；第一问编者扩展}		1,2	1,2
+60	\srcA{第1章例22，571行（原资料标2021八省联考）}	\srcA{第1章例22}		1,2	1,2
+61	\srcA{第1章例23，607行（原资料标2020全国I理）}	\srcA{第1章例23}		1,2	1,2
+62	\srcA{第1章例26，687行（原资料标2020新高考山东、海南）}	\srcA{第1章例26}			
+63	\srcA{第1章例27，721行（原资料标2019浙江）}	\srcA{第1章例27}		1,2	1,2
+64	\srcA{第4章例6，2798行}	\srcA{第4章例6}		1,2,3	1,2,3
+65	\srcA{第4章例20，3185行}	\srcA{第4章例20}		1,2,3	1,2,3
+66	\srcA{第4章例21，3219行}	\srcA{第4章例21}			
+67	\srcC{专题五例2-2，4504行（原资料标2015--2016丰台一模）}	\srcC{专题五例2-2，第一问编者改编}		1,2,3	1,2,3
+68	\srcA{第2章例10，1172行（原资料标2017山东理）}	\srcA{第2章例10}			
+69	\srcA{第2章例13，1206行（原资料标2014浙江理）}	\srcA{第2章例13}		1,2	1,2
+70	\srcA{第2章例14，1240行（原资料标2012广东理）}	\srcA{第2章例14}		1,2	1,2
+71	\srcA{第2章例18，1382行（原资料标2013浙江理）}	\srcA{第2章例18；编者扩展}			
+72	\srcA{第2章例20，1428行}	\srcA{第2章例20}		1,2	1,2
+73	\srcA{第2章例34，1867行（原资料标2012福建理）}	\srcA{第2章例34}		1,2	1,2
+74	\srcC{专题一例1-2，166行（原资料标2015--2016海淀一模）}	\srcC{专题一例1-2}		1,2,3	1,2,3
+75	\srcC{专题一例2-1，722行}	\srcC{专题一例2-1}		1,2,3	1,2,3
+76	\srcC{专题二例2-1，1414行（原资料标2015--2016朝阳一模）}	\srcC{专题二例2-1}		1,2,3	1,2,3
+77	\srcC{专题二例2-2，1469行（原资料标2015--2016东城期末）}	\srcC{专题二例2-2}		1,2,3	1,2,3
+78	\srcC{专题二例3-1，1653行}	\srcC{专题二例3-1}		1,2	1,2
+79	\srcC{专题三例3-2，2401行（原资料标2015--2016朝阳期中）}	\srcC{专题三例3-2}		1,2	1,2
+80	\srcA{第4章例36，3630行}	\srcA{第4章例36}		1,2,3	1,2,3
+81	\srcA{第2章例29，1743行（原资料标2016江苏理）}	\srcA{第2章例29}			
+82	\srcA{第2章例30，1775行（原资料标2015四川理）}	\srcA{第2章例30}		1,2	1,2
+83	\srcA{第3章例3，2044行}	\srcA{第3章例3}		1,2	1,2
+84	编者原创（系统终审第23轮，替换被第908题覆盖的原题）	编者原创		1,2	1,2
+85	\srcA{第3章例16，2325行（编者增设第2问）}	\srcA{第3章例16，改编}		1,2	1,2
+86	\srcA{第3章例25，2502行}	\srcA{第3章例25}		1,2	1,2
+87	\srcA{第3章例28，2572行}	\srcA{第3章例28}		1,2	1,2
+88	\srcA{第3章例29，2584行}	\srcA{第3章例29}			
+89	\srcA{第3章例30，2594行}	\srcA{第3章例30}		1,2	1,2
+90	\srcA{第3章例31，2624行（原资料标2020天津理）}	\srcA{第3章例31；编者扩展}			
+91	\srcC{专题四例2-1，3039行（原资料标2015--2016房山二模）}	\srcC{专题四例2-1；第二问编者扩展}		1,2	1,2
+92	\srcC{专题四例4-2，3673行（原资料标2015--2016房山一模）}	\srcC{专题四例4-2；第三问编者扩展}		1,2,3	1,2,3
+93	\srcC{专题四例5-2，3822行（原资料标2015--2016丰台一模）}	\srcC{专题四例5-2；第三问编者扩展}		1,2,3	1,2,3
+94	\srcA{第4章例4，2763行}	\srcA{第4章例4}		1,2	1,2
+95	\srcA{第4章例7，2840行}	\srcA{第4章例7}		1,2	1,2
+96	编者原创（系统终审第24轮，替换被第401题覆盖的原题）	编者原创		1,2,3	1,2,3
+97	\srcA{第4章例12，2930行（原资料标2014湖北理）}	\srcA{第4章例12}		1,2	1,2
+98	\srcA{第4章例13，2958行（原资料标2014全国II理）}	\srcA{第4章例13}		1,2,3	1,2,3
+99	编者原创（系统终审第25轮，替换被第621题覆盖的原题）	编者原创		1,2	1,2
+100	\srcA{第4章例22，3237行}	\srcA{第4章例22}		1,2,3	1,2,3
+101	\srcA{第4章例23，3265行}	\srcA{第4章例23}			
+102	\srcA{第4章例26，3395行}	\srcA{第4章例26}		1,2,3	1,2,3
+103	\srcA{第4章例28，3465行（原资料标2017浙江；订正第1问方向）}	\srcA{第4章例28，改编}		1,2,3	1,2,3
+104	\srcA{第4章例32，3551行（订正求和通项指数，第1问改为值域与根数）}	\srcA{第4章例32，改编}		1,2,3	1,2,3
+105	\srcA{第4章例37，3644行}	\srcA{第4章例37}		1,2	1,2
+106	\srcA{第4章例39，3684行}	\srcA{第4章例39}		1,2,3	1,2,3
+107	编者原创（系统终审第25轮，替换被第871题覆盖的原题）	编者原创		1,2	1,2
+108	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2021/beijing.tex}{2021年北京卷第19题（仓库真题索引）}	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2021/beijing.tex}{2021年北京卷第19题（据整理本）}		1,2	1,2
+109	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2021/national_paper_a_science.tex}{2021年全国甲卷理科第21题（仓库真题索引）}	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2021/national_paper_a_science.tex}{2021年全国甲卷理科第21题（据整理本）}		1,2	1,2
+110	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2021/national_paper_a_liberal.tex}{2021年全国甲卷文科第20题（仓库真题索引）}	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2021/national_paper_a_liberal.tex}{2021年全国甲卷文科第20题（据整理本）}		1,2	1,2
+111	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2021/national_paper_b_science.tex}{2021年全国乙卷理科第20题（仓库真题索引）}	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2021/national_paper_b_science.tex}{2021年全国乙卷理科第20题（据整理本）}		1,2	1,2
+112	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2021/national_paper_b_liberal.tex}{2021年全国乙卷文科第21题（仓库真题索引）}	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2021/national_paper_b_liberal.tex}{2021年全国乙卷文科第21题（据整理本）}		1,2	1,2
+113	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2021/tianjin.tex}{2021年天津卷第20题（仓库真题索引）}	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2021/tianjin.tex}{2021年天津卷第20题（据整理本）}		1,2,3	1,2,3
+114	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2021/new_gaokao_paper_1.tex}{2021年新高考I卷第22题（仓库真题索引）}	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2021/new_gaokao_paper_1.tex}{2021年新高考I卷第22题（据整理本）}		1,2	1,2
+115	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2021/zhejiang.tex}{2021年浙江卷第22题（仓库真题索引）}	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2021/zhejiang.tex}{2021年浙江卷第22题（据整理本）}		1,2,3	1,2,3
+116	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2022/beijing.tex}{2022年北京卷第20题（仓库真题索引）}	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2022/beijing.tex}{2022年北京卷第20题（据整理本）}		1,2,3	1,2,3
+117	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2022/national_paper_a_science.tex}{2022年全国甲卷理科第21题（仓库真题索引）}	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2022/national_paper_a_science.tex}{2022年全国甲卷理科第21题（据整理本）}		1,2	1,2
+118	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2022/national_paper_a_liberal.tex}{2022年全国甲卷文科第20题（仓库真题索引）}	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2022/national_paper_a_liberal.tex}{2022年全国甲卷文科第20题（据整理本）}		1,2	1,2
+119	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2022/national_paper_b_science.tex}{2022年全国乙卷理科第21题（仓库真题索引）}	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2022/national_paper_b_science.tex}{2022年全国乙卷理科第21题（据整理本）}		1,2	1,2
+120	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2022/tianjin.tex}{2022年天津卷第20题（仓库真题索引）}	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2022/tianjin.tex}{2022年天津卷第20题（据整理本）}		1,2	1,2
+121	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2022/new_gaokao_paper_1.tex}{2022年新高考I卷第22题（仓库真题索引）}	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2022/new_gaokao_paper_1.tex}{2022年新高考I卷第22题（据整理本）}		1,2	1,2
+122	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2022/new_gaokao_paper_2.tex}{2022年新高考II卷第22题（仓库真题索引）}	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2022/new_gaokao_paper_2.tex}{2022年新高考II卷第22题（据整理本）}		1,2,3	1,2,3
+123	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2022/zhejiang.tex}{2022年浙江卷第22题（仓库真题索引）}	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2022/zhejiang.tex}{2022年浙江卷第22题（据整理本）}		1,2	1,2
+124	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2023/beijing.tex}{2023年北京卷第20题（仓库真题索引）}	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2023/beijing.tex}{2023年北京卷第20题（据整理本）}		1,2,3	1,2,3
+125	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2023/national_paper_a_science.tex}{2023年全国甲卷理科第21题（仓库真题索引）}	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2023/national_paper_a_science.tex}{2023年全国甲卷理科第21题（据整理本）}		1,2	1,2
+126	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2023/national_paper_b_science.tex}{2023年全国乙卷理科第21题（仓库真题索引）}	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2023/national_paper_b_science.tex}{2023年全国乙卷理科第21题（据整理本）}		1,2,3	1,2,3
+127	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2023/shanghai.tex}{2023年上海卷第21题（仓库真题索引）}	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2023/shanghai.tex}{2023年上海卷第21题（据整理本）}		1,2,3	1,2,3
+128	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2023/tianjin.tex}{2023年天津卷第20题（仓库真题索引）}	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2023/tianjin.tex}{2023年天津卷第20题（据整理本）}		1,2,3	1,2,3
+129	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2023/new_gaokao_paper_1.tex}{2023年新高考I卷第19题（仓库真题索引）}	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2023/new_gaokao_paper_1.tex}{2023年新高考I卷第19题（据整理本）}		1,2	1,2
+130	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2023/new_gaokao_paper_2.tex}{2023年新高考II卷第22题（仓库真题索引）}	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2023/new_gaokao_paper_2.tex}{2023年新高考II卷第22题（据整理本）}		1,2	1,2
+131	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2024/beijing.tex}{2024年北京卷第20题（仓库真题索引）}	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2024/beijing.tex}{2024年北京卷第20题（据整理本）}		1,2,3	1,2,3
+132	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2024/national_paper_a_science.tex}{2024年全国甲卷理科第21题（仓库真题索引）}	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2024/national_paper_a_science.tex}{2024年全国甲卷理科第21题（据整理本）}		1,2	1,2
+133	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2024/shanghai.tex}{2024年上海卷第21题（仓库真题索引）}	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2024/shanghai.tex}{2024年上海卷第21题（据整理本）}		1,2,3	1,2,3
+134	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2024/tianjin.tex}{2024年天津卷第20题（仓库真题索引）}	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2024/tianjin.tex}{2024年天津卷第20题（据整理本）}		1,2,3	1,2,3
+135	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2024/new_gaokao_paper_1.tex}{2024年新高考I卷第18题（仓库真题索引）}	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2024/new_gaokao_paper_1.tex}{2024年新高考I卷第18题（据整理本）}		1,2,3	1,2,3
+136	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2024/new_gaokao_paper_2.tex}{2024年新高考II卷第16题（仓库真题索引）}	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2024/new_gaokao_paper_2.tex}{2024年新高考II卷第16题（据整理本）}		1,2	1,2
+137	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2025/beijing.tex}{2025年北京卷第20题（仓库真题索引）}	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2025/beijing.tex}{2025年北京卷第20题（据整理本）}	\par\textbf{勘误：}固定题源的解析将 $l_1,l_2$ 的截距编号互换，因而给出相反数的值域。若原卷实际规定 $l_1,l_2$ 分别对应 $x_1,x_2$，则答案为 $[(e^2-1)/(e^2+1),1)$；本轮再次核对固定提交的题源正文，确认其中题面确实按法线、切线的顺序编号，与该题源解析不一致。本册按现有题面编号作答，原卷影印件尚待核验。	1,2,3	1,2,3
+138	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2025/national_paper_2.tex}{2025年全国II卷第18题（仓库真题索引）}	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2025/national_paper_2.tex}{2025年全国II卷第18题（据整理本）}		1,2	1,2
+139	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2025/shanghai.tex}{2025年上海卷第19题（仓库真题索引）}	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2025/shanghai.tex}{2025年上海卷第19题（据整理本）}		1,2	1,2
+140	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2025/tianjin.tex}{2025年天津卷第20题（仓库真题索引）}	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2025/tianjin.tex}{2025年天津卷第20题（据整理本）}		1,2	1,2
+141	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2026/beijing.tex}{2026年北京卷第20题（仓库真题索引）}	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2026/beijing.tex}{2026年北京卷第20题（据整理本）}		1,2,3	1,2,3
+142	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2026/national_paper_2.tex}{2026年全国II卷第19题（仓库真题索引）}	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2026/national_paper_2.tex}{2026年全国II卷第19题（据整理本）}		1,2,3	1,2,3
+143	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2026/shanghai.tex}{2026年上海卷第19题（仓库真题索引）}	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2026/shanghai.tex}{2026年上海卷第19题（据整理本）}		1,2	1,2
+144	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2026/tianjin.tex}{2026年天津卷第20题（仓库真题索引）}	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2026/tianjin.tex}{2026年天津卷第20题（据整理本）}		1,2,3	1,2,3
+145	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2018/beijing_science.tex}{2018年北京卷理科第18题（仓库真题索引）}	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2018/beijing_science.tex}{2018年北京卷理科第18题（据整理本）}		1,2	1,2
+146	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2018/jiangsu.tex}{2018年江苏卷第19题（仓库真题索引）}	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2018/jiangsu.tex}{2018年江苏卷第19题（据整理本）}		1,2,3	1,2,3
+147	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2018/tianjin_science.tex}{2018年天津卷理科第20题（仓库真题索引）}	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2018/tianjin_science.tex}{2018年天津卷理科第20题（据整理本）}		1,2,3	1,2,3
+148	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2018/tianjin_liberal.tex}{2018年天津卷文科第20题（仓库真题索引）}	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2018/tianjin_liberal.tex}{2018年天津卷文科第20题（据整理本）}		1,2,3	1,2,3
+149	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2019/beijing_science.tex}{2019年北京卷理科第19题（仓库真题索引）}	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2019/beijing_science.tex}{2019年北京卷理科第19题（据整理本）}		1,2,3	1,2,3
+150	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2019/jiangsu.tex}{2019年江苏卷第19题（仓库真题索引）}	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2019/jiangsu.tex}{2019年江苏卷第19题（据整理本）}		1,2,3	1,2,3
+151	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2019/national_paper_1_science.tex}{2019年全国I卷理科第20题（仓库真题索引）}	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2019/national_paper_1_science.tex}{2019年全国I卷理科第20题（据整理本）}		1,2	1,2
+152	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2019/national_paper_2_science.tex}{2019年全国II卷理科第20题（仓库真题索引）}	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2019/national_paper_2_science.tex}{2019年全国II卷理科第20题（据整理本）}		1,2	1,2
+153	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2019/national_paper_2_liberal.tex}{2019年全国II卷文科第21题（仓库真题索引）}	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2019/national_paper_2_liberal.tex}{2019年全国II卷文科第21题（据整理本）}	两道真题分别训练公切线与极值、倒数对称性，保留题面和独立解析，供对照学习。	1,2	1,2
+154	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2019/national_paper_3_science.tex}{2019年全国III卷理科第20题（仓库真题索引）}	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2019/national_paper_3_science.tex}{2019年全国III卷理科第20题（据整理本）}		1,2	1,2
+155	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2019/tianjin_liberal.tex}{2019年天津卷文科第20题（仓库真题索引）}	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2019/tianjin_liberal.tex}{2019年天津卷文科第20题（据整理本）}		1,2	1,2
+156	\srcC{专题训练，源文208行（编者强化第2问存在性）}	\srcC{专题训练，改编}		1,2	1,2
+157	\srcC{专题训练，源文304行}	\srcC{专题训练}		1,2,3	1,2,3
+158	\srcC{专题训练，源文376行}	\srcC{专题训练}		1,2,3	1,2,3
+159	\srcC{专题训练，源文890行}	\srcC{专题训练}		1,2	1,2
+160	\srcC{专题训练，源文1512行}	\srcC{专题训练}		1,2	1,2
+161	\srcC{专题训练，源文1579行}	\srcC{专题训练}		1,2	1,2
+162	\srcC{专题训练，源文2086行}	\srcC{专题训练}		1,2	1,2
+163	\srcC{专题训练，源文2140行}	\srcC{专题训练}		1,2	1,2
+164	\srcC{专题训练，源文2455行}	\srcC{专题训练}		1,2	1,2
+165	\srcC{专题训练，源文2789行}	\srcC{专题训练}		1,2,3	1,2,3
+166	\srcC{专题训练，源文2912行（编者推广第2问）}	\srcC{专题训练，改编}		1,2	1,2
+167	\srcC{专题训练，源文3015行}	\srcC{专题训练}		1,2,3	1,2,3
+168	\srcC{专题训练，源文3182行}	\srcC{专题训练}		1,2	1,2
+169	\srcC{专题训练，源文3304行}	\srcC{专题训练}		1,2,3	1,2,3
+170	\srcC{专题训练，源文3362行}	\srcC{专题训练}		1,2	1,2
+171	\srcC{专题训练，源文4133行（编者强化第3问最优上界）}	\srcC{专题训练，改编}		1,2,3	1,2,3
+172	\srcC{专题训练，源文4189行}	\srcC{专题训练}		1,2,3	1,2,3
+173	\srcC{专题训练，源文4229行}	\srcC{专题训练}		1,2,3	1,2,3
+174	\srcC{专题训练，源文4553行}	\srcC{专题训练；第二、三问编者重构}		1,2,3	1,2,3
+175	\srcC{专题训练，源文4688行}	\srcC{专题训练}		1,2	1,2
+176	\srcC{专题训练，源文4777行}	\srcC{专题训练}		1,2,3	1,2,3
+177	\srcC{专题训练，源文4890行}	\srcC{专题训练}		1,2,3	1,2,3
+178	\srcC{专题训练，源文4971行（编者强化第2问）}	\srcC{专题训练，改编}		1,2,3	1,2,3
+179	\srcC{专题训练，源文5350行}	\srcC{专题训练}		1,2	1,2
+180	\srcC{专题训练，源文5902行}	\srcC{专题训练}		1,2,3	1,2,3
+181	\srcC{专题训练，源文5952行}	\srcC{专题训练}		1,2	1,2
+182	\srcC{专题训练，源文7671行}	\srcC{专题训练}		1,2	1,2
+183	\srcC{专题训练，源文7905行；同2013四川理科第21题}	\srcC{专题训练，同2013四川理科第21题}		1,2,3	1,2,3
+184	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2017/beijing_science.tex}{2017年北京卷理科第19题（仓库真题索引）}	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2017/beijing_science.tex}{2017年北京卷理科第19题（据整理本）}		1,2	1,2
+185	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2017/jiangsu.tex}{2017年江苏卷第20题（仓库真题索引）}	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2017/jiangsu.tex}{2017年江苏卷第20题（据整理本）}		1,2,3	1,2,3
+186	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2017/national_paper_1_liberal.tex}{2017年全国I卷文科第21题（仓库真题索引）}	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2017/national_paper_1_liberal.tex}{2017年全国I卷文科第21题（据整理本）}		1,2	1,2
+187	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2017/national_paper_2_liberal.tex}{2017年全国II卷文科第21题（仓库真题索引）}	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2017/national_paper_2_liberal.tex}{2017年全国II卷文科第21题（据整理本）}		1,2	1,2
+188	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2017/national_paper_3_science.tex}{2017年全国III卷理科第21题（仓库真题索引）}	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2017/national_paper_3_science.tex}{2017年全国III卷理科第21题（据整理本）}		1,2	1,2
+189	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2017/shandong_liberal.tex}{2017年山东卷文科第20题（仓库真题索引）}	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2017/shandong_liberal.tex}{2017年山东卷文科第20题（据整理本）}		1,2	1,2
+190	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2017/tianjin_science.tex}{2017年天津卷理科第20题（仓库真题索引）}	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2017/tianjin_science.tex}{2017年天津卷理科第20题（据整理本）}		1,2,3	1,2,3
+191	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2017/tianjin_liberal.tex}{2017年天津卷文科第19题（仓库真题索引）}	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2017/tianjin_liberal.tex}{2017年天津卷文科第19题（据整理本）}		1,2	1,2
+192	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2020/beijing.tex}{2020年北京卷第19题（仓库真题索引）}	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2020/beijing.tex}{2020年北京卷第19题（据整理本）}		1,2	1,2
+193	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2020/jiangsu.tex}{2020年江苏卷第19题（仓库真题索引）}	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2020/jiangsu.tex}{2020年江苏卷第19题（据整理本）}		1,2,3	1,2,3
+194	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2020/national_paper_1_liberal.tex}{2020年全国I卷文科第20题（仓库真题索引）}	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2020/national_paper_1_liberal.tex}{2020年全国I卷文科第20题（据整理本）}		1,2	1,2
+195	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2020/national_paper_2_liberal.tex}{2020年全国II卷文科第21题（仓库真题索引）}	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2020/national_paper_2_liberal.tex}{2020年全国II卷文科第21题（据整理本）}		1,2	1,2
+196	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2020/national_paper_3_liberal.tex}{2020年全国III卷文科第20题（仓库真题索引）}	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2020/national_paper_3_liberal.tex}{2020年全国III卷文科第20题（据整理本）}		1,2	1,2
+197	编者原创（系统终审第29轮，替换被第596题覆盖的原题）	编者原创		1,2	1,2
+198	\srcA{第3章例5，2072行}	\srcA{第3章例5}			
+199	\srcA{第3章例26，2524行}	\srcA{第3章例26}			
+200	编者原创（系统终审第29轮，替换与第842题重复的原题）	编者原创		1,2	1,2
+201	\srcD{源文114行}	\srcD{}		1,2	1,2
+202	编者原创（系统终审第30轮，替换与第205题双根和结论缩放等价的原题）	编者原创		1,2,3	1,2,3
+203	\srcD{源文234行（编者强化根积与根和单调性）}	\srcD{第三问编者重构}		1,2,3	1,2,3
+204	\srcD{源文357行}	\srcD{}		1,2	1,2
+205	\srcD{源文407行}	\srcD{}	第216题经换元后也出现 $\ln t-t$ 的等值方程，但重点另为根距的参数单调性和精确值域，保留独立训练。	1,2	1,2
+206	\srcD{源文453行}	\srcD{}		1,2	1,2
+207	\srcD{源文512行}	\srcD{}		1,2	1,2
+208	\srcD{源文654行}	\srcD{}		1,2	1,2
+209	\srcD{源文868行}	\srcD{}		1,2	1,2
+210	\srcD{源文908行}	\srcD{}		1,2	1,2
+211	\srcD{源文1166行}	\srcD{改编}		1,2	1,2
+212	\srcD{源文1274行}	\srcD{}		1,2	1,2
+213	\srcD{源文1444行}	\srcD{改编}		1,2	1,2
+214	\srcD{源文1645行}	\srcD{}		1,2	1,2
+215	\srcD{源文1703行（编者改编，替换与第212题平移等价的第二问）}	\srcD{改编}		1,2	1,2
+216	\srcD{源文1830行（编者强化根距单调性）}	编者原创		1,2,3	1,2,3
+217	\srcE{源文9627行}	\srcE{}		1,2	1,2
+218	\srcE{源文9635行（编者强化差商余项锐界）}	\srcE{改编}		1,2	1,2
+219	\srcE{源文9641行}	\srcE{}		1,2	1,2
+220	\srcE{源文9653行（编者改编，替换与第687题取负平移等价的第二问）}	\srcE{改编}		1,2	1,2
+221	\srcE{源文9675行}	编者原创（终审重构）		1,2	1,2
+222	\srcE{源文9689行（编者改编，避开第232、273题等价根和设问）}	\srcE{改编}		1,2	1,2
+223	\srcE{源文9695行}	\srcE{}		1,2	1,2
+224	\srcE{源文9717行}	\srcE{}		1,2	1,2
+225	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2010/anhui_science.tex}{2010年安徽卷理科第17题（仓库真题索引）}	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2010/anhui_science.tex}{2010年安徽卷理科第17题（据整理本）}		1,2	1,2
+226	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2010/chongqing_science.tex}{2010年重庆卷理科第18题（仓库真题索引）}	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2010/chongqing_science.tex}{2010年重庆卷理科第18题（据整理本）}		1,2	1,2
+227	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2010/hunan_liberal.tex}{2010年湖南卷文科第21题（仓库真题索引）}	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2010/hunan_liberal.tex}{2010年湖南卷文科第21题（据整理本）}		1,2	1,2
+228	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2010/jiangsu.tex}{2010年江苏卷第20题（仓库真题索引）}	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2010/jiangsu.tex}{2010年江苏卷第20题（据整理本）}		1,2	1,2
+229	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2010/liaoning_science.tex}{2010年辽宁卷理科第21题（仓库真题索引）}	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2010/liaoning_science.tex}{2010年辽宁卷理科第21题（据整理本）}		1,2	1,2
+230	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2010/shandong_science.tex}{2010年山东卷理科第22题（仓库真题索引）}	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2010/shandong_science.tex}{2010年山东卷理科第22题（据整理本）}		1,2	1,2
+231	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2010/shaanxi_science.tex}{2010年陕西卷理科第23题（仓库真题索引）}	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2010/shaanxi_science.tex}{2010年陕西卷理科第23题（据整理本）}		1,2,3	1,2,3
+232	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2010/tianjin_science.tex}{2010年天津卷理科第21题（仓库真题索引）}	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2010/tianjin_science.tex}{2010年天津卷理科第21题（据整理本）}		1,2,3	1,2,3
+233	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2010/zhejiang_science.tex}{2010年浙江卷理科第22题（仓库真题索引）}	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2010/zhejiang_science.tex}{2010年浙江卷理科第22题（据整理本）}		1,2	1,2
+234	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2010/syllabus_paper_1_liberal.tex}{2010年 Syllabus Paper 1 卷文科第21题（仓库真题索引）}	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2010/syllabus_paper_1_liberal.tex}{2010年 Syllabus Paper 1 卷文科第21题（据整理本）}		1,2	1,2
+235	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2011/beijing_science.tex}{2011年北京卷理科第18题（仓库真题索引）}	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2011/beijing_science.tex}{2011年北京卷理科第18题（据整理本）}		1,2	1,2
+236	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2011/chongqing_science.tex}{2011年重庆卷理科第18题（仓库真题索引）}	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2011/chongqing_science.tex}{2011年重庆卷理科第18题（据整理本）}		1,2	1,2
+237	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2011/fujian_liberal.tex}{2011年福建卷文科第22题（仓库真题索引）}	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2011/fujian_liberal.tex}{2011年福建卷文科第22题（据整理本）}		1,2,3	1,2,3
+238	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2011/jiangsu.tex}{2011年江苏卷第19题（仓库真题索引）}	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2011/jiangsu.tex}{2011年江苏卷第19题（据整理本）}		1,2	1,2
+239	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2011/liaoning_science.tex}{2011年辽宁卷理科第20题（仓库真题索引）}	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2011/liaoning_science.tex}{2011年辽宁卷理科第20题（据整理本）}		1,2,3	1,2,3
+240	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2011/shaanxi_science.tex}{2011年陕西卷理科第23题（仓库真题索引）}	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2011/shaanxi_science.tex}{2011年陕西卷理科第23题（据整理本）}		1,2,3	1,2,3
+241	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2011/sichuan_science.tex}{2011年四川卷理科第22题（仓库真题索引）}	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2011/sichuan_science.tex}{2011年四川卷理科第22题（据整理本）}		1,2,3	1,2,3
+242	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2011/tianjin_liberal.tex}{2011年天津卷文科第19题（仓库真题索引）}	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2011/tianjin_liberal.tex}{2011年天津卷文科第19题（据整理本）}		1,2,3	1,2,3
+243	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2011/zhejiang_liberal.tex}{2011年浙江卷文科第21题（仓库真题索引）}	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2011/zhejiang_liberal.tex}{2011年浙江卷文科第21题（据整理本）}		1,2	1,2
+244	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2011/syllabus_liberal.tex}{2011年全国大纲卷文科第21题（仓库真题索引）}	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2011/syllabus_liberal.tex}{2011年全国大纲卷文科第21题（据整理本）}		1,2	1,2
+245	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2012/anhui_science.tex}{2012年安徽卷理科第19题（仓库真题索引）}	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2012/anhui_science.tex}{2012年安徽卷理科第19题（据整理本）}		1,2	1,2
+246	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2012/beijing_science.tex}{2012年北京卷理科第18题（仓库真题索引）}	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2012/beijing_science.tex}{2012年北京卷理科第18题（据整理本）}		1,2	1,2
+247	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2012/hubei_liberal.tex}{2012年湖北卷文科第22题（仓库真题索引）}	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2012/hubei_liberal.tex}{2012年湖北卷文科第22题（据整理本）}		1,2,3	1,2,3
+248	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2012/jiangsu.tex}{2012年江苏卷第18题（仓库真题索引）}	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2012/jiangsu.tex}{2012年江苏卷第18题（据整理本）}		1,2,3	1,2,3
+249	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2012/syllabus_science.tex}{2012年全国大纲卷理科第20题（仓库真题索引）}	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2012/syllabus_science.tex}{2012年全国大纲卷理科第20题（据整理本）}		1,2	1,2
+250	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2012/syllabus_liberal.tex}{2012年全国大纲卷文科第21题（仓库真题索引）}	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2012/syllabus_liberal.tex}{2012年全国大纲卷文科第21题（据整理本）}		1,2	1,2
+251	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2012/tianjin_liberal.tex}{2012年天津卷文科第20题（仓库真题索引）}	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2012/tianjin_liberal.tex}{2012年天津卷文科第20题（据整理本）}		1,2,3	1,2,3
+252	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2012/new_curriculum_science.tex}{2012年新课标全国卷理科第21题（仓库真题索引）}	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2012/new_curriculum_science.tex}{2012年新课标全国卷理科第21题（据整理本）}		1,2	1,2
+253	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2012/new_curriculum_liberal.tex}{2012年新课标全国卷文科第21题（仓库真题索引）}	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2012/new_curriculum_liberal.tex}{2012年新课标全国卷文科第21题（据整理本）}		1,2	1,2
+254	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2012/zhejiang_science.tex}{2012年浙江卷理科第22题（仓库真题索引）}	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2012/zhejiang_science.tex}{2012年浙江卷理科第22题（据整理本）}		1,2	1,2
+255	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2013/beijing_science.tex}{2013年北京卷理科第18题（仓库真题索引）}	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2013/beijing_science.tex}{2013年北京卷理科第18题（据整理本）}		1,2	1,2
+256	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2013/chongqing_science.tex}{2013年重庆卷理科第17题（仓库真题索引）}	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2013/chongqing_science.tex}{2013年重庆卷理科第17题（据整理本）}		1,2	1,2
+257	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2013/fujian_liberal.tex}{2013年福建卷文科第22题（仓库真题索引）}	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2013/fujian_liberal.tex}{2013年福建卷文科第22题（据整理本）}		1,2,3	1,2,3
+258	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2013/hunan_liberal.tex}{2013年湖南卷文科第21题（仓库真题索引）}	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2013/hunan_liberal.tex}{2013年湖南卷文科第21题（据整理本）}		1,2	1,2
+259	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2013/jiangsu.tex}{2013年江苏卷第20题（仓库真题索引）}	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2013/jiangsu.tex}{2013年江苏卷第20题（据整理本）}		1,2	1,2
+260	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2013/shandong_science.tex}{2013年山东卷理科第21题（仓库真题索引）}	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2013/shandong_science.tex}{2013年山东卷理科第21题（据整理本）}		1,2	1,2
+261	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2013/tianjin_science.tex}{2013年天津卷理科第20题（仓库真题索引）}	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2013/tianjin_science.tex}{2013年天津卷理科第20题（据整理本）}		1,2,3	1,2,3
+262	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2013/new_curriculum_paper_2_science.tex}{2013年新课标全国II卷理科第21题（仓库真题索引）}	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2013/new_curriculum_paper_2_science.tex}{2013年新课标全国II卷理科第21题（据整理本）}		1,2	1,2
+263	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2014/anhui_science.tex}{2014年安徽卷理科第18题（仓库真题索引）}	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2014/anhui_science.tex}{2014年安徽卷理科第18题（据整理本）}		1,2	1,2
+264	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2014/beijing_science.tex}{2014年北京卷理科第18题（仓库真题索引）}	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2014/beijing_science.tex}{2014年北京卷理科第18题（据整理本）}		1,2	1,2
+265	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2014/chongqing_science.tex}{2014年重庆卷理科第20题（仓库真题索引）}	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2014/chongqing_science.tex}{2014年重庆卷理科第20题（据整理本）}		1,2,3	1,2,3
+266	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2014/chongqing_liberal.tex}{2014年重庆卷文科第19题（仓库真题索引）}	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2014/chongqing_liberal.tex}{2014年重庆卷文科第19题（据整理本）}		1,2	1,2
+267	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2014/fujian_science.tex}{2014年福建卷理科第20题（仓库真题索引）}	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2014/fujian_science.tex}{2014年福建卷理科第20题（据整理本）}		1,2,3	1,2,3
+268	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2014/hunan_liberal.tex}{2014年湖南卷文科第21题（仓库真题索引）}	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2014/hunan_liberal.tex}{2014年湖南卷文科第21题（据整理本）}		1,2	1,2
+269	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2014/jiangsu.tex}{2014年江苏卷第19题（仓库真题索引）}	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2014/jiangsu.tex}{2014年江苏卷第19题（据整理本）}		1,2,3	1,2,3
+270	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2014/jiangxi_science.tex}{2014年江西卷理科第19题（仓库真题索引）}	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2014/jiangxi_science.tex}{2014年江西卷理科第19题（据整理本）}		1,2	1,2
+271	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2014/shandong_science.tex}{2014年山东卷理科第20题（仓库真题索引）}	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2014/shandong_science.tex}{2014年山东卷理科第20题（据整理本）}		1,2	1,2
+272	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2014/sichuan_science.tex}{2014年四川卷理科第21题（仓库真题索引）}	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2014/sichuan_science.tex}{2014年四川卷理科第21题（据整理本）}		1,2	1,2
+273	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2014/tianjin_science.tex}{2014年天津卷理科第20题（仓库真题索引）}	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2014/tianjin_science.tex}{2014年天津卷理科第20题（据整理本）}		1,2,3	1,2,3
+274	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2015/beijing_science.tex}{2015年北京卷理科第18题（仓库真题索引）}	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2015/beijing_science.tex}{2015年北京卷理科第18题（据整理本）}		1,2,3	1,2,3
+275	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2015/beijing_liberal.tex}{2015年北京卷文科第19题（仓库真题索引）}	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2015/beijing_liberal.tex}{2015年北京卷文科第19题（据整理本）}		1,2	1,2
+276	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2015/jiangsu.tex}{2015年江苏卷第19题（仓库真题索引）}	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2015/jiangsu.tex}{2015年江苏卷第19题（据整理本）}		1,2	1,2
+277	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2015/national_paper_2_science.tex}{2015年全国II卷理科第21题（仓库真题索引）}	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2015/national_paper_2_science.tex}{2015年全国II卷理科第21题（据整理本）}		1,2	1,2
+278	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2015/national_paper_2_liberal.tex}{2015年全国II卷文科第21题（仓库真题索引）}	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2015/national_paper_2_liberal.tex}{2015年全国II卷文科第21题（据整理本）}		1,2	1,2
+279	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2015/shandong_science.tex}{2015年山东卷理科第21题（仓库真题索引）}	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2015/shandong_science.tex}{2015年山东卷理科第21题（据整理本）}		1,2	1,2
+280	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2015/shandong_liberal.tex}{2015年山东卷文科第20题（仓库真题索引）}	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2015/shandong_liberal.tex}{2015年山东卷文科第20题（据整理本）}		1,2,3	1,2,3
+281	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2016/beijing_science.tex}{2016年北京卷理科第18题（仓库真题索引）}	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2016/beijing_science.tex}{2016年北京卷理科第18题（据整理本）}		1,2	1,2
+282	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2016/beijing_liberal.tex}{2016年北京卷文科第20题（仓库真题索引）}	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2016/beijing_liberal.tex}{2016年北京卷文科第20题（据整理本）}		1,2,3	1,2,3
+283	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2016/national_paper_2_science.tex}{2016年全国II卷理科第21题（仓库真题索引）}	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2016/national_paper_2_science.tex}{2016年全国II卷理科第21题（据整理本）}		1,2	1,2
+284	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2016/national_paper_2_liberal.tex}{2016年全国II卷文科第20题（仓库真题索引）}	\href{https://github.com/DxAThing/Gaokao-Math-Problems-Compilation/blob/f1ae169b58a75b3db6e35c670b3f0d5c78718188/content/2016/national_paper_2_liberal.tex}{2016年全国II卷文科第20题（据整理本）}		1,2	1,2
+285	\srcF{源文772行，独立选题}	\srcF{}			
+286	\srcF{源文821行，独立选题}	\srcF{}			
+287	\srcF{源文881行，独立选题}	\srcF{}			
+288	\srcF{源文909行，独立选题}	\srcF{}			
+289	\srcF{源文924行，独立选题}	\srcF{}			
+290	\srcF{源文1062行，独立选题}	\srcF{}			
+291	\srcF{源文1125行，独立选题}	\srcF{}			
+292	\srcF{源文1287行，独立选题}	\srcF{}			
+293	\srcF{源文1638行，独立选题}	\srcF{}			
+294	\srcF{源文2350行，独立选题}	\srcF{}			
+295	\srcF{源文2371行，独立选题}	\srcF{}		1,2	1,2
+296	\srcF{源文2463行，独立选题}	\srcF{}			
+297	\srcF{源文2574行，独立选题}	\srcF{}			
+298	\srcF{源文2649行，独立选题}	\srcF{}			
+299	\srcF{源文2676行，独立选题}	\srcF{改编}			
+300	\srcF{源文2715行，独立选题}	\srcF{}			
+301	\srcF{源文3184行，独立选题}	\srcF{}			
+302	\srcF{源文3290行，独立选题}	\srcF{}			
+303	\srcE{专题五至九，源文6710行}	\srcE{专题五至九}		1,2	1,2
+304	\srcE{专题五至九，源文6716行}	\srcE{专题五至九}		1,2	1,2
+305	\srcE{专题五至九，源文6728行}	\srcE{专题五至九，第三问编者重构}		1,2,3	1,2,3
+306	\srcE{专题五至九，源文6736行}	\srcE{专题五至九}		1,2	1,2
+307	\srcE{专题五至九，源文6742行}	\srcE{专题五至九，第二问编者重构}		1,2,3	1,2,3
+308	\srcE{专题五至九，源文6758行}	\srcE{专题五至九}		1,2	1,2
+309	\srcE{专题五至九，源文6776行}	\srcE{专题五至九}		1,2	1,2
+310	\srcE{专题五至九，源文6788行}	\srcE{专题五至九}		1,2	1,2
+311	\srcE{专题五至九，源文6802行}	\srcE{专题五至九}		1,2	1,2
+312	\srcE{专题五至九，源文6808行}	\srcE{专题五至九}		1,2	1,2
+313	\srcE{专题五至九，源文6814行}	\srcE{专题五至九}		1,2	1,2
+314	\srcE{专题五至九，源文6842行}	\srcE{专题五至九}		1,2	1,2
+315	\srcE{专题五至九，源文6848行}	\srcE{专题五至九}		1,2	1,2
+316	\srcE{专题五至九，源文6854行}	\srcE{专题五至九}		1,2	1,2
+317	\srcE{专题五至九，源文6860行}	\srcE{专题五至九}		1,2	1,2
+318	\srcE{专题五至九，源文6884行}	\srcE{专题五至九}		1,2	1,2
+319	\srcE{专题五至九，源文6928行}	\srcE{专题五至九}		1,2	1,2
+320	\srcE{专题五至九，源文6942行}	\srcE{专题五至九}		1,2	1,2
+321	\srcE{专题五至九，源文6948行}	\srcE{专题五至九，第二问编者重构}		1,2,3	1,2,3
+322	\srcE{专题五至九，源文6962行}	\srcE{专题五至九}		1,2,3	1,2,3
+323	\srcE{专题五至九，源文6970行}	\srcE{专题五至九}		1,2	1,2
+324	\srcE{专题五至九，源文6978行}	\srcE{专题五至九}		1,2	1,2
+325	\srcE{专题五至九，源文6998行}	\srcE{专题五至九}		1,2	1,2
+326	\srcE{专题五至九，源文7016行}	\srcE{专题五至九}		1,2,3	1,2,3
+327	\srcE{专题五至九，源文7030行}	\srcE{专题五至九}		1,2	1,2
+328	\srcE{专题五至九，源文7036行}	\srcE{专题五至九}		1,2	1,2
+329	\srcE{专题五至九，源文7050行}	\srcE{专题五至九}		1,2	1,2
+330	\srcE{专题五至九，源文7068行}	\srcE{专题五至九}		1,2	1,2
+331	\srcE{专题五至九，源文7074行}	\srcE{专题五至九}		1,2	1,2
+332	\srcG{源文920行}	\srcG{}			
+333	\srcG{源文1068行}	\srcG{}		1,2	1,2
+334	\srcG{源文1344行}	编者原创（终审重构）		1,2	1,2
+335	\srcG{源文1373行}	\srcG{}			
+336	\srcG{源文1394行}	\srcG{}		1,2	1,2
+337	\srcG{源文1596行}	\srcG{}		1,2,3	1,2,3
+338	\srcG{源文1772行}	\srcG{}		1,2	1,2
+339	\srcG{源文1806行}	\srcG{}		1,2	1,2
+340	\srcG{源文1812行}	\srcG{}		1,2,3	1,2,3
+341	\srcG{源文1930行}	\srcG{}			
+342	\srcG{源文2023行}	\srcG{}			
+343	\srcOriginal{系统终审第36轮，双切线交点与对数平均值锐界，替换与第595题平移等价的原题}	编者原创		1,2,3	1,2,3
+344	\srcG{源文2136行}	\srcG{}		1,2,3	1,2,3
+345	\srcG{源文2196行}	\srcG{}		1,2	1,2
+346	\srcG{源文2294行}	\srcG{}		1,2	1,2
+347	\srcG{源文2350行}	\srcG{}		1,2,3	1,2,3
+348	\srcG{源文2438行}	\srcG{}		1,2	1,2
+349	\srcG{源文2600行}	\srcG{}			
+350	\srcG{源文2711行}	\srcG{}		1,2	1,2
+351	\srcG{源文3203行}	\srcG{}			
+352	\srcG{源文3286行}	\srcG{}		1,2	1,2
+353	\srcG{源文3561行}	\srcG{}		1,2,3	1,2,3
+354	\srcG{源文3812行}	\srcG{}		1,2	1,2
+355	\srcG{源文3922行}	\srcG{}		1,2	1,2
+356	\srcG{源文3968行}	\srcG{}		1,2	1,2
+357	\srcH{训练5第1题}	\srcH{训练5第1题}			
+358	\srcH{训练5第2题}	\srcH{训练5第2题}			
+359	\srcH{训练5第6题}	\srcH{训练5第6题}			
+360	\srcH{训练5第8题}	编者原创（终审重构）		1,2	1,2
+361	\srcH{训练5第10题}	\srcH{训练5第10题}			
+362	\srcH{训练5第11题}	\srcH{训练5第11题}		1,2	1,2
+363	\srcH{训练6第5题}	\srcH{训练6第5题}		1,2	1,2
+364	\srcH{训练6第6题}	\srcH{训练6第6题}		1,2	1,2
+365	\srcH{训练6第7题}	\srcH{训练6第7题}			
+366	\srcH{训练6第9题}	\srcH{训练6第9题}		1,2	1,2
+367	\srcH{训练7第4题}	\srcH{训练7第4题}			
+368	\srcH{训练7第5题}	\srcH{训练7第5题}		1,2	1,2
+369	\srcH{训练8第2题}	\srcH{训练8第2题}		1,2	1,2
+370	\srcH{训练8第11题}	\srcH{训练8第11题}		1,2	1,2
+371	\srcH{训练9第1题}	\srcH{训练9第1题}			
+372	\srcH{训练9第3题}	\srcH{训练9第3题}			
+373	\srcH{训练10第1题}	\srcH{训练10第1题}		1,2	1,2
+374	\srcH{训练11第6题}	\srcH{训练11第6题}		1,2,3	1,2,3
+375	\srcH{训练11第7题（补入自由常数项，修正无解条件）}	\srcH{训练11第7题，改编}	\textbf{勘误：} 原稿 $h$ 无常数项，实际无可行参数。按原式相减所得 $a$ 代入 $h(x_1)$，其值为 $1-(s/d)\ln((s+d)/(s-d))<-1$，矛盾；严格不等式来自 $\ln((1+t)/(1-t))>2t$（对差求导）。本题补入自由常数 $b$，保留原极值点模型及目标。	1,2	1,2
+376	\srcH{训练13第1题}	\srcH{训练13第1题}			
+377	\srcH{训练13第5题}	\srcH{训练13第5题，设问强化}			
+378	\srcH{源文2677行}	\srcH{}		1,2	1,2
+379	\srcH{源文2789行}	\srcH{}			
+380	\srcH{源文3093行}	\srcH{}			
+381	\srcH{源文4221行}	\srcH{}		1,2	1,2
+382	\srcH{源文4646行}	\srcH{第二问编者重构}		1,2	1,2
+383	\srcH{源文4692行}	\srcH{}		1,2	1,2
+384	\srcH{源文4931行}	\srcH{}		1,2	1,2
+385	\srcH{源文5372行}	\srcH{改编}		1,2	1,2
+386	\srcH{源文5762行（编者改编；原题为等函数值点的导数和不等式，与第373题第二问倒数归一化后等价）}	\srcH{改编}			
+387	\srcH{源文6042行}	\srcH{}			
+388	\srcA{第1章例13，329行}	\srcA{第1章例13}			
+389	\srcA{第1章例19，499行}	\srcA{第1章例19}		1,2	1,2
+390	\srcA{第3章例2，2028行（订正参数符号）}	\srcA{第3章例2，改编}		1,2	1,2
+391	\srcA{第3章例8，2117行}	\srcA{第3章例8}			
+392	\srcA{第3章例22，2458行}	\srcA{第3章例22}		1,2	1,2
+393	\srcA{第4章例5，2781行}	\srcA{第4章例5}			
+394	\srcA{第4章例11，2923行}	\srcA{第4章例11}			
+395	\srcA{第4章例27，3428行（订正递推不等号方向）}	\srcA{第4章例27，改编}			
+396	\srcA{第4章例35，3616行}	\srcA{第4章例35}		1,2	1,2
+397	\srcE{达标训练第6题，3124行起（第2问编者改编，替换与第382题重复小问）}	\srcE{达标训练第6题，改编}	原第二问与第382题第二问经参数平移完全等价，本问为编者改编。	1,2	1,2
+398	\srcE{达标训练第7题，3124行起}	\srcE{达标训练第7题}		1,2	1,2
+399	\srcE{达标训练第8题，3124行起}	\srcE{达标训练第8题}		1,2	1,2
+400	\srcE{源文3909行（第2问编者改编，替换与第382题高度同构的最小值设问）}	\srcE{改编}		1,2	1,2
+401	\srcI{例题6，源文3203行}	\srcI{例题6}		1,2	1,2
+402	\srcI{例题8，源文3407行}	\srcI{例题8}		1,2	1,2
+403	\srcI{例题13，源文3721行}	\srcI{例题13，第二问编者重构}		1,2	1,2
+404	\srcI{例题14，源文3789行}	\srcI{例题14，设问强化}		1,2	1,2
+405	\srcI{例题15，源文3845行}	\srcI{例题15}		1,2	1,2
+406	\srcI{例题16，源文3907行}	\srcI{例题16}		1,2	1,2
+407	\srcI{例题18，源文4023行}	编者原创（终审重构）		1,2	1,2
+408	\srcI{例题21，源文4225行}	\srcI{例题21}		1,2	1,2
+409	\srcI{例题28，源文4715行}	\srcI{例题28}		1,2	1,2
+410	\srcI{例题29，源文4765行}	\srcI{例题29}		1,2	1,2
+411	\srcI{例题30，源文4811行}	\srcI{例题30}		1,2	1,2
+412	\srcI{例题34，源文5205行}	\srcI{例题34}		1,2	1,2
+413	\srcI{例题37，源文5365行}	\srcI{例题37}		1,2	1,2
+414	\srcI{例题41，源文5585行}	\srcI{例题41}		1,2	1,2
+415	\srcI{例题50，源文6106行}	\srcI{例题50}		1,2	1,2
+416	\srcI{例题55，源文6402行}	\srcI{例题55}			
+417	\srcI{例题56，源文6434行（“最小值”订正为“极小值”）}	\srcI{例题56，改编}	\textbf{勘误：} 原第(2)问的“最小值”改为“极小值”，以保留原参数范围并消除矛盾。	1,2	1,2
+418	\srcI{例题57，源文6500行（第2问强化为完整根数分类）}	\srcI{例题57，改编}		1,2	1,2
+419	\srcI{例题65，源文6780行}	\srcI{例题65}			
+420	\srcI{例题66，源文6844行}	\srcI{例题66}			
+421	\srcI{例题71，源文7226行}	\srcI{例题71}		1,2	1,2
+422	\srcI{例题77，源文7838行}	\srcI{例题77}		1,2	1,2
+423	\srcI{例题86，源文8697行}	\srcI{例题86}		1,2	1,2
+424	\srcI{例题88，源文8799行}	\srcI{例题88}		1,2	1,2
+425	\srcI{例题91，源文8965行}	\srcI{例题91}		1,2	1,2
+426	\srcI{例题92，源文9013行}	\srcI{例题92}		1,2	1,2
+427	\srcI{例题94，源文9103行}	\srcI{例题94}			
+428	\srcI{例题99，源文9274行}	\srcI{例题99}		1,2	1,2
+429	\srcI{例题100，源文9378行}	\srcI{例题100}		1,2	1,2
+430	\srcI{例题124，源文10566行（移除非必要近似数据）}	\srcI{例题124}		1,2	1,2
+431	\srcI{例题125，源文10604行}	\srcI{例题125}		1,2	1,2
+432	\srcI{例题131，源文10880行}	\srcI{例题131}			
+433	\srcI{例题133，源文11047行}	\srcI{例题133}			
+434	\srcI{例题134，源文11085行}	\srcI{例题134}			
+435	\srcI{例题163，源文12080行}	\srcI{例题163}			
+436	\srcI{例题164，源文12102行}	\srcI{例题164}			
+437	\srcI{例题181，源文12560行}	\srcI{例题181}			
+438	\srcI{例题187，源文12767行}	编者原创（终审重构）			
+439	\srcI{例题192，源文12947行}	\srcI{例题192}			
+440	\srcI{例题200，源文13677行}	\srcI{例题200}			
+441	\srcE{综合训练，源文5643行}	\srcE{}		1,2	1,2
+442	\srcE{综合训练，源文5651行}	\srcE{}		1,2	1,2
+443	\srcE{综合训练，源文5675行（第2问编者改编，替换与第371题临界参数等价的设问）}	\srcE{改编}		1,2	1,2
+444	\srcE{综合训练，源文5704行（编者改编，替换与第382、452题同构的参数不等式）}	\srcE{改编}			
+445	\srcE{综合训练，源文5712行（编者改编，替换与第371题仅幂次不同的恒成立设问）}	\srcE{改编}		1,2	1,2
+446	\srcE{综合训练，源文5716行}	\srcE{}			
+447	\srcE{综合训练，源文5742行}	\srcE{}		1,2	1,2
+448	\srcE{综合训练，源文5758行}	\srcE{}		1,2	1,2
+449	\srcE{综合训练，源文5774行}	\srcE{第二问补充证明要求}		1,2	1,2
+450	\srcE{综合训练，源文5786行}	\srcE{}		1,2	1,2
+451	\srcE{综合训练，源文5794行}	\srcE{}		1,2,3	1,2,3
+452	\srcE{综合训练，源文5804行}	\srcE{}		1,2	1,2
+453	编者原创（系统终审第7轮，替换被第777题覆盖的原题）	编者原创		1,2	1,2
+454	\srcE{综合训练，源文5881行（第2问编者强化）}	\srcE{改编}		1,2	1,2
+455	\srcE{综合训练，源文5897行}	\srcE{}		1,2	1,2
+456	\srcE{综合训练，源文5905行}	\srcE{}		1,2	1,2
+457	\srcE{综合训练，源文5913行}	\srcE{}		1,2	1,2
+458	\srcE{综合训练，源文5919行}	\srcE{}		1,2	1,2
+459	\srcE{综合训练，源文5941行}	\srcE{}		1,2	1,2
+460	\srcE{综合训练，源文5949行}	编者原创（终审重构）		1,2	1,2
+461	\srcE{综合训练，源文7587行}	\srcE{}			
+462	\srcE{综合训练，源文7611行}	\srcE{}			
+463	\srcE{综合训练，源文7619行}	\srcE{}		1,2	1,2
+464	\srcE{综合训练，源文7643行}	\srcE{}			
+465	\srcE{综合训练，源文7648行}	\srcE{}			
+466	\srcE{综合训练，源文7658行}	\srcE{}			
+467	\srcE{综合训练，源文7660行}	\srcE{}			
+468	\srcE{综合训练，源文7664行}	\srcE{}			
+469	\srcE{综合训练，源文7669行}	\srcE{}			
+470	\srcE{综合训练，源文7675行}	\srcE{}		1,2	1,2
+471	\srcE{综合训练，源文7681行}	\srcE{}		1,2	1,2
+472	\srcE{综合训练，源文7713行}	\srcE{}		1,2	1,2
+473	\srcE{综合训练，源文7753行}	\srcE{}		1,2,3	1,2,3
+474	\srcE{综合训练，源文7761行}	\srcE{}		1,2	1,2
+475	\srcE{综合训练，源文7767行}	\srcE{}		1,2	1,2
+476	\srcE{综合训练，源文7781行}	\srcE{}		1,2	1,2
+477	\srcE{综合训练，源文7787行}	\srcE{删除非必要近似数据}		1,2	1,2
+478	\srcE{综合训练，源文7819行}	\srcE{}		1,2,3	1,2,3
+479	\srcE{综合训练，源文7833行}	\srcE{}		1,2,3	1,2,3
+480	\srcE{综合训练，源文7851行}	\srcE{}		1,2	1,2
+481	\srcE{综合训练，源文7887行}	\srcE{}		1,2	1,2
+482	\srcE{综合训练，源文7911行（第2问编者强化）}	\srcE{改编}		1,2	1,2
+483	\srcE{综合训练，源文7923行}	\srcE{}		1,2	1,2
+484	\srcE{综合训练，源文7931行}	\srcE{}		1,2	1,2
+485	\srcE{综合训练，源文7945行}	\srcE{}		1,2	1,2
+486	\srcE{综合训练，源文7959行（第2问编者改编，原不动点计数与第756题零点模型重复）}	\srcE{改编}		1,2	1,2
+487	\srcE{综合训练，源文8027行（第3问增设参数迁移与极大值值域）}	\srcE{改编}		1,2,3	1,2,3
+488	\srcE{综合训练，源文8049行}	\srcE{}		1,2	1,2
+489	\srcE{综合训练，源文8059行（第2问编者强化）}	\srcE{改编}		1,2	1,2
+490	\srcE{综合训练，源文8083行}	\srcE{}		1,2	1,2
+491	编者原创（系统终审第47轮，原位替换被第12题第三问完整覆盖的原题）	编者原创		1,2	1,2
+492	编者原创（系统终审第22轮，替换与第75题重复的原题）	编者原创			
+493	编者原创（系统终审第24轮，替换与第93题重复的原题）	编者原创		1,2	1,2
+494	\srcC{专题七至十一，源文6991行}	\srcC{专题七至十一}			
+495	\srcC{专题七至十一，源文7015行}	\srcC{专题七至十一}		1,2	1,2
+496	\srcC{专题七至十一，源文7089行}	\srcC{专题七至十一}			
+497	\srcOriginal{公切线计数与超越方程}	编者原创（终审重构）			
+498	\srcI{专项精选，源文14793行（终审替换，补全最优界）}	\srcI{改编}		1,2	1,2
+499	\srcC{专题七至十一，源文7510行}	\srcC{专题七至十一}		1,2	1,2
+500	编者原创（系统终审第24轮，替换与第91题平移等价的原题）	编者原创			
+501	\srcC{精选补充，源文484行}	\srcC{}		1,2	1,2
+502	编者原创（系统终审第22轮，替换与第76题重复的原题）	编者原创		1,2	1,2
+503	编者原创（系统终审第22轮，替换与第77题重复的原题）	编者原创		1,2,3	1,2,3
+504	\srcG{专项精选，源文5796--5802行（终审替换，推广极值差）}	\srcG{改编}		1,2	1,2
+505	编者原创（系统终审第28轮，替换与第161题重复的原题）	编者原创		1,2	1,2
+506	\srcC{精选补充，源文2305行}	\srcC{}		1,2	1,2
+507	编者原创（系统终审第28轮，替换与第157题重复的原题）	编者原创		1,2	1,2
+508	编者改编（原题见\srcC{精选补充，源文2866行}；前两问替换第255题第一问及第104题第二问的重复设问）	\srcC{改编}		1,2,3	1,2,3
+509	\srcC{精选补充，源文3260行}	\srcC{}		1,2	1,2
+510	\srcC{精选补充，源文3393行}	\srcC{}		1,2	1,2
+511	编者原创（系统终审第13轮，替换与第92题重复的原题）	编者原创		1,2	1,2
+512	\srcC{精选补充，源文4640行}	\srcC{}		1,2,3	1,2,3
+513	\srcC{精选补充，源文4836行}	\srcC{}		1,2,3	1,2,3
+514	\srcC{精选补充，源文5416行}	\srcC{}		1,2	1,2
+515	\srcC{精选补充，源文5876行}	\srcC{}		1,2	1,2
+516	编者原创（系统终审第48轮，原位替换与第655题完全重复的原题）	编者原创		1,2,3	1,2,3
+517	\srcE{精选补充，源文1552行（第2问编者强化）}	\srcE{改编}		1,2	1,2
+518	\srcOriginal{系统终审第75轮，原位替换与第218题差商余项锐界数学等价的设问}	编者原创		1,2	1,2
+519	\srcE{精选补充，源文2710行（第2问编者强化）}	\srcE{改编}		1,2	1,2
+520	\srcE{精选补充，源文2744行}	\srcE{}		1,2	1,2
+521	\srcE{精选补充，源文3188行}	\srcE{第二问编者重构}		1,2	1,2
+522	\srcE{精选补充，源文3204行}	\srcE{}		1,2	1,2
+523	\srcE{精选补充，源文9667行}	\srcE{第三问编者重构}		1,2,3	1,2,3
+524	\srcE{精选补充，源文9707行}	\srcE{}		1,2	1,2
+525	\srcE{精选补充，源文9739行}	\srcE{}		1,2	1,2
+526	\srcE{精选补充，源文9753行（第3问编者改编，避免与第199、440题根和设问重复）}	\srcE{第三问编者重构}		1,2,3	1,2,3
+527	\srcJ{1.3.1第5题}	\srcJ{1.3.1第5题}		1,2	1,2
+528	\srcJ{1.3.2第3题}	\srcJ{1.3.2第3题}		1,2	1,2
+529	\srcJ{1.3.2第4题}	\srcJ{1.3.2第4题}		1,2	1,2
+530	\srcJ{1.3.3第5题}	\srcJ{1.3.3第5题}		1,2	1,2
+531	\srcJ{1.4.2第1题}	\srcJ{1.4.2第1题}		1,2	1,2
+532	编者原创（系统终审第49轮，原位替换核心结论被第357题覆盖的原题）	编者原创		1,2,3	1,2,3
+533	\srcJ{1.5.1第1题}	\srcJ{1.5.1第1题}		1,2	1,2
+534	\srcJ{1.5.1第3题}	\srcJ{1.5.1第3题}		1,2	1,2
+535	\srcJ{1.5.2第1题}	\srcJ{1.5.2第1题}		1,2	1,2
+536	\srcOriginal{系统终审第34轮，对数差商单峰与全局根数，原位替换与第290题重复的模型}	编者原创		1,2,3	1,2,3
+537	\srcJ{1.5.4第4题}	\srcJ{1.5.4第4题}		1,2	1,2
+538	\srcJ{1.5.5第3题}	\srcJ{1.5.5第3题}		1,2	1,2
+539	\srcJ{1.5.6第2题（第2问编者强化）}	\srcJ{1.5.6第2题，改编；第一问编者重构}		1,2	1,2
+540	\srcJ{1.5.6第3题}	\srcJ{1.5.6第3题}		1,2	1,2
+541	\srcJ{1.6.1第1题}	\srcJ{1.6.1第1题}		1,2	1,2
+542	编者原创（系统终审第50轮，原位替换与第38题重复的核心小问）	编者原创		1,2,3	1,2,3
+543	\srcJ{1.6.2第3题（第2问编者强化）}	\srcJ{1.6.2第3题，改编}		1,2	1,2
+544	\srcJ{1.6.3第3题}	\srcJ{1.6.3第3题}		1,2	1,2
+545	\srcK{第4讲综合练习7}	\srcK{第4讲综合练习7}		1,2	1,2
+546	\srcK{第5讲综合练习9}	\srcK{第5讲综合练习9}			
+547	\srcK{第6讲综合练习6}	\srcK{第6讲综合练习6}		1,2,3	1,2,3
+548	\srcI{专项精选，源文14849行（终审替换，补充精确值域）}	\srcI{改编}			
+549	\srcK{第6讲拓广提升11}	\srcK{第6讲拓广提升11}			
+550	\srcK{精选补充，源文1207行}	\srcK{}			
+551	\srcK{精选补充，源文1209行}	\srcK{}			
+552	\srcK{精选补充，源文1221行}	\srcK{}			
+553	\srcK{精选补充，源文1225行（编者强化）}	\srcK{改编}		1,2	1,2
+554	\srcK{精选补充，源文1231行}	\srcK{}		1,2	1,2
+555	\srcK{精选补充，源文1570行}	\srcK{}		1,2	1,2
+556	\srcK{精选补充，源文1576行（第2问编者强化）}	\srcK{改编}		1,2	1,2
+557	\srcK{精选补充，源文1588行}	\srcK{}		1,2	1,2
+558	编者改编（原题见\srcK{精选补充，源文1608行}；第2问替换与第480题重复的结论）	\srcK{改编；第二问编者重构}		1,2	1,2
+559	\srcK{精选补充，源文1614行（第2问编者改编，避免与第555题归一化根和不等式重复）}	\srcK{改编；第二问编者重构}		1,2	1,2
+560	\srcK{精选补充，源文1946行}	\srcK{}			
+561	\srcK{精选补充，源文1966行}	\srcK{}			
+562	\srcK{精选补充，源文1968行（编者强化）}	\srcK{改编}			
+563	\srcK{精选补充，源文1972行}	\srcK{}			
+564	\srcK{精选补充，源文2249行}	\srcK{}		1,2	1,2
+565	\srcK{精选补充，源文2272行（第2问编者强化；第3问改编，避免与第723题重复）}	\srcK{第二问编者重构}		1,2,3	1,2,3
+566	\srcK{精选补充，源文2320行}	\srcK{}			
+567	\srcK{精选补充，源文2328行}	\srcK{}		1,2	1,2
+568	\srcK{精选补充，源文2334行}	\srcK{}		1,2	1,2
+569	\srcK{精选补充，源文2340行}	\srcK{}		1,2	1,2
+570	\srcJ{精选补充，源文943行}	\srcJ{}		1,2	1,2
+571	\srcJ{精选补充，源文969行（第2问编者强化）}	\srcJ{改编}		1,2	1,2
+572	\srcJ{精选补充，源文983行}	\srcJ{}		1,2	1,2
+573	\srcG{专项精选，源文5747行（终审替换，订正原不等式）}	\srcG{改编}			
+574	\srcJ{精选补充，源文1023行}	\srcJ{}		1,2	1,2
+575	\srcJ{精选补充，源文1049行}	\srcJ{}		1,2	1,2
+576	\srcJ{精选补充，源文1063行（明确自然定义域，第2问编者强化）}	\srcJ{改编}		1,2	1,2
+577	\srcJ{精选补充，源文1077行（第2问改编，替换与第414题重复小问）}	编者原创（终审重构）		1,2	1,2
+578	\srcJ{精选补充，源文1091行}	\srcJ{}		1,2	1,2
+579	\srcJ{精选补充，源文1097行}	\srcJ{}		1,2	1,2
+580	\srcJ{精选补充，源文1125行（第2问编者强化）}	\srcJ{改编}		1,2	1,2
+581	\srcJ{精选补充，源文1133行}	\srcJ{}		1,2	1,2
+582	\srcJ{精选补充，源文1151行（第3问编者强化）}	\srcJ{改编}		1,2,3	1,2,3
+583	\srcJ{精选补充，源文1205行（第3问编者改编，替换与第508题参数缩放等价的根数设问）}	\srcJ{改编}		1,2,3	1,2,3
+584	\srcJ{精选补充，源文1312行}	\srcJ{}		1,2	1,2
+585	\srcK{精选补充，源文2290行}	\srcK{}			
+586	\srcK{精选补充，源文2296行}	\srcK{}			
+587	\srcK{精选补充，源文2305行（编者强化）}	\srcK{改编}			
+588	\srcK{精选补充，源文2322行}	\srcK{}		1,2	1,2
+589	\srcG{精选补充，源文660行}	\srcG{}		1,2,3	1,2,3
+590	\srcG{精选补充，源文750行}	\srcG{}		1,2	1,2
+591	\srcG{精选补充，源文1102行}	\srcG{第二问编者重构}		1,2	1,2
+592	\srcOriginal{指数余项的最优二次下界}	编者原创			
+593	\srcG{精选补充，源文1914行}	\srcG{}		1,2	1,2
+594	\srcG{精选补充，源文2096行}	\srcG{}		1,2	1,2
+595	\srcG{精选补充，源文2182行}	\srcG{}		1,2	1,2
+596	\srcG{精选补充，源文2396行}	\srcG{}	\par\textbf{勘误：}原资料直接用 $H$ 在 $(1,+\infty)$ 的单调性断言 $H(ax)\ge H(\ln x)$ 等价于 $ax\ge\ln x$，但未先保证 $ax$ 落在该区间。这里以 $x=1/a$ 单独排除小参数，补齐必要性。	1,2	1,2
+597	\srcG{精选补充，源文2822行}	\srcG{}			
+598	\srcG{精选补充，源文2987行}	\srcG{}		1,2	1,2
+599	\srcG{精选补充，源文3670行}	\srcG{}			
+600	\srcG{精选补充，源文3756行（第2问编者强化）}	\srcG{改编}		1,2	1,2
+601	\srcG{精选补充，源文3982行}	\srcG{}		1,2	1,2
+602	编者原创（系统终审第52轮，原位替换核心结论被第507题覆盖的原题）	编者原创		1,2	1,2
+603	\srcG{精选补充，源文4095行}	\srcG{}		1,2	1,2
+604	\srcG{精选补充，源文4229行（第1问编者强化）}	\srcG{改编}		1,2	1,2
+605	\srcG{精选补充，源文4325行}	\srcG{}		1,2	1,2
+606	\srcG{精选补充，源文4331行（第2问编者强化）}	\srcG{改编}		1,2	1,2
+607	\srcG{精选补充，源文4345行}	\srcG{}		1,2,3	1,2,3
+608	\srcG{精选补充，源文296行}	\srcG{}		1,2,3	1,2,3
+609	\srcG{精选补充，源文491行（第2问编者强化）}	\srcG{改编}		1,2	1,2
+610	\srcG{精选补充，源文612行（明确内部极小值点）}	\srcG{}		1,2	1,2
+611	\srcG{精选补充，源文652行}	\srcG{}		1,2,3	1,2,3
+612	\srcG{精选补充，源文976行（编者强化）}	\srcG{改编}			
+613	\srcG{精选补充，源文1176行}	\srcG{}		1,2,3	1,2,3
+614	\srcG{精选补充，源文2705行}	\srcG{}		1,2	1,2
+615	\srcG{精选补充，源文2915行（第2问编者强化）}	\srcG{改编}		1,2	1,2
+616	\srcG{精选补充，源文3053行}	\srcG{}		1,2	1,2
+617	\srcG{精选补充，源文3338行（第2问编者强化）}	\srcG{改编}		1,2	1,2
+618	编者原创（系统终审第53轮，原位替换与第205题第二问换元等价的原题）	编者原创		1,2,3	1,2,3
+619	\srcG{精选补充，源文3876行}	\srcG{}		1,2	1,2
+620	\srcG{精选补充，源文3916行}	\srcG{}		1,2	1,2
+621	\srcG{精选补充，源文4279行（订正第三问零点下标，编者强化极限）}	\srcG{改编}		1,2,3	1,2,3
+622	编者原创（系统终审第53轮，原位替换与第49题重复的原题）	编者原创（第二问终审重构）		1,2,3	1,2,3
+623	\srcG{精选补充，源文4385行}	\srcG{}			
+624	\srcG{精选补充，源文4397行}	\srcG{}		1,2	1,2
+625	\srcG{精选补充，源文4431行}	\srcG{}		1,2	1,2
+626	\srcI{精选补充，源文7520行}	\srcI{第二问编者重构}		1,2	1,2
+627	\srcI{精选补充，源文7646行（第2问编者改编，替换与第524题对称根和论证重复的设问）}	\srcI{改编}		1,2	1,2
+628	\srcI{精选补充，源文7758行（第2问编者强化）}	\srcI{改编}		1,2	1,2
+629	\srcI{精选补充，源文8242行}	\srcI{}		1,2	1,2
+630	\srcI{精选补充，源文8331行}	\srcI{}		1,2	1,2
+631	\srcI{精选补充，源文8395行}	\srcI{}		1,2	1,2
+632	\srcI{精选补充，源文8481行（明确两个水平值均为正）}	\srcI{}		1,2	1,2
+633	\srcI{精选补充，源文11893行（编者强化）}	\srcI{改编}			
+634	\srcI{精选补充，源文12340行（编者改编，避免与第556题共用零点模型的重复设问）}	\srcI{改编}			
+635	\srcI{精选补充，源文12380行}	\srcI{}			
+636	\srcI{精选补充，源文12851行}	\srcI{}		1,2	1,2
+637	\srcI{精选补充，源文13823行}	\srcI{}			
+638	\srcI{精选补充，源文13881行}	\srcI{}			
+639	\srcI{精选补充，源文13959行（编者强化）}	\srcI{改编}			
+640	\srcI{精选补充，源文2921行}	\srcI{}		1,2	1,2
+641	\srcI{精选补充，源文3023行}	\srcI{}		1,2	1,2
+642	\srcI{精选补充，源文4077行}	\srcI{}		1,2	1,2
+643	\srcI{精选补充，源文4151行（第2问编者改编，避免与第599题的更强不等式重复）}	\srcI{改编}		1,2	1,2
+644	\srcI{精选补充，源文4529行}	\srcI{}		1,2,3	1,2,3
+645	\srcI{精选补充，源文4609行}	\srcI{}		1,2	1,2
+646	编者原创（系统终审第6轮，替换被第925题完整覆盖的原题）	编者原创		1,2	1,2
+647	\srcI{思考20，源文4697行（本轮编者强化）}	\srcI{思考20，改编}		1,2	1,2
+648	\srcI{精选补充，源文5139行}	\srcI{}		1,2	1,2
+649	\srcI{精选补充，源文5259行}	\srcI{}		1,2	1,2
+650	\srcI{精选补充，源文5415行}	\srcI{}		1,2	1,2
+651	\srcI{精选补充，源文6056行（本轮编者强化）}	\srcI{改编}			
+652	\srcI{精选补充，源文6550行（本轮编者强化）}	\srcI{改编}			
+653	\srcI{精选补充，源文6700行}	\srcI{}			
+654	\srcI{精选补充，源文6996行}	\srcI{}		1,2	1,2
+655	\srcE{专项训练精选，源文2732行}	\srcE{专项训练精选}		1,2	1,2
+656	\srcE{专项训练精选，源文2740行}	\srcE{专项训练精选}			
+657	\srcL{专项精选，源文6264--6286行（终审替换，推广对数凸性）}	\srcL{改编}		1,2	1,2
+658	\srcE{专项训练精选，源文3246行（本轮编者强化）}	\srcE{专项训练精选，改编}		1,2	1,2
+659	\srcE{专项训练精选，源文3254行}	\srcE{专项训练精选，第一问编者重构}		1,2	1,2
+660	\srcE{专项训练精选，源文3262行（本轮编者强化）}	\srcE{专项训练精选，改编}		1,2	1,2
+661	\srcE{专项训练精选，源文3994行（第2问编者改编，替换与第212题驻点方程同构的设问）}	\srcE{专项训练精选，改编}		1,2	1,2
+662	\srcE{专项训练精选，源文4016行（本轮编者强化）}	\srcE{专项训练精选，改编}			
+663	编者原创（第55轮，替换与第897题第2问参数缩放等价的原题）	编者原创		1,2,3	1,2,3
+664	\srcE{专项训练精选，源文5724行（本轮编者强化）}	\srcE{专项训练精选，改编}			
+665	\srcE{专项训练精选，源文5754行}	\srcE{专项训练精选}			
+666	\srcF{专项精选，源文1034行（节选）（本轮编者强化）}	\srcF{改编}			
+667	\srcF{专项精选，源文1187行（节选）}	\srcF{}			
+668	\srcF{专项精选，源文1675行（节选）（本轮编者强化）}	\srcF{改编}			
+669	\srcF{专项精选，源文1692行（节选）（本轮编者强化）}	\srcF{改编}			
+670	\srcF{专项精选，源文1816行（第55轮数学勘误：原系数2不成立，改求锐界）}	\srcF{改编}	原资料系数 $2$ 不成立，因上述比值可严格小于 $2$。		
+671	\srcF{专项精选，源文1919行（节选）}	\srcF{}			
+672	\srcF{专项精选，源文2625行（节选）}	\srcF{}			
+673	编者原创（第55轮，替换与第205题根和结论平移等价的原题）	编者原创		1,2,3	1,2,3
+674	\srcF{专项精选，源文2983行（节选）（本轮编者强化）}	\srcF{改编}			
+675	\srcF{专项精选，源文3063行（节选）}	\srcF{改编}			
+676	\srcF{专项精选，源文3100行（节选）}	\srcF{}			
+677	\srcF{专项精选，源文3227行（节选）（本轮编者强化）}	\srcF{改编}			
+678	\srcF{专项精选，源文3790行（节选）（本轮编者强化）}	\srcF{改编}			
+679	\srcOriginal{系统终审第35轮，指数二次乘积的三根分类与根和偏移，替换被第321题覆盖的原题}	编者原创		1,2	1,2
+680	\srcH{专项精选，源文3001行（本轮编者强化）}	\srcH{改编}			
+681	\srcH{专项精选，源文3141行（本轮编者强化）}	\srcH{改编}		1,2	1,2
+682	\srcH{专项精选，源文3339行（本轮编者强化）}	\srcH{改编}		1,2	1,2
+683	\srcH{专项精选，源文3891行}	\srcH{}			
+684	\srcH{专项精选，源文4726行}	\srcH{}		1,2	1,2
+685	\srcH{专项精选，源文5966行（本轮编者强化）}	\srcH{改编}			
+686	\srcH{专项精选，源文6221行}	\srcH{}			
+687	\srcH{专项精选，源文6249行（第2问编者改编，替换与第374题缩放同构的极值和设问）}	\srcH{改编}		1,2	1,2
+688	\srcH{专项精选，源文6279行（本轮编者强化）}	\srcH{改编}			
+689	\srcH{专项精选，源文6368行（本轮编者强化）}	\srcH{改编}		1,2	1,2
+690	\srcH{专项精选，源文6426行（本轮编者强化）}	\srcH{改编}		1,2,3	1,2,3
+691	\srcH{专项精选，源文7545行}	\srcH{}			
+692	\srcH{专项精选，源文7669行}	\srcH{}			
+693	\srcI{专项精选，源文8859行}	\srcI{}			
+694	\srcI{专项精选，源文9153行}	\srcI{}			
+695	\srcI{专项精选，源文9187行}	\srcI{}			
+696	\srcI{专项精选，源文9818行}	\srcI{}			
+697	\srcI{专项精选，源文9870行}	\srcI{}			
+698	\srcI{专项精选，源文9894行}	\srcI{}			
+699	\srcI{专项精选，源文9986行}	\srcI{}			
+700	\srcI{专项精选，源文10316行}	\srcI{}		1,2,3	1,2,3
+701	\srcI{专项精选，源文10706行（本轮编者强化）}	\srcI{改编}			
+702	\srcI{专项精选，源文10954行（本轮编者强化）}	\srcI{改编}			
+703	\srcI{专项精选，源文12414行}	\srcI{}			
+704	\srcI{专项精选，源文12530行}	\srcI{}			
+705	\srcI{专项精选，源文12813行}	\srcI{}			
+706	\srcI{专项精选，源文13044行}	\srcI{}			
+707	\srcI{专项精选，源文13503行（本轮编者强化）}	\srcI{改编}			
+708	\srcC{专项精选，源文2335行}	\srcC{第二问编者扩展}		1,2	1,2
+709	\srcC{专项精选，源文2592行（本轮编者强化）}	\srcC{改编}			
+710	\srcC{专项精选，源文3612行}	\srcC{第二问编者扩展}		1,2	1,2
+711	\srcC{专项精选，源文5139行}	\srcC{}		1,2	1,2
+712	\srcC{专项精选，源文5203行}	\srcC{}		1,2	1,2
+713	\srcC{专项精选，源文5299行}	\srcC{第三问编者重构}		1,2,3	1,2,3
+714	\srcC{专项精选，源文5832行}	\srcC{}		1,2,3	1,2,3
+715	\srcC{专项精选，源文6038行}	\srcC{}		1,2	1,2
+716	\srcC{专项精选，源文7437行}	\srcC{}			
+717	\srcA{专项精选，源文773行}	\srcA{}			
+718	\srcA{专项精选，源文1948行（本轮编者强化）}	\srcA{改编}		1,2	1,2
+719	\srcA{专项精选，源文2665行}	\srcA{}		1,2	1,2
+720	\srcA{专项精选，源文2677行}	\srcA{编者扩展}			
+721	\srcA{专项精选，源文2679行}	\srcA{}			
+722	\srcA{专项精选，源文3757行}	\srcA{第二问编者扩展}		1,2	1,2
+723	\srcA{专项精选，源文3785行}	\srcA{第三问编者重构}		1,2,3	1,2,3
+724	\srcA{专项精选，源文3793行}	\srcA{}		1,2	1,2
+725	\srcA{专项精选，源文3799行}	\srcA{}		1,2	1,2
+726	\srcA{专项精选，源文3779行（按通项修正连乘式）}	\srcA{改编}		1,2	1,2
+727	\srcI{思考题精选，源文2853行}	\srcI{思考题精选}			
+728	\srcI{思考题精选，源文2855行（本轮编者强化）}	\srcI{思考题精选，改编}			
+729	\srcI{思考题精选，源文2857行（第2问编者改编，替换与第612题凸性差设问重复的部分）}	\srcI{思考题精选，改编}		1,2	1,2
+730	\srcI{思考题精选，源文4657行}	\srcI{思考题精选}		1,2	1,2
+731	\srcI{思考题精选，源文4665行（本轮编者强化）}	\srcI{思考题精选，改编}		1,2	1,2
+732	\srcI{思考题精选，源文5733行}	\srcI{思考题精选}		1,2	1,2
+733	\srcI{思考题精选，源文5739行}	\srcI{思考题精选}		1,2	1,2
+734	\srcI{思考题精选，源文5751行}	\srcI{思考题精选}		1,2	1,2
+735	\srcI{思考题精选，源文5763行}	\srcI{思考题精选}		1,2	1,2
+736	\srcI{思考题精选，源文5775行（本轮编者强化）}	\srcI{思考题精选，改编}		1,2	1,2
+737	\srcI{思考题精选，源文7358行（本轮编者强化）}	\srcI{思考题精选，改编}		1,2	1,2
+738	\srcI{思考题精选，源文7364行}	\srcI{思考题精选}			
+739	\srcI{思考题精选，源文7368行}	\srcI{思考题精选}			
+740	\srcI{思考题精选，源文7370行}	\srcI{思考题精选}		1,2	1,2
+741	\srcI{思考题精选，源文7376行（本轮编者强化）}	\srcI{思考题精选，改编}		1,2	1,2
+742	\srcI{思考题精选，源文8633行（第2问编者改编，避免与第676题对数根积设问重复）}	\srcI{思考题精选，改编}		1,2	1,2
+743	\srcI{思考题精选，源文10040行}	\srcI{思考题精选，改编}			
+744	\srcI{思考题精选，源文10048行（本轮编者强化）}	\srcI{思考题精选，改编}		1,2	1,2
+745	\srcI{思考题精选，源文10054行}	\srcI{思考题精选}		1,2	1,2
+746	\srcI{思考题精选，源文10060行（本轮编者强化）}	\srcI{思考题精选，改编}		1,2,3	1,2,3
+747	\srcI{思考题精选，源文10066行}	\srcI{思考题精选}		1,2	1,2
+748	\srcI{思考题精选，源文10072行}	\srcI{思考题精选}			
+749	\srcI{思考题精选，源文11011行}	\srcI{思考题精选}			
+750	\srcI{思考题精选，源文11015行}	\srcI{思考题精选}			
+751	\srcI{思考题精选，源文11017行}	\srcI{思考题精选}			
+752	\srcI{思考题精选，源文11019行}	\srcI{思考题精选}			
+753	\srcI{思考题精选，源文11021行}	\srcI{思考题精选}			
+754	\srcI{思考题精选，源文11029行}	\srcI{思考题精选}		1,2	1,2
+755	\srcI{思考题精选，源文11033行（本轮编者强化）}	\srcI{思考题精选，改编；第二问重构}		1,2	1,2
+756	\srcF{专项精选，源文624行（本轮编者强化）}	\srcF{改编}			
+757	\srcF{专项精选，源文1228行（明确参数量词）}	\srcF{}			
+758	\srcF{专项精选，源文1789行（本轮编者强化）}	\srcF{改编}			
+759	\srcF{专项精选，源文2436行}	\srcF{}			
+760	\srcF{专项精选，源文3034行（明确比值约束）}	\srcF{}			
+761	\srcF{专项精选，源文3651行}	\srcF{}			
+762	\srcE{专项精选，源文3156行}	\srcE{}		1,2	1,2
+763	\srcE{专项精选，源文3236行}	\srcE{}		1,2	1,2
+764	\srcOriginal{系统终审第36轮，奇函数对称根数与极值点相对位置，替换与第342题换底等价的原题}	编者原创		1,2	1,2
+765	\srcE{专项精选，源文5710行}	\srcE{}			
+766	\srcE{专项精选，源文5828行}	\srcE{}			
+767	\srcE{专项精选，源文7559行（明确全称量词及定义域）}	\srcE{}			
+768	\srcE{专项精选，源文7591行}	\srcE{}			
+769	\srcE{专项精选，源文7654行（本轮编者强化）}	\srcE{改编}			
+770	\srcE{专项精选，源文7656行（本轮编者强化）}	\srcE{改编}			
+771	\srcE{专项精选，源文7725行（明确全称量词及定义域）}	\srcE{}		1,2	1,2
+772	\srcE{专项精选，源文7827行（本轮编者强化）}	\srcE{改编}		1,2	1,2
+773	\srcE{专项精选，源文7841行（明确全称量词及定义域）}	\srcE{}		1,2	1,2
+774	\srcE{专项精选，源文8001行}	\srcE{第一问编者重构}		1,2	1,2
+775	\srcE{专项精选，源文8007行}	\srcE{}		1,2	1,2
+776	\srcE{专项精选，源文8037行}	\srcE{}		1,2	1,2
+777	\srcE{专项精选，源文5873行}	\srcE{}		1,2	1,2
+778	\srcE{专项精选，源文5927行（明确参数量词）}	\srcE{}		1,2	1,2
+779	\srcE{专项精选，源文8105行}	\srcE{}			
+780	\srcE{专项精选，源文8113行}	\srcE{}		1,2	1,2
+781	\srcE{专项精选，源文8133行（本轮编者强化）}	\srcE{改编}		1,2	1,2
+782	\srcE{专项精选，源文8139行}	\srcE{}		1,2	1,2
+783	\srcE{专项精选，源文8147行}	\srcE{}		1,2	1,2
+784	\srcE{专项精选，源文8153行}	\srcE{}		1,2	1,2
+785	\srcE{专项精选，源文8159行}	\srcE{}		1,2	1,2
+786	\srcE{专项精选，源文8173行（第2问编者改编，替换与第735题仿射切线优化同构的设问）}	\srcE{改编；第一问编者重构（根距与端点斜率）}		1,2	1,2
+787	\srcE{专项精选，源文8187行}	\srcE{}			
+788	\srcE{专项精选，源文8189行}	\srcE{}			
+789	\srcH{专项精选，源文1073行（本轮编者强化）}	\srcH{改编}			
+790	\srcH{专项精选，源文1186行}	\srcH{}			
+791	\srcH{专项精选，源文1913行}	\srcH{}			
+792	\srcH{专项精选，源文1945行（明确零点顺序）（本轮编者强化）}	\srcH{改编}		1,2	1,2
+793	\srcH{专项精选，源文2227行（改为解答题）}	\srcH{改编}		1,2	1,2
+794	\srcH{专项精选，源文2724行（本轮编者强化）}	\srcH{改编}			
+795	\srcH{专项精选，源文2932行}	\srcH{}		1,2	1,2
+796	\srcH{专项精选，源文3011行（本轮编者强化）}	\srcH{改编}		1,2,3	1,2,3
+797	\srcOriginal{系统终审第35轮，对数余项双侧最优常数与参数根数，替换与第328题重复的原题}	编者原创		1,2,3	1,2,3
+798	\srcH{专项精选，源文5912行}	\srcH{}			
+799	\srcH{专项精选，源文7716行（修正指数识别，补充等号条件）（本轮编者强化）}	\srcH{改编}			
+800	\srcH{专项精选，源文7738行（第1问编者改编，区分与第702题重复的根和设问）}	\srcH{改编}		1,2	1,2
+801	\srcI{专项精选，源文12010行（改为解答题）}	\srcI{改编}			
+802	\srcI{专项精选，源文13733行}	\srcI{第二问编者扩展}		1,2	1,2
+803	\srcI{专项精选，源文12438行}	\srcI{}			
+804	\srcI{专项精选，源文11619行}	\srcI{}			
+805	\srcI{专项精选，源文11693行}	\srcI{}			
+806	\srcI{专项精选，源文11980行}	\srcI{}			
+807	\srcI{专项精选，源文11984行}	\srcI{}			
+808	\srcI{专项精选，源文11998行}	\srcI{编者扩展}			
+809	\srcI{专项精选，源文10422行（改为解答题）}	\srcI{改编}			
+810	\srcI{专项精选，源文10530行（改为解答题）（本轮编者强化）}	\srcI{改编}			
+811	\srcI{专项精选，源文11587行}	\srcI{}			
+812	\srcI{专项精选，源文11955行}	\srcI{}			
+813	\srcI{专项精选，源文11145行}	\srcI{}			
+814	\srcE{专项精选，源文4062行}	\srcE{第二问编者扩展}		1,2	1,2
+815	\srcE{专项精选，源文4114行（本轮编者强化）}	\srcE{改编}		1,2	1,2
+816	\srcE{专项精选，源文4150行}	\srcE{}		1,2	1,2
+817	\srcE{专项精选，源文4156行}	\srcE{}		1,2	1,2
+818	\srcE{专项精选，源文4176行}	\srcE{}		1,2	1,2
+819	\srcE{专项精选，源文4250行（本轮编者强化）}	\srcE{改编}		1,2	1,2
+820	\srcE{专项精选，源文4270行}	\srcE{}		1,2,3	1,2,3
+821	\srcE{专项精选，源文4300行（改为解答题并明确临界参数）}	\srcE{改编}			
+822	\srcE{专项精选，源文4304行}	\srcE{第二问编者扩展}		1,2	1,2
+823	\srcE{专项精选，源文4358行}	\srcE{}		1,2	1,2
+824	\srcE{专项精选，源文4386行}	\srcE{}		1,2	1,2
+825	\srcE{专项精选，源文4412行}	\srcE{}		1,2,3	1,2,3
+826	\srcE{专项精选，源文4420行}	\srcE{}		1,2	1,2
+827	\srcE{专项精选，源文4426行（统一求和上下标）}	\srcE{}		1,2	1,2
+828	\srcE{专项精选，源文9609行}	\srcE{第二问编者扩展}		1,2	1,2
+829	\srcE{专项精选，源文9615行（第2问编者强化为固定根距的锐界问题）}	\srcE{改编}		1,2	1,2
+830	\srcE{专项精选，源文9723行}	\srcE{第二问编者扩展}		1,2	1,2
+831	编者原创（系统终审第12轮，替换被第908题覆盖的原题）	编者原创		1,2	1,2
+832	\srcE{专项精选，源文9787行}	\srcE{}			
+833	编者原创（系统终审第12轮，替换与第453题经倒数换元等价的原题）	编者原创		1,2	1,2
+834	\srcE{专项精选，源文9841行（明确全称量词）}	\srcE{}		1,2	1,2
+835	\srcE{专项精选，源文9847行（明确全称量词）}	\srcE{}		1,2	1,2
+836	\srcE{专项精选，源文9867行}	\srcE{第二问编者扩展}		1,2	1,2
+837	\srcE{专项精选，源文9873行}	\srcE{}		1,2	1,2
+838	\srcE{专项精选，源文9681行（补充最优性）}	\srcE{编者重构}		1,2	1,2
+839	\srcE{专项精选，源文9745行}	\srcE{}		1,2,3	1,2,3
+840	\srcE{专项精选，源文9811行}	\srcE{}		1,2	1,2
+841	\srcE{专项精选，源文9823行（明确参数量词）}	\srcE{}		1,2,3	1,2,3
+842	\srcE{专项精选，源文9853行（编者强化最优常数）}	\srcE{改编；第一问编者重构}		1,2	1,2
+843	\srcE{专项精选，源文9879行}	\srcE{}		1,2	1,2
+844	\srcE{专项精选，源文9885行（明确极值点顺序）}	\srcE{}		1,2	1,2
+845	\srcE{专项精选，源文9925行（明确全称量词）}	\srcE{第二问编者扩展}		1,2	1,2
+846	\srcE{达标训练，源文5623行（改为解答题，补充存在唯一性）}	\srcE{达标训练，改编}			
+847	\srcE{达标训练，源文5639行（改为解答题，补充下界证明）}	\srcE{达标训练，改编}			
+848	\srcE{达标训练，源文5659行}	\srcE{达标训练，第一问编者重构}		1,2	1,2
+849	\srcE{达标训练，源文5667行（补充等号条件）}	\srcE{达标训练，改编；第二问编者扩展}		1,2	1,2
+850	编者原创（替换与第382题等价的原设问）	编者原创			
+851	\srcE{达标训练，源文5706行（改为解答题）}	\srcE{达标训练，改编；编者扩展}			
+852	\srcE{达标训练，源文5718行（明确对数定义域，改为解答题）}	\srcE{达标训练，改编}			
+853	\srcE{专项精选，源文8065行}	\srcE{}		1,2	1,2
+854	\srcE{专项精选，源文8071行（明确共同正半轴及分母限制）}	\srcE{}		1,2	1,2
+855	\srcE{专项精选，源文7775行（补充取等条件）}	\srcE{改编}		1,2	1,2
+856	\srcE{专项精选，源文7803行（明确参数量词）}	\srcE{}		1,2	1,2
+857	\srcE{专项精选，源文7809行（明确对数括号和全称量词）}	\srcE{}		1,2	1,2
+858	\srcE{专项精选，源文7917行}	\srcE{}		1,2	1,2
+859	\srcE{专项精选，源文7939行（推广全参数）}	\srcE{改编}		1,2	1,2
+860	\srcE{专项精选，源文7953行（明确方程定义域）}	\srcE{第二问编者扩展}		1,2	1,2
+861	\srcE{专项精选，源文7975行}	\srcE{}		1,2	1,2
+862	\srcH{专项精选，源文7940行（补充取等条件）}	\srcH{改编}			
+863	\srcE{专项精选，源文7645行（改为解答题）}	\srcE{改编}			
+864	\srcE{专项精选，源文7650行（改为解答题）}	\srcE{改编}			
+865	\srcE{专项精选，源文7719行（补充等号条件）}	\srcE{改编}		1,2	1,2
+866	\srcE{专项精选，源文7739--7743行（恢复原资料错序小问）}	\srcE{}		1,2	1,2
+867	\srcE{专项精选，源文7745行（明确全称量词）}	\srcE{}		1,2	1,2
+868	\srcF{专项精选，源文3203行（补充单调性小问）}	\srcF{}		1,2	1,2
+869	\srcF{专项精选，源文3354行（补充最优常数证明）}	\srcF{改编；编者扩展}			
+870	\srcF{专项精选，源文3401、3406行（合并同一节连乘估计为一题）}	\srcF{}			
+871	\srcF{专项精选，源文3427行（订正严格不等式的适用范围）}	\srcF{改编；编者扩展}			
+872	\srcE{专项精选，源文6770行（补充等号条件）}	\srcE{改编}		1,2	1,2
+873	\srcE{专项精选，源文6782行（恢复参数条件）}	\srcE{}		1,2	1,2
+874	\srcE{专项精选，源文6824行（补充迭代上界与极限）}	\srcE{第三问编者扩展}		1,2,3	1,2,3
+875	\srcE{专项精选，源文6866行}	\srcE{}		1,2	1,2
+876	\srcE{专项精选，源文6872行（补充取等条件）}	\srcE{改编；第二问编者扩展}		1,2	1,2
+877	\srcE{专项精选，源文6878行（编者强化完整参数）}	\srcE{改编}		1,2	1,2
+878	\srcE{专项精选，源文6892行}	\srcE{}		1,2,3	1,2,3
+879	\srcE{专项精选，源文6904行（明确全域单调）}	\srcE{}		1,2	1,2
+880	\srcE{专项精选，源文6916行（补充对数参数限制）}	\srcE{改编}		1,2	1,2
+881	\srcE{专项精选，源文6934行（补充不同零点要求）}	\srcE{}		1,2	1,2
+882	\srcE{专项精选，源文9905行（编者改编重复的根和设问）}	\srcE{改编}		1,2	1,2
+883	\srcE{专项精选，源文9921行（保留原偏移问题并补充单调性）}	\srcE{第二问编者扩展}		1,2	1,2
+884	\srcE{专项精选，源文6956行}	\srcE{第一问编者重构}		1,2	1,2
+885	\srcE{专项精选，源文6984--6990行（明确正半轴）}	\srcE{}		1,2	1,2
+886	\srcE{专项精选，源文6992行（补充取等条件）}	\srcE{改编}		1,2	1,2
+887	\srcE{专项精选，源文7004行（依据原解析恢复区间负号）}	\srcE{}		1,2	1,2
+888	\srcE{专项精选，源文7010行（补充取等条件）}	\srcE{改编；编者扩展}			
+889	\srcE{专项精选，源文7056行}	\srcE{第二问编者扩展}		1,2	1,2
+890	\srcE{专项精选，源文6910行（明确参数及自然定义域）}	\srcE{}		1,2	1,2
+891	\srcE{专项精选，源文7100行（明确非负整数范围）}	\srcE{第二问编者扩展}		1,2	1,2
+892	\srcE{专项精选，源文7106行}	\srcE{}			
+893	\srcE{专项精选，源文7995行（保留切触零点主问并补充唯一性）}	\srcE{}			
+894	\srcE{专项精选，源文8015行（重整原资料第一问的残缺区间条件）}	\srcE{第二问编者扩展}		1,2	1,2
+895	编者原创（系统终审第5轮，替换与第365题实质重复的原题）	编者原创		1,2,3	1,2,3
+896	\srcE{专项精选，源文8119行（补充全称量词与取等条件）}	\srcE{改编}		1,2	1,2
+897	\srcE{专项精选，源文7627行（明确第一问的自然定义域）}	\srcE{}		1,2	1,2
+898	\srcE{专项精选，源文5626行（明确双变量全称量词）}	\srcE{}			
+899	\srcI{专项精选，源文14221行}	\srcI{}			
+900	编者原创（替换与第897题归一化参数界重复的原题）	编者原创		1,2	1,2
+901	\srcK{专项精选，源文1713行（补充锐界及取等）}	\srcK{改编；编者扩展}			
+902	\srcE{专项精选，源文6722行（补充取等条件）}	\srcE{改编}		1,2	1,2
+903	\srcE{专项精选，源文6752行（补充全域与半轴的差别）}	\srcE{}		1,2,3	1,2,3
+904	\srcE{专项精选，源文8127行（补充全部等号条件）}	\srcE{改编}		1,2	1,2
+905	\srcE{专项精选，源文8206行（修正分母参数条件）}	\srcE{改编}		1,2	1,2
+906	\srcF{专项精选，源文3255--3269行（合并原题与推广，明确底边并订正解析符号）}	\srcF{改编；第三问编者扩展}		1,2,3	1,2,3
+907	\srcF{专项精选，源文3282行（补全充要性证明）}	\srcF{}		1,2	1,2
+908	\srcF{专项精选，源文3288行（明确加权参数并补充偏移结论）}	\srcF{}			
+909	\srcF{专项精选，源文3484--3509行（采用保留首项后的强化结论）}	\srcF{改编}			
+910	\srcF{专项精选，源文3729行（补充差数列单调性）}	\srcF{第二问编者扩展}		1,2	1,2
+911	\srcF{专项精选，源文3829行（补充有限和的精确放缩上界）}	\srcF{}			
+912	\srcI{专项精选，源文14739行（补充最值点关系）}	\srcI{改编；第二问编者明确}	本题考查两个最值点的对应，与第153题的双零点命题不同。	1,2	1,2
+913	\srcI{专项精选，源文14745行（明确整数分类）}	\srcI{}		1,2,3	1,2,3
+914	\srcI{专项精选，源文14751行（补充全部切点及取等条件）}	\srcI{改编}		1,2	1,2
+915	\srcI{专项精选，源文14769行（编者改编，与第829题区分训练目标）}	\srcI{改编}			
+916	\srcI{专项精选，源文14781行}	\srcI{}			
+917	\srcI{专项精选，源文14791行（补充极端函数）}	\srcI{}		1,2	1,2
+918	\srcI{专项精选，源文14817、14825行（合并相关素材，补充锐界）}	\srcI{改编}		1,2	1,2
+919	\srcI{专项精选，源文14853行}	\srcI{}			
+920	\srcI{专项精选，源文14869行（补充临界参数必要性及取等）}	\srcI{改编}			
+921	\srcI{专项精选，源文14407行（补充取等条件）}	\srcI{改编}		1,2	1,2
+922	\srcI{专项精选，源文14415行（推广全参数）}	\srcI{改编}		1,2	1,2
+923	\srcI{专项精选，源文14773行（补充正根定位）}	\srcI{}			
+924	\srcI{专项精选，源文14783行（补充严格双侧估计）}	\srcI{}			
+925	\srcI{专项精选，源文14843行（补充双侧关系与上确界）}	\srcI{}			
+926	\srcI{专项精选，源文14877行（明确分段证明要求）}	\srcI{}			
+927	\srcI{专项精选，源文14829行（补充充分性与单调性分类）}	\srcI{}			
+928	\srcI{专项精选，源文13016行（补充和的约束）}	\srcI{}			
+929	\srcI{专项精选，源文13723行（推广全参数）}	\srcI{改编}			
+930	\srcK{专项精选，源文2098行}	\srcK{}		1,2	1,2
+931	\srcK{专项精选，源文1941行（推广区间端点）}	\srcK{改编}		1,2	1,2
+932	\srcK{专项精选，源文2232行（补充根的定位与参数单调性）}	\srcK{改编}			
+933	\srcK{专项精选，源文2261行（补充完整零点分类与锐界）}	\srcK{改编}		1,2	1,2
+934	\srcI{专项精选，源文14771行（补充等号与最优系数）}	\srcI{}			
+935	\srcI{专项精选，源文14863行（修正 n=2 时严格号错误）}	\srcI{改编}			
+936	\srcG{专项精选，源文3720行（明确正半轴及证明要求）}	\srcG{}			
+937	\srcG{专项精选，源文3722行（补充统一正下界）}	\srcG{}			
+938	\srcG{专项精选，源文3762行（推广为最优常数问题）}	\srcG{改编}			
+939	\srcG{专项精选，源文3810行（补充完整等号分类）}	\srcG{}			
+940	\srcG{专项精选，源文4157行（强化斜率严格比较）}	\srcG{改编}		1,2	1,2
+941	\srcG{专项精选，源文4221行（补充最优性及取等）}	\srcG{改编}		1,2	1,2
+942	\srcH{专项精选，源文7422行（明确近似数据精度并补充误差证明）}	\srcH{改编}		1,2,3	1,2,3
+943	\srcH{专项精选，源文7681行（补充全局性证明）}	\srcH{改编}			
+944	\srcK{专项精选，源文2309行（多选题改为完整证明题）}	\srcK{改编}		1,2,3	1,2,3
+945	\srcK{专项精选，源文2311行（改为解答题，补充收敛与锐界）}	\srcK{改编；第三问编者重构}		1,2,3	1,2,3
+946	\srcK{专项精选，源文2313行（推广离散分类，明确边界）}	\srcK{改编}		1,2,3	1,2,3
+947	\srcK{专项精选，源文2346行（明确内部极值点及定义域）}	\srcK{}		1,2	1,2
+948	\srcD{专项精选，源文964行（明确几何条件与正根定义域）}	\srcD{}		1,2	1,2
+949	\srcD{专项精选，源文1048行（明确全域量词）}	\srcD{}		1,2	1,2
+950	\srcD{专项精选，源文570行（补充存在唯一性及根数证明）}	\srcD{改编}		1,2,3	1,2,3
+951	\srcD{专项精选，源文1501行（修正原题未区分负根与正根的条件）}	\srcD{改编}		1,2	1,2
+952	\srcD{专项精选，源文1603行（明确全域切线比较与等号条件）}	\srcD{}		1,2,3	1,2,3
+953	\srcL{专项精选，源文679行（补充上下界最优性）}	\srcL{}			
+954	\srcL{专项精选，源文609--613、741--755行（推广参数最值与取等）}	\srcL{改编}		1,2,3	1,2,3
+955	\srcL{专项精选，源文1052--1060行（重新证明并订正原值域及端点）}	\srcL{改编}			
+956	\srcL{专项精选，源文927--1033行（合并两种乘积约束，独立补全值域证明）}	\srcL{改编}			
+957	\srcL{专项精选，源文1358行（递推极限题推广为精确收敛阶）}	\srcL{改编}		1,2,3	1,2,3
+958	\srcL{专项精选，源文1384--1398行（由区间不变问题推广到含参迭代）}	\srcL{改编}		1,2,3	1,2,3
+959	\srcL{专项精选，源文1895--1940行（补全值域与临界参数）}	\srcL{}			
+960	\srcL{专项精选，源文1983--2001行（推广距离阈值并补足值域分离）}	\srcL{改编}		1,2	1,2
+961	\srcL{专项精选，源文2007--2030行（推广三类量词并补全距离最大值分界）}	\srcL{改编}		1,2,3	1,2,3
+962	\srcL{专项精选，源文2340--2344行（推广至全平面点并补全临界条数）}	\srcL{改编}		1,2	1,2
+963	\srcL{专项精选，源文2643--2689行（推广区间与常数，订正原答案开闭端点）}	\srcL{改编}		1,2,3	1,2,3
+964	\srcL{专项精选，源文3068--3114行（改为双侧最优常数题）}	\srcL{改编}		1,2	1,2
+965	\srcL{专项精选，源文3116行（推广常数并修正原整数答案）}	\srcL{改编}			
+966	\srcL{专项精选，源文3143--3180行（补全小参数及离散分界）}	\srcL{}		1,2,3	1,2,3
+967	\srcL{专项精选，源文3238--3260行（补全严格性与等号）}	\srcL{}			
+968	\srcL{专项精选，源文3578行（推广至任意加权平均）}	\srcL{改编}		1,2,3	1,2,3
+969	\srcL{专项精选，源文3869--3975行（推广底数并用导数比较替代数值验证）}	\srcL{改编}		1,2,3	1,2,3
+970	\srcL{专项精选，源文4935--4965行（明确指数为正及值域端点）}	\srcL{}		1,2,3	1,2,3
+971	\srcI{专项精选，源文14719--14721行（补充三次项锐界）}	\srcI{改编}		1,2	1,2
+972	\srcI{专项精选，源文14723行（推广完整零点分类及隐根变化）}	\srcI{改编}		1,2	1,2
+973	\srcI{专项精选，源文14757行（要求显式递增阈值）}	\srcI{}		1,2	1,2
+974	\srcL{专项精选，源文2691行（原不等式推广为二阶与三阶最优常数）}	\srcL{改编}		1,2,3	1,2,3
+975	\srcL{专项精选，源文6375行（推广到任意项数并订正原切线计算）}	\srcL{改编}			
+976	\srcL{专项精选，源文6875行（补充双根平方和与乘积的严格估计）}	\srcL{}		1,2	1,2
+977	\srcL{专项精选，源文7468--7476行（补齐小整数及归纳边界）}	\srcL{}		1,2,3	1,2,3
+978	\srcL{专项精选，源文7520行（补充倒数对称性及可去间断点）}	\srcL{}		1,2,3	1,2,3
+979	\srcL{专项精选，源文7530行（明确不同零点及整数分类）}	\srcL{}			
+980	\srcL{专项精选，源文7646行（补充倾角分支和切点计数）}	\srcL{}		1,2	1,2
+981	\srcL{专项精选，源文7610行（补充双根偏移及锐界）}	\srcL{改编}			
+982	\srcL{专项精选，源文7612、7654行（合并同源题并推广区间）}	\srcL{改编}		1,2,3	1,2,3
+983	\srcL{专项精选，源文7618--7620行（补充极值点完整计数）}	\srcL{}		1,2	1,2
+984	\srcL{专项精选，源文7665--7683行（修复量词识别乱码，保留八问）}	\srcL{}		1,2,3,4,5,6,7,8	1,2,3,4,5,6,7,8
+985	\srcL{专项精选，源文7685行（补充极小值参数变化及最优界）}	\srcL{改编}		1,2	1,2
+986	\srcL{专项精选，源文7689行（推广平移参数并补全解的存在性）}	\srcL{改编}		1,2,3	1,2,3
+987	\srcG{专项精选，源文5659行（补充等号条件）}	\srcG{改编}		1,2,3	1,2,3
+988	\srcG{专项精选，源文5669行}	\srcG{}		1,2,3	1,2,3
+989	\srcG{专项精选，源文5677行（补充完整交点分类）}	\srcG{}		1,2,3	1,2,3
+990	\srcG{专项精选，源文5691行（补充完整参数证明）}	\srcG{改编；第二问编者扩展}		1,2	1,2
+991	\srcG{专项精选，源文5705--5711行（节选独立的零点与双变量量词问题）}	\srcG{}		1,2	1,2
+992	\srcG{专项精选，源文5713行（选择题改为全参数分类）}	\srcG{改编}			
+993	\srcG{专项精选，源文5717行}	\srcG{}		1,2,3	1,2,3
+994	\srcG{专项精选，源文5733--5739行（节选割线问题并推广右端点）}	\srcG{改编}		1,2	1,2
+995	\srcG{专项精选，源文5758行（推广整数解计数）}	\srcG{改编}			
+996	\srcG{专项精选，源文5804行（加强数列界并证明最优性）}	\srcG{}		1,2,3	1,2,3
+997	\srcL{专项精选，源文7592--7596行（明确双侧严格不等式）}	\srcL{}			
+998	\srcL{专项精选，源文7430--7434行（补充分母非零及取等分类）}	\srcL{改编}		1,2	1,2
+999	\srcG{专项精选，源文5820--5826行（推广全参数及全局最值分类）}	\srcG{改编}		1,2,3	1,2,3
+1000	\srcL{专项精选，源文7644行（推广分子参数及最优隐根）}	\srcL{改编}		1,2,3,4	1,2,3,4

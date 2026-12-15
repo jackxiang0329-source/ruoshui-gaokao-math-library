@@ -1,0 +1,27 @@
+\documentclass[UTF8,11pt,openany,fontset=fandol]{ctexbook}
+\usepackage[a4paper,margin=25mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{microtype}
+\usepackage[colorlinks=true,linkcolor=black]{hyperref}
+\allowdisplaybreaks[2]
+\title{导数经典36题（暂名）\\\large 审校重构稿（未完）}
+\author{原书：作者待核}
+\date{}
+\begin{document}
+\maketitle
+\tableofcontents
+\chapter{不等式恒成立：单变量}
+% 原分卷201--400第3664--3754行。
+\paragraph{第01题} $f(x)=\ln x+a/x$，$x>0$。由 $f'(x)=(x-a)/x^2$，当 $a\le0$ 时严格递增且无极值；当 $a>0$ 时在 $(0,a)$ 递减、$(a,\infty)$ 递增，最小值 $\ln a+1$，无极大值。
+对正数 $a$，题设 $x(2\ln a-\ln x)\le a$ 对任意正 $x$ 成立，等价于
+\[
+ 2\ln a\le\ln x+a/x\quad(\forall x>0).
+\]
+右边最小值为 $\ln a+1$，因此 $\ln a\le1$，答案为 $0<a\le e$。等号可在 $a=x=e$ 时取得。
+\paragraph{第02题} $f(x)=(x-1)e^x-ax^2$。由于 $f'(x)=x(e^x-2a)$，当 $a\le0$ 时仅有极小值点0；当 $a=1/2$ 时导数除零点外恒正，无极值；其余 $a>0$ 时两个不同临界点 $0,\ln(2a)$ 均发生变号，有两个极值点。
+第二问 $f(x)+e^x\ge x^3+x$ 对任意 $x>0$ 恒成立，等价于 $a\le g(x)=(e^x-x^2-1)/x$。求导：
+\[
+ g'(x)=\frac{(x-1)(e^x-x-1)}{x^2}.
+\]
+因 $e^x-x-1>0$（其导数 $e^x-1>0$ 且在零点取0），故 $g$ 先减后增，于1取最小值 $e-2$。答案 $a\in(-\infty,e-2]$。
+\end{document}
