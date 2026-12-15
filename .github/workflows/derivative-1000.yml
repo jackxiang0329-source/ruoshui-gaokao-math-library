@@ -1,0 +1,89 @@
+name: 导数1000题正式双版编译
+on:
+  push:
+    paths:
+      - 'derivative/advanced-1000/**'
+      - '!derivative/advanced-1000/FINAL_REVIEW.md'
+      - '.github/workflows/derivative-1000.yml'
+  pull_request:
+    paths:
+      - 'derivative/advanced-1000/**'
+      - '!derivative/advanced-1000/FINAL_REVIEW.md'
+      - '.github/workflows/derivative-1000.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: derivative-1000-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  static-review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: 初始化静态验收诊断目录
+        shell: bash
+        run: |
+          mkdir -p "${{ runner.temp }}/derivative-static"
+          printf 'run=%s\ncommit=%s\n' "$GITHUB_RUN_ID" "$GITHUB_SHA" > "${{ runner.temp }}/derivative-static/run-context.txt"
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: derivative/advanced-1000
+      - name: 独立源码门禁（不依赖 TeX 安装）
+        shell: bash
+        run: |
+          set -euo pipefail
+          {
+            python3 --version
+            sha256sum derivative/advanced-1000/main.tex derivative/advanced-1000/build.py derivative/advanced-1000/source-audit.tsv
+            python3 -u derivative/advanced-1000/build.py --mode static --output "${{ runner.temp }}/derivative-static"
+          } 2>&1 | tee "${{ runner.temp }}/derivative-static/static-console.txt"
+      - name: 保存独立静态验收报告
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: derivative-1000-static
+          path: ${{ runner.temp }}/derivative-static/
+          if-no-files-found: warn
+          retention-days: 14
+  compile:
+    needs: static-review
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      matrix:
+        edition: [questions, solutions]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: derivative/advanced-1000
+      - name: 安装正式 XeLaTeX 与中文字体
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends texlive-xetex texlive-lang-chinese texlive-latex-extra texlive-fonts-recommended texlive-fonts-extra texlive-bibtex-extra lmodern poppler-utils
+      - name: 编译环境预检
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p "${{ runner.temp }}/derivative-build"
+          {
+            echo "固定模板 SHA256："
+            sha256sum derivative/advanced-1000/elegantbook.cls
+            xelatex --version
+            pdftotext -v
+            pdfinfo -v
+            for font in FandolSong-Regular.otf FandolSong-Bold.otf FandolHei-Regular.otf FandolHei-Bold.otf FandolKai-Regular.otf FandolFang-Regular.otf; do
+              kpsewhich "$font" || exit 1
+            done
+          } 2>&1 | tee "${{ runner.temp }}/derivative-build/environment.txt"
+      - name: 编译及自动验收
+        run: python3 derivative/advanced-1000/build.py --mode ${{ matrix.edition }} --output "${{ runner.temp }}/derivative-build"
+      - name: 保存 PDF、日志和验收报告
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: derivative-1000-${{ matrix.edition }}
+          path: ${{ runner.temp }}/derivative-build/
+          if-no-files-found: warn
+          retention-days: 14
