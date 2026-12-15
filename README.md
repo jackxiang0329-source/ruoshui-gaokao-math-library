@@ -15,7 +15,7 @@
 
 ### 压轴专项与教辅
 
-- **[高中数学导数压轴1000题（ElegantBook，1000题）](derivative/advanced-1000/main.tex)**：15章58节，1000题及1000份解析；连续交叉终审已复阅全部1000题；第109轮全书相似筛查78组候选、1000条题源记录一致（深层同构核查、正式双版编译及出版终验尚未放行）。前言、统一中文样式已并入主稿，历史审校与小问复核已合并至[综合终验报告](derivative/advanced-1000/FINAL_REVIEW.md)，结构化[题源审计表](derivative/advanced-1000/source-audit.tsv)保留原始来源并同步最新版字段。741道显式一级多问题解编号一致（源码检查）。[正式构建脚本](derivative/advanced-1000/build.py)；正式全书双版编译与逐页验收尚未完成。
+- **[高中数学导数压轴1000题（ElegantBook，1000题）](derivative/advanced-1000/main.tex)**：15章58节，1000题及1000份解析；连续交叉终审已复阅全部1000题；第109轮全书相似筛查78组候选、1000条题源记录一致（深层同构核查、正式双版编译及出版终验尚未放行）。前言、统一中文样式已并入主稿，历史审校与小问复核已合并至[综合终验报告](derivative/advanced-1000/FINAL_REVIEW.md)，结构化[题源审计表](derivative/advanced-1000/source-audit.tsv)保留原始来源并同步最新版字段。741道显式一级多问题解编号一致（源码检查）。[正式构建脚本](derivative/advanced-1000/build.py)（自动加载根目录[固定 ElegantBook 4.7](vendor/elegantbook/4.7/)；本地从仓库根运行 `python3 derivative/advanced-1000/build.py`，不再复制类文件）；正式全书双版编译与逐页验收尚未完成。
 - **[高中数学圆锥曲线压轴1000题](conic/advanced-1000/README.md)**：十章、40个题型分节，1000题及解析；实际编审与构建状态以子项目说明为准。
 - **[已审核导数题解答](derivative/reviewed/)**：13 份证明汇成 1 个 TeX 编译入口。
 - **[高考数学教辅书目](derivative/books/)**：原有5010页资料及新增强基综评上、下册审校入口（旧卷已补齐）；[重构进度](derivative/books/PROGRESS.md)。

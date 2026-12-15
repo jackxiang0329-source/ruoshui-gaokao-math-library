@@ -3,11 +3,13 @@ on:
   push:
     paths:
       - 'derivative/advanced-1000/**'
+      - 'vendor/elegantbook/4.7/**'
       - '!derivative/advanced-1000/FINAL_REVIEW.md'
       - '.github/workflows/derivative-1000.yml'
   pull_request:
     paths:
       - 'derivative/advanced-1000/**'
+      - 'vendor/elegantbook/4.7/**'
       - '!derivative/advanced-1000/FINAL_REVIEW.md'
       - '.github/workflows/derivative-1000.yml'
   workflow_dispatch:
@@ -28,7 +30,9 @@ jobs:
           printf 'run=%s\ncommit=%s\n' "$GITHUB_RUN_ID" "$GITHUB_SHA" > "${{ runner.temp }}/derivative-static/run-context.txt"
       - uses: actions/checkout@v4
         with:
-          sparse-checkout: derivative/advanced-1000
+          sparse-checkout: |
+            derivative/advanced-1000
+            vendor/elegantbook/4.7
       - name: 独立源码门禁（不依赖 TeX 安装）
         shell: bash
         run: |
@@ -57,7 +61,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          sparse-checkout: derivative/advanced-1000
+          sparse-checkout: |
+            derivative/advanced-1000
+            vendor/elegantbook/4.7
       - name: 安装正式 XeLaTeX 与中文字体
         run: |
           sudo apt-get update
@@ -69,7 +75,7 @@ jobs:
           mkdir -p "${{ runner.temp }}/derivative-build"
           {
             echo "固定模板 SHA256："
-            sha256sum derivative/advanced-1000/elegantbook.cls
+            sha256sum vendor/elegantbook/4.7/elegantbook.cls
             xelatex --version
             pdftotext -v
             pdfinfo -v

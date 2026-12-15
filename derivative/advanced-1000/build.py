@@ -3,18 +3,27 @@
 import argparse
 import hashlib
 import json
+import os
 import re
 import shutil
 import subprocess
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
+CLASS_DIR = ROOT.parents[1] / "vendor" / "elegantbook" / "4.7"
 
-def run(argv, cwd=ROOT, log=None):
+
+def tex_environment():
+    """Use the pinned shared class; retain existing paths and TeX defaults."""
+    env = os.environ.copy()
+    env["TEXINPUTS"] = os.pathsep.join((str(CLASS_DIR), env.get("TEXINPUTS", ""), ""))
+    return env
+
+def run(argv, cwd=ROOT, log=None, env=None):
     if log is None:
-        return subprocess.check_output(argv, cwd=cwd, text=True, stderr=subprocess.STDOUT)
+        return subprocess.check_output(argv, cwd=cwd, text=True, stderr=subprocess.STDOUT, env=env)
     with log.open("w", encoding="utf-8") as f:
-        result = subprocess.run(argv, cwd=cwd, stdout=f, stderr=subprocess.STDOUT, text=True)
+        result = subprocess.run(argv, cwd=cwd, stdout=f, stderr=subprocess.STDOUT, text=True, env=env)
     if result.returncode:
         print(log.read_text(encoding="utf-8", errors="replace")[-10000:])
         raise SystemExit(f"{argv[0]} 失败，退出码 {result.returncode}，日志：{log}")
@@ -201,10 +210,14 @@ def check_source_audit(source, audit):
 
 
 def build(mode, out):
-    assert (ROOT/"elegantbook.cls").is_file(), "正式 ElegantBook 类文件不存在"
+    cls = CLASS_DIR / "elegantbook.cls"
+    assert cls.is_file(), "共享正式 ElegantBook 类文件不存在"
+    env = tex_environment()
     for cmd in ("xelatex", "pdftotext", "pdfinfo", "pdffonts", "kpsewhich"):
         if shutil.which(cmd) is None:
             raise SystemExit(f"缺少依赖：{cmd}")
+    resolved = Path(run(["kpsewhich", "elegantbook.cls"], env=env).strip()).resolve()
+    assert resolved == cls.resolve(), f"未加载固定共享 ElegantBook：{resolved}"
     for font in ("FandolSong-Regular.otf", "FandolSong-Bold.otf", "FandolHei-Regular.otf",
                  "FandolHei-Bold.otf", "FandolKai-Regular.otf", "FandolFang-Regular.otf"):
         if not run(["kpsewhich", font]).strip():
@@ -216,7 +229,7 @@ def build(mode, out):
     for attempt in (1, 2):
         run(["xelatex", "-no-shell-escape", "-halt-on-error", "-interaction=nonstopmode",
              "-file-line-error", "-jobname="+job, "-output-directory="+str(work), command],
-            log=work/f"pass-{attempt}.txt")
+            log=work/f"pass-{attempt}.txt", env=env)
     log = (work/(job+".log")).read_text(encoding="utf-8", errors="replace")
     pdf = work/(job+".pdf")
     assert pdf.is_file() and pdf.stat().st_size > 0
