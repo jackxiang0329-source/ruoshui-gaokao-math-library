@@ -1,0 +1,56 @@
+\documentclass[UTF8,11pt,openany,fontset=fandol]{ctexbook}
+\usepackage[a4paper,margin=25mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{microtype}
+\usepackage[colorlinks=true,linkcolor=black]{hyperref}
+\allowdisplaybreaks[2]
+\title{极限与导数、数学归纳法\\\large 审校重构稿（未完）}
+\author{甘志国}
+\date{}
+\begin{document}
+\maketitle
+\tableofcontents
+\chapter{极限与导数、数学归纳法}
+\section{用导数与极限处理恒成立问题}
+% 原分卷1--200，第1222--1290行。定理条件、方向另行校订。
+若 $f$ 在 $[0,\infty)$ 连续、在 $(0,\infty)$ 可导，$f(0)=0$，且 $f'(x)\ge L$、$\lim_{x\to0^+}f'(x)=L$，则
+\[
+ f(x)\ge ax\quad(\forall x\ge0)\quad\Longleftrightarrow\quad a\le L.
+\]
+充分性来自 $f(x)-ax$ 非减；必要性由中值定理推出 $\lim_{x\to0^+}f(x)/x=L$，再由 $a\le f(x)/x$ 取极限。反向不等式可对 $-f$ 使用同一结论。
+\paragraph{原题1} $f(x)=(x+1)\ln(x+1)$，$x\ge0$。由 $f(0)=0$、$f'(x)=1+\ln(1+x)\ge1$ 且右极限为1，所求 $f(x)\ge ax$ 的参数为 $a\le1$。
+\paragraph{原题2} $f(x)=e^x-e^{-x}$，$f'(x)=e^x+e^{-x}\ge2$，等号在0取得。右极限2，故 $a\le2$。
+\paragraph{原题3} $f(x)=\sin x/(2+\cos x)$，分母恒正。求导得
+\[
+ f'(x)=\frac{1+2\cos x}{(2+\cos x)^2}.
+\]
+令 $t=\cos x$，则 $(2+t)^2-3(1+2t)=(t-1)^2\ge0$，故 $f'(x)\le1/3$，且 $f'(0)=1/3$。于是 $f(x)\le ax$ 对所有 $x\ge0$ 成立当且仅当 $a\ge1/3$。
+\paragraph{原题4} $x(e^x-1)-ax^2\ge0$ 对所有 $x\ge0$ 成立。$x=0$ 自动成立；$x>0$ 等价于 $a\le(e^x-1)/x$。由 $e^x\ge1+x$ 得充分性；右极限1给出必要性，故 $a\le1$。
+\paragraph{原题5} $e^x-1-x-ax^2\ge0$ 对所有 $x\ge0$ 成立。令 $g(x)=e^x-1-x-x^2/2$，有 $g(0)=g'(0)=0$、$g''(x)=e^x-1\ge0$，因此 $g(x)\ge0$；且
+\[
+ \lim_{x\to0^+}\frac{e^x-1-x}{x^2}=\frac12.
+\]
+故 $a\le1/2$，边界可取。
+\paragraph{原定理2勘误} 在左半轴上不能沿用右半轴的单调方向。若 $f(x_0)=0$、$f'(x)\le L$（$x<x_0$）且左侧导数极限为 $L$，则 $f(x)\ge a(x-x_0)$ 对所有 $x\le x_0$ 成立当且仅当 $a\ge L$。证明：$g=f-a(x-x_0)$ 非增，因而 $g(x)\ge g(x_0)=0$；必要性由左侧差商（分母为负）取极限。原文参数出现在锚点条件中，且对左侧单调方向的推论不成立，重写为无歧义的锚点版本。
+\section{凸性相关勘误（先行核验）}
+% 原分卷201--400，第5--69行；其余章节待按原顺序补录。
+设 $n\ge2$、$a_i>0$、$\sum_i a_i=s$。当 $k\le0$ 或 $k\ge1$，原定理10中的等分点是最小值而非最大值：
+\[
+ \sum_{i=1}^n\frac{a_i^k}{s-a_i}\ge
+ \frac{s^{k-1}}{n^{k-2}(n-1)}.
+\]
+令 $p(x)=x^k/(s-x)$。其二阶导数为
+\[
+ p''(x)=\frac{k(k-1)x^{k-2}}{s-x}
+ +\frac{2kx^{k-1}}{(s-x)^2}
+ +\frac{2x^k}{(s-x)^3}.
+\]
+当 $k\ge1$ 时显然严格正；当 $k\le0$ 时，提取 $x^{k-2}/(s-x)^3$ 后，令 $r=x/(s-x)>0$，符号由 $k(k-1)+2kr+2r^2=2(r+k/2)^2+k(k/2-1)>0$ 决定（$k=0$ 时亦严格正）。Jensen不等式给出结论及等号条件 $a_i=s/n$。令某项趋于 $s$ 可见无有限最大值。$n=1$ 时分母为零，不属于定义域。
+\paragraph{原例5勘误} 对正数 $a+b+c=1$，欲证 $\sum(1+a^2)^{-1}\le27/10$。原切线斜率错误；$p'(1/3)=-27/50$，正确切线为 $27/25-27x/50$。恒等式
+\[
+ \frac{27}{25}-\frac{27x}{50}-\frac1{1+x^2}
+ =\frac{(3x-1)^2(4-3x)}{50(1+x^2)}\ge0
+ \quad(0<x<1)
+\]
+给出逐项上界。相加得 $81/25-27/50=27/10$，等号当且仅当 $a=b=c=1/3$。
+\end{document}

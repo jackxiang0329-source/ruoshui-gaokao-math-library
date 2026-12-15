@@ -1,0 +1,56 @@
+\documentclass[UTF8,11pt,openany,fontset=fandol]{ctexbook}
+\usepackage[a4paper,margin=25mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{microtype}
+\usepackage[colorlinks=true,linkcolor=black]{hyperref}
+\allowdisplaybreaks[2]
+\setlength{\parindent}{2em}
+\title{高中数学各个击破18：导数的概念与运算\\\large 审校重构稿（未完）}
+\author{原书：丁君斌}
+\date{}
+\begin{document}
+\maketitle
+\tableofcontents
+\chapter{平均瞬时——描变化之率}
+% 原分卷0001-0100，第200--298行，选段。
+\section{平均变化率与瞬时变化率}
+若 $x_0,x_0+h$ 均在定义域内且 $h\ne0$，平均变化率为
+\[
+ k_h=\frac{f(x_0+h)-f(x_0)}h.
+\]
+若 $x_0$ 为定义域内点且 $k_h$ 存在有限双侧极限，则极限为 $f'(x_0)$。端点须另行说明单侧导数。
+\paragraph{原例1} $f(x)=x^2$，取 $h>0$。两个区间 $[x_0,x_0+h]$、$[x_0-h,x_0]$ 的平均变化率分别为 $2x_0+h$、$2x_0-h$，故选 A。
+\paragraph{原例2} $H(t)=t^2/2+t$，差商为 $t+1+h/2$，故 $H'(t)=t+1$。于是 $V_1=2,V_2=5$，且 $V=(H(4)-H(1))/3=7/2$，选 C。
+\paragraph{原例3（待核图）} 两物体运动图像题应比较割线与切线斜率；原图未取得，暂不确认选项。
+\paragraph{原例4} 长3米木棒下端以0.5米/秒远离墙壁，向下位移为 $S(t)=3-\sqrt{9-t^2/4}$，$0\le t<6$，故
+\[
+ S'(t)=\frac{t}{4\sqrt{9-t^2/4}},\qquad S'(2)=\frac{\sqrt2}{8}.
+\]
+取向上为正则速度为负，题设所求为向下速率。
+\paragraph{原例5} $f(x)=|x|(1+x)$ 在零点的差商为
+\[
+ \frac{f(h)-f(0)}h=\begin{cases}1+h,&h>0,\\-1-h,&h<0.\end{cases}
+\]
+左右极限不同，故无双侧导数。
+\paragraph{原例6} 上抛高度 $H(t)=H_0+vt-gt^2/2$，速度为 $v-gt$。能量守恒只给出 $v_t^2=(v-gt)^2$，速度符号须由运动方向确定。
+\chapter{导数概念——握变化之秘}
+% 原分卷0001-0100，第454--523行，选段。
+\section{定义及局部性质}
+若 $f$ 在 $x_0$ 可导，则 $f(x_0+h)=f(x_0)+f'(x_0)h+o(h)$，因此可导必连续。
+\paragraph{原例2} 对固定实数 $a,b$，分别按定义展开两项即得
+\[
+ \lim_{h\to0}\frac{f(x_0+ah)-f(x_0+bh)}h=(a-b)f'(x_0).
+\]
+原四项系数分别为1、2、1、3，因此恒等式选 A、C。
+\paragraph{原例4（勘误）} $f(0)=f'(0)=1$ 保证零点附近 $f>0$，且足够小的正 $x$ 满足 $f(x)>1$，但不能保证邻域内导数为正。取
+\[
+ f(x)=\begin{cases}1+x+x^2\sin(1/x^2),&x\ne0,\\1,&x=0.\end{cases}
+\]
+则 $f'(0)=1$，而 $x_n=(2\pi n)^{-1/2}$ 处 $f'(x_n)=1-2/x_n<0$。故 B 不一定成立；D 的反例为 $f(x)=1+x$。原题若为单选则题设不足；补充 $f'$ 在零点连续后 B 成立。
+\paragraph{原例5} 若非零实数上 $f(xy)=f(x)+f(y)$ 且 $f'(1)$ 存在，先得 $f(1)=0$。对 $x\ne0$，
+\[
+ \frac{f(x+h)-f(x)}h=\frac1x\frac{f(1+h/x)-f(1)}{h/x}
+ \longrightarrow\frac{f'(1)}x.
+\]
+故所有非零点可导。
+\end{document}

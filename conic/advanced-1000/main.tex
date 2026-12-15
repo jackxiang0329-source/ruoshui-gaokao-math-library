@@ -1,0 +1,141 @@
+% !TeX program = xelatex
+% !TeX encoding = UTF-8
+\RequirePackage{iftex}
+\ifXeTeX\else
+  \PackageError{conic-bank}{XeLaTeX is required}{Select XeLaTeX and compile again.}
+  \csname @@end\endcsname
+\fi
+\PassOptionsToPackage{fontset=fandol}{ctex}
+\documentclass[lang=cn,chinesefont=ctexfont,12pt]{elegantbook}
+\usepackage{amsmath,amssymb,longtable,tikz}
+\allowdisplaybreaks[2]
+\tracinglostchars=3
+\newcounter{problemid}
+\newcounter{bankanalysisid}
+\newif\ifshowsolutions
+\ifdefined\BankShowSolutions\showsolutionstrue\else\showsolutionsfalse\fi
+\newcommand{\BankEdition}{\ifshowsolutions 解析版\else 纯题版\fi}
+\title{高中数学圆锥曲线压轴1000题}
+\author{三千弱水杂谈}
+\hypersetup{pdftitle={高中数学圆锥曲线压轴1000题},pdfauthor={三千弱水杂谈},pdfsubject={\BankEdition}}
+% ===== 统一中文书籍版式 =====
+% 中文习题集统一版式（适用于 ElegantBook 与 CTeX 预检）
+\usepackage{enumitem,tcolorbox,needspace}
+\tcbuselibrary{skins,breakable}
+\definecolor{BankInk}{HTML}{25465A}
+\definecolor{BankRule}{HTML}{6B8896}
+\definecolor{BankTint}{HTML}{F1F5F7}
+\definecolor{BankGray}{HTML}{52616A}
+\geometry{a4paper,top=25mm,bottom=25mm,left=22mm,right=22mm,headheight=16pt,headsep=7mm,footskip=12mm}
+\hypersetup{colorlinks=true,linkcolor=BankInk,urlcolor=BankGray,citecolor=BankInk}
+\setlength{\emergencystretch}{2em}
+\setlength{\parskip}{3pt plus 1pt minus 1pt}
+\setstretch{1.32}
+\setlength{\parindent}{2\ccwd}
+\raggedbottom
+\setlist[enumerate,1]{label={（\arabic*）},leftmargin=3em,labelwidth=2.5em,labelsep=.5em,align=left,itemsep=.5\baselineskip,topsep=.4\baselineskip,parsep=0pt}
+\setlist[enumerate,2]{label={\arabic*.},leftmargin=2em,labelwidth=1.5em,labelsep=.5em,align=left,itemsep=.15\baselineskip,topsep=.15\baselineskip,parsep=0pt}
+\newcommand{\BankPart}[1]{\par\medskip\noindent\hangindent=3em\hangafter=1\makebox[3em][l]{（#1）}\ignorespaces}
+\newcommand{\BankBodySpacing}{%
+  \setstretch{1.36}%
+  \setlength{\parindent}{1.5\ccwd}%
+  \setlength{\parskip}{5pt plus 1pt minus 1pt}%
+  \setlength{\abovedisplayskip}{11pt plus 2pt minus 2pt}%
+  \setlength{\belowdisplayskip}{11pt plus 2pt minus 2pt}%
+  \setlength{\abovedisplayshortskip}{8pt plus 2pt minus 1pt}%
+  \setlength{\belowdisplayshortskip}{9pt plus 2pt minus 1pt}%
+  \setlength{\jot}{5pt}%
+}
+\newcommand{\BankMethod}{\par\smallskip\noindent{\sffamily\bfseries\color{BankInk}关键突破口}\quad\ignorespaces}
+\newcommand{\BankCaution}{\par\smallskip\noindent{\sffamily\bfseries\color{BankInk}易错点}\quad\ignorespaces}
+\tcbset{
+  bank base/.style={enhanced jigsaw,breakable,sharp corners,opacityback=0,boxrule=.5pt,
+    left=3.5mm,right=3.5mm,top=3mm,bottom=3mm,boxsep=0pt,
+    before skip=12pt,after skip=12pt,
+    fonttitle=\sffamily\bfseries,coltitle=BankInk,
+    before upper={\BankBodySpacing\noindent},
+    pad at break*=1.5mm},
+  bank question/.style={bank base,colback=white,colframe=BankRule,colbacktitle=BankTint,
+    toptitle=1.6mm,bottomtitle=1.6mm},
+  bank solution/.style={bank base,colback=white,colframe=BankRule!55,colbacktitle=white,opacitybacktitle=0,
+    toptitle=1.5mm,bottomtitle=1.5mm,boxrule=.35pt}}
+\newcommand{\bankproblem}[3]{\par\Needspace{6\baselineskip}%
+\refstepcounter{problemid}\typeout{BANKPROBLEM:\arabic{problemid}}%
+\begin{tcolorbox}[bank question,title={第\arabic{problemid}题（#1）},title after break={第\arabic{problemid}题（续）}]
+#2\par%
+\end{tcolorbox}}
+\newenvironment{bankanalysis}{\par\Needspace{5\baselineskip}%
+\stepcounter{bankanalysisid}\typeout{BANKANALYSIS:\arabic{problemid}}%
+\ifnum\value{bankanalysisid}=\value{problemid}\relax\else
+  \PackageError{conic-bank}{Problem and analysis numbering mismatch}{Check problem/analysis pairing.}\fi
+\begin{tcolorbox}[bank solution,title={第\arabic{problemid}题解析},title after break={第\arabic{problemid}题解析（续）}]}{\end{tcolorbox}}
+
+\definecolor{CoverGold}{HTML}{B38B52}
+\definecolor{CoverPaper}{HTML}{F8F7F3}
+\definecolor{CoverInk}{HTML}{183748}
+\newif\ifBankWatermark
+\BankWatermarkfalse
+\AddToHook{shipout/background}{\ifBankWatermark
+  \put(0,0){\raisebox{-.5\paperheight}[0pt][0pt]{\makebox[\paperwidth][c]{\rotatebox{45}{\textcolor{black!7}{\sffamily\fontsize{34}{40}\selectfont 公众号：三千弱水杂谈}}}}}\fi}
+\newcommand{\BankFamily}[1]{\par\Needspace{7\baselineskip}\medskip\noindent{\small\sffamily\bfseries\color{BankGray}#1}\par\smallskip}
+\titleformat{\section}[hang]{\large\sffamily\bfseries\color{BankInk}}{\thesection}{.65em}{}
+\titlespacing*{\section}{0pt}{1.2\baselineskip}{.5\baselineskip}
+\setcounter{secnumdepth}{1}
+\setlength{\cftbeforechapskip}{9pt}
+\setlength{\cftbeforesecskip}{1.5pt}
+\setlength{\cftsecindent}{1.6em}
+\setlength{\cftsecnumwidth}{2.9em}
+\renewcommand{\cftchapfont}{\sffamily\bfseries\color{BankInk}}
+\renewcommand{\cftchappagefont}{\sffamily\bfseries\color{BankInk}}
+\renewcommand{\cftsecfont}{\small}
+\renewcommand{\cftsecpagefont}{\small}
+\newcommand{\ConicProblem}[5]{%
+  \typeout{BANKSOURCE:#1}%
+  \bankproblem{#2}{\label{conic:old:#1}\textbf{#3}\par\smallskip #4}{#1}%
+  \ifshowsolutions
+    \begin{bankanalysis}#5\end{bankanalysis}%
+  \fi}
+\AtEndDocument{%
+  \ifnum\value{problemid}=1000\relax\else
+    \PackageError{conic-bank}{Expected 1000 problems}{Check source index.}\fi
+  \ifshowsolutions
+    \ifnum\value{bankanalysisid}=1000\relax\else
+      \PackageError{conic-bank}{Expected 1000 analyses}{Check analysis index.}\fi
+  \else
+    \ifnum\value{bankanalysisid}=0\relax\else
+      \PackageError{conic-bank}{Unexpected analyses}{Check edition switch.}\fi
+  \fi}
+\begin{document}
+\hypersetup{pageanchor=false}
+\begin{titlepage}
+\thispagestyle{empty}
+\begin{tikzpicture}[remember picture,overlay]
+  \fill[CoverPaper] (current page.north west) rectangle (current page.south east);
+  \fill[CoverInk] (current page.north west) rectangle ([xshift=10mm]current page.south west);
+  \draw[CoverGold,line width=.9pt] ([xshift=26mm,yshift=-33mm]current page.north west) -- ++(25mm,0);
+  \node[anchor=north west,inner sep=0pt,text=CoverInk,font=\sffamily\zihao{2}] at ([xshift=26mm,yshift=-44mm]current page.north west) {高中数学};
+  \node[anchor=north west,inner sep=0pt,text=CoverInk,font=\sffamily\bfseries\zihao{0}] at ([xshift=26mm,yshift=-61mm]current page.north west) {圆锥曲线压轴};
+  \node[anchor=north west,inner sep=0pt,text=CoverInk,font=\bfseries\fontsize{74}{80}\selectfont] at ([xshift=25mm,yshift=-81mm]current page.north west) {1000{\zihao{1}\sffamily\hspace{.2em}题}};
+  \begin{scope}[shift={([xshift=8mm,yshift=-38mm]current page.center)},scale=1.12]
+    \draw[BankRule!38,line width=.4pt,->] (-6.2,0)--(6.2,0);
+    \draw[BankRule!38,line width=.4pt,->] (0,-4.0)--(0,4.0);
+    \draw[BankRule!45,densely dashed,line width=.4pt] (-4.7,-3.05)--(4.7,3.05) (-4.7,3.05)--(4.7,-3.05);
+    \draw[CoverInk,line width=1.05pt] (0,0) ellipse (3.6 and 2.1);
+    \draw[CoverGold,line width=.95pt,domain=-2.8:2.8,samples=100,variable=\t] plot ({.49*\t*\t-1.05},{\t});
+    \draw[BankRule,line width=.85pt,domain=-1.25:1.25,samples=100,variable=\t] plot ({2.1*cosh(\t)},{1.37*sinh(\t)});
+    \draw[BankRule,line width=.85pt,domain=-1.25:1.25,samples=100,variable=\t] plot ({-2.1*cosh(\t)},{1.37*sinh(\t)});
+    \fill[CoverGold] (-2.924,0) circle (1.7pt) (2.924,0) circle (1.7pt);
+  \end{scope}
+  \node[anchor=south west,inner sep=0pt,text=CoverInk,font=\sffamily\large] at ([xshift=26mm,yshift=24mm]current page.south west) {三千弱水杂谈};
+\end{tikzpicture}
+\null\vfill
+\end{titlepage}
+\BankWatermarktrue
+\hypersetup{pageanchor=true}
+\frontmatter
+\input{preface.tex}
+\setcounter{tocdepth}{1}
+\tableofcontents
+\mainmatter
+\input{thematic/index.tex}
+\end{document}

@@ -1,0 +1,61 @@
+\documentclass[UTF8,11pt,openany,fontset=fandol]{ctexbook}
+\usepackage[a4paper,margin=25mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{microtype}
+\usepackage[colorlinks=true,linkcolor=black]{hyperref}
+\allowdisplaybreaks[2]
+\title{黑马逆袭高分基础必刷66题——导数篇\\\large 审校重构稿（未完）}
+\author{刘秋龙（原文署名）}
+\date{}
+\begin{document}
+\maketitle
+\tableofcontents
+\chapter{导数基础66题}
+% 原分卷1--200，第3--108行及对应答案。
+\section{平均变化率、导数定义与切线}
+记非零增量为 $h$。平均变化率是差商；若 $f$ 在 $x_0$ 可导，则对任意固定实数 $u,v$，
+\[
+ \lim_{h\to0}\frac{f(x_0+uh)-f(x_0+vh)}h=(u-v)f'(x_0).
+\]
+证明：分别使用 $f(x_0+ch)=f(x_0)+chf'(x_0)+o(h)$，其中 $c=0$ 时差项为零。这避免将移动基点的差商未经说明地视为导数。
+\paragraph{第1题} $f(x)=x^2+x$，$f(1+h)-f(1)=3h+h^2$，差商为 $3+h$，选 C。
+\paragraph{第2题} $f(x)=x^2+2x$，$f(1+h)-f(1)=4h+h^2$，差商为 $4+h$，选 C。
+\paragraph{第3题} 已知 $f'(x_0)=-3$，取 $u=1,v=-2$，所求为 $3f'(x_0)=-9$，选 C。
+\paragraph{第4题} 已知 $f'(x_0)=a$，取 $u=1,v=-3$，分母为 $2h$，故极限为 $2a$，选 B。
+\paragraph{第5题} 与第4题数学题干及选项相同，仅来源标签不同；同解，选 B。保留原编号，不另计独立题。
+\paragraph{第6题} $-2f'(x_0)=2$，故 $f'(x_0)=-1$，选 B。
+\paragraph{第7题} 对称差商分母是 $h$ 而非 $2h$，故结果 $2f'(x_0)=-6$，选 B。
+\paragraph{第8题} 令 $u=2t$，差商等于 $2[f(1+u)-f(1)]/u$，极限为 $2f'(1)$，选 C。
+\paragraph{第9题} 由 $f(2)=3$，所求为 $f'(2)+1=3$，选 C。
+\paragraph{第10题} $-3f'(x_0)=1$，故 $f'(x_0)=-1/3$，选 C。
+\paragraph{第11题} 位移 $s(t)=t^4/4-3$，瞬时速度 $s'(t)=t^3$，在 $t=5$ 时为125，选 C。
+\paragraph{第12题} $s(t)=t^2+3/t$，$t>0$，速度 $s'(t)=2t-3/t^2$；$s'(2)=13/4$，选 D。
+\paragraph{第13题（待图）} 切线经过 $(5,6)$，还需确定图上另一点坐标，方能求斜率；不猜选项。
+\paragraph{第14题} $y=-2\sin x$，在 $\pi/3$ 处斜率 $-2\cos(\pi/3)=-1$。倾斜角属于 $[0,\pi)$，故为 $3\pi/4$。
+\paragraph{第15题} 切线 $y=-x+5$ 在横坐标5处纵坐标0，斜率 $-1$，故 $f(5)=0,f'(5)=-1$，选 D。
+\paragraph{第16题} $f(x)=\ln x+x^2/2+e^x$，$f'(x)=1/x+x+e^x$，故斜率为 $2+e$。
+\paragraph{第17题} $f(x)=x^2/4-3\ln x$，$x>0$。令 $f'(x)=x/2-3/x=1/2$，得 $(x-3)(x+2)=0$，舍负根，切点横坐标3。
+\paragraph{第18、19题（待图）} 需原曲线及切点图，暂不确认选项和答案。
+\paragraph{第20题} 两曲线斜率分别为 $2x,-3x^2$，相等时 $x(3x+2)=0$，故 $x=0$ 或 $-2/3$，选 C。
+\paragraph{第21题} 求导得 $f'(x)=2x+3f'(2)+1/x$，代入2得 $-2f'(2)=9/2$，故 $f'(2)=-9/4$。
+\paragraph{第22题} $f'(x)=2f'(1)+2x$，代入1得 $f'(1)=-2$，选 B。
+\paragraph{第23题} $f'(x)=6x+2f'(2)$，先取 $x=2$ 得 $f'(2)=-12$，再取 $x=5$ 得6，选 B。
+\paragraph{第24题} $(x\cos x-\sin x)'=-x\sin x$，选 B。
+\paragraph{第25题} 设 $P(x)=\prod_{j=1}^n(x+j)$，由 $(xP(x))'=P(x)+xP'(x)$ 得 $f'(0)=n!$。
+\paragraph{第26题} 定义域 $x\ne0$，商法则与积法则给出
+\[
+ f'(x)=\frac{e^x(x-1)}{x^2}+\sin x+x\cos x.
+\]
+选 B。
+\paragraph{第27题} $f(x)=(x-1)(x-2)(x-3)$，在 $x=1$ 仅乘积求导第一项不为零，故 $f'(1)=(-1)(-2)=2$。
+\paragraph{第28题（陕西）} $f'(0)=k(2k)(-3k)=-6k^3=6$，故 $k=-1$，选 B。
+\paragraph{第28题（江苏，原文重号）} $f=e^x+2x$，$f(0)=1,f'(0)=3$，切线 $y=3x+1$。
+\paragraph{第29题} $f=\ln(x+2)$，$f(-1)=0,f'(-1)=1$，切线 $y=x+1$。
+\paragraph{第30题} $f=x^2+e^x$，$f(0)=1,f'(0)=1$，切线 $y=x+1$。
+\paragraph{第31题} $f=x/(x+2)$，$f'=2/(x+2)^2$，在 $(-1,-1)$ 处切线 $y=2x+1$，选 C。
+\paragraph{第32题} $f=2\sin x+\cos x$，$f(\pi)=-1,f'(\pi)=-2$，切线 $2x+y-2\pi+1=0$，选 C。
+\paragraph{第33题} $f=3(x^2+x)e^x$，$f'=3(x^2+3x+1)e^x$，在原点处切线 $y=3x$。
+\paragraph{第34题} $f=x^3+3x^2$，设切点横坐标 $t$，过原点要求 $f(t)-tf'(t)=0$，即 $-t^2(2t+3)=0$。$t=0,-3/2$，分别得 $y=0,y=-9x/4$。不能漏掉原点之外的切点。
+\paragraph{第35题} 对 $f=\ln x$，$t>0$，过原点要求 $\ln t-t/t=0$，故 $t=e$，切线 $y=x/e$。
+\paragraph{第36题} $f=2x^3-3x$，切线纵截距 $f(t)-tf'(t)=-4t^3=32$，故 $t=-2$，切线为 $y=21x+32$。
+\end{document}

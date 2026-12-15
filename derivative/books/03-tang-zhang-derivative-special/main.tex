@@ -1,0 +1,30 @@
+\documentclass[UTF8,11pt,openany,fontset=fandol]{ctexbook}
+\usepackage[a4paper,margin=25mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{microtype}
+\usepackage[colorlinks=true,linkcolor=black]{hyperref}
+\allowdisplaybreaks[2]
+\setlength{\parindent}{2em}
+\title{高中数学新思路：导数专题（含增刊与参考答案）\\\large 审校重构稿（未完）}
+\author{原书：唐鑫、张羊利主编}
+\date{}
+\begin{document}
+\maketitle
+\tableofcontents
+\chapter{导数的工具}
+% 原分卷0201-0300，第749--837行；图1--6未核图。
+\section{常见六大基本函数模型}
+$F(x)=xe^x$ 的导数为 $(1+x)e^x$，在 $(-\infty,-1)$ 递减、$(-1,\infty)$ 递增，最小值 $-1/e$。由 $t\ln t=F(\ln t)$ 得 $t>0$ 时在 $t=1/e$ 取得最小值 $-1/e$。
+$G(x)=xe^{-x}$ 的导数为 $(1-x)e^{-x}$，在 $x=1$ 取得最大值 $1/e$。由 $(\ln t)/t=G(\ln t)$ 得其在 $(0,e)$ 递增、$(e,\infty)$ 递减，最大值 $1/e$。
+$H(x)=e^x/x$ 的定义域为 $x\ne0$，且
+\[
+ H'(x)=\frac{e^x(x-1)}{x^2}.
+\]
+在 $(-\infty,0),(0,1)$ 分别递减，在 $(1,\infty)$ 递增。仅正半轴最小值为 $e$，全域无最小值。$J(t)=t/\ln t=H(\ln t)$ 的定义域为 $t>0,t\ne1$，在 $(0,1),(1,e)$ 分别递减，在 $(e,\infty)$ 递增。仅在 $t>1$ 时最小值为 $e$；原文全域最小值表述应修正，因为 $t\to1^-$ 时 $J(t)\to-\infty$。
+\paragraph{原例1} $x_1e^{x_1}=e^3$，$x_2(\ln x_2-3)=e^6$。前式给出 $x_1>0$，后式给出 $u=\ln x_2-3>0$ 且 $ue^u=e^3$。由 $F$ 在正半轴单射得 $u=x_1$，故 $x_1x_2=e^6$。
+\paragraph{原例2} $\alpha e^\alpha=e^3$、$\beta(\ln\beta-1)=e^4$。令 $u=\ln\beta-1>0$，则 $ue^u=e^3$，故 $\alpha=u$，$\alpha\beta=e^4$。
+\paragraph{原例3} $x_1>0$ 且 $x_1(e^{x_1}-1)=e^2$；$x_2>e$ 且 $(x_2-e)(\ln x_2-1)=e^3$。令 $u=\ln(x_2/e)>0$，得 $u(e^u-1)=e^2$。因 $K(t)=t(e^t-1)$ 在正半轴导数 $e^t-1+te^t>0$，得 $x_1=u$，故 $x_1(x_2-e)/e^2=e$。
+\paragraph{原例4} 对所有 $x>0$，$e^{\lambda x}-(\ln x)/\lambda\ge0$，其中 $\lambda>0$。乘以 $\lambda x$，等价于 $F(\lambda x)\ge F(\ln x)$。若 $x\le1$ 自动成立；若 $x>1$，由严格递增性等价于 $\lambda x\ge\ln x$。因此 $\lambda\ge1/e$，且等号可取。
+\paragraph{原例5} 对所有 $x>0$，$2ae^{2x}-\ln x+\ln a\ge0$。定义域要求 $a>0$；乘以 $x/a$，得 $F(2x)\ge F(\ln(x/a))$。$x\le a$ 时自动成立，$x>a$ 时等价于 $2x\ge\ln(x/a)$。综合即 $a\ge xe^{-2x}$ 恒成立，其最大值为 $1/(2e)$，故所求最小值为 $1/(2e)$。
+\paragraph{原例6} $ae^a=e^3$、$b(\ln b-1)=e^4$。由原例2，$ab=e^4$。又 $a+\ln a=3$，函数 $x+\ln x$ 严格递增，比较 $2$ 与 $5/2$ 的函数值可得 $2<a<5/2$（利用 $2<e<3$ 及 $e^{1/2}<5/2$）。故 $(2/5)e^4<b<e^4/2$，且 $b/(e^2a)=e^2/a^2>1$，原题仅 D 正确。
+\end{document}

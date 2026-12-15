@@ -1,0 +1,41 @@
+\documentclass[UTF8,11pt,openany,fontset=fandol]{ctexbook}
+\usepackage[a4paper,margin=25mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{microtype}
+\usepackage[colorlinks=true,linkcolor=black]{hyperref}
+\allowdisplaybreaks[2]
+\title{复合函数的导数\\\large 审校重构稿（未完）}
+\author{原书：李辉编；封面另列邵贻萍，署名待原版核对}
+\date{}
+\begin{document}
+\maketitle
+\tableofcontents
+\chapter{复合函数}
+% 原分卷801--897第58--177行；原机构图未核。
+设 $g:D_g\to\mathbb R$、$f:D_f\to\mathbb R$，复合函数 $(f\circ g)(x)=f(g(x))$ 的自然定义域为
+\[
+ \{x\in D_g:g(x)\in D_f\}.
+\]
+若该集合为空，则不存在非空实定义域上的复合函数。不能要求内函数整个定义域都映入外函数定义域才允许讨论复合。
+\paragraph{例1} $f(u)=\sqrt u$、$g(x)=1-x^2$，得到 $\sqrt{1-x^2}$，定义域 $[-1,1]$。
+\paragraph{例2} $\ln(\sin x)$ 的定义域为 $\bigcup_{k\in\mathbb Z}(2k\pi,(2k+1)\pi)$。
+\paragraph{例3} 四个复合过程依次为：$x\mapsto1+2x^3\mapsto u^4$；$x\mapsto(ax+b)/(cx+d)\mapsto\ln u$，要求分母非零且商为正；$x\mapsto1+x^2\mapsto\sqrt u\mapsto\cos v$；$x\mapsto x/2\mapsto\arctan u\mapsto\ln v$，要求 $x>0$。
+\paragraph{例4} 设 $f(x)=1/(1+x^2)$、$\varphi(x)=\sqrt{1+x^2}$。则
+\[
+ f(\varphi(x))=\frac1{2+x^2},\qquad
+ \varphi(f(x))=\frac{\sqrt{x^4+2x^2+2}}{1+x^2}.
+\]
+两函数一般不同，复合运算不满足交换律。
+\section{练习一}
+\paragraph{第1题} 六个复合过程分别为：$1+x+x^2\mapsto u^{100}$；$1+x^2\mapsto1/u\mapsto\sqrt[3]v$；$\sin x\mapsto u^2\mapsto a^v$；$x^2\mapsto\cos u\mapsto\log_a v$（$a>0,a\ne1,\cos x^2>0$）；$1-x^2\mapsto\sqrt u\mapsto\arcsin v\mapsto w^2$（$|x|\le1$）；$x^2-1\mapsto\ln u\mapsto\sqrt v\mapsto\arccos w$（$0\le\ln(x^2-1)\le1$，即 $\sqrt2\le|x|\le\sqrt{e+1}$）。
+\paragraph{第2题} 对 $f(x)=1/(1+x^2)$，逐一代入得 $1/[1+(x^2+1)^2]$、$1/(1+t^4)$、$1/(1+\sin^2 y)$。
+\paragraph{第3题} $f(x)=x^2,\ \varphi(x)=2^x$，故 $f(\varphi(x))=2^{2x}$、$\varphi(f(x))=2^{x^2}$、$f(f(x))=x^4$。
+\chapter{复合函数的导数}
+% 原分卷801--897第179行起，先重构核心公式。
+\section{链式法则}
+若 $g$ 在 $x_0$ 可导，$f$ 在 $g(x_0)$ 可导，则
+\[
+ (f\circ g)'(x_0)=f'(g(x_0))g'(x_0).
+\]
+证明：令 $u_0=g(x_0)$、$k=g(x_0+h)-u_0$，则 $k=g'(x_0)h+o(h)$。可写 $f(u_0+k)-f(u_0)=f'(u_0)k+k\varepsilon(k)$，其中 $\varepsilon(k)\to0$ 且定义 $\varepsilon(0)=0$。除以 $h$ 并取极限即可；此法亦覆盖 $k=0$ 的情形，避免非法除零。例如 $(\sin2t)'=2\cos2t$。
+\end{document}

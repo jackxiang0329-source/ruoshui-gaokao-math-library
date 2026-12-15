@@ -1,0 +1,17 @@
+{
+  "sources": 11,
+  "original_files": 7222,
+  "unique_git_blobs": 7024,
+  "exact_duplicate_copies": 198,
+  "exact_duplicate_groups": 189,
+  "canonical_documents": 2271,
+  "published_exam_pdfs": 775,
+  "year_sections": 64,
+  "period_volumes": 0,
+  "year_index_volumes": 1,
+  "topic_sections": 7,
+  "topic_volumes": 1,
+  "removed_generated_markdown_pages": 71,
+  "source_branch": "full-source-archive",
+  "merge_rule": "Exact source trees are preserved on full-source-archive; historical merged Markdown lives on snapshot-before-lean-metadata-20261027"
+}
