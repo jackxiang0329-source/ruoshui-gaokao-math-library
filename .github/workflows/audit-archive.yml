@@ -1,21 +1,25 @@
-name: Offline archive QA
+name: Gaokao archive and publication QA
 on:
   push:
     paths:
-      - ".github/workflows/audit-archive.yml"
-      - ".gitmodules"
-      - "sources.json"
-      - "scripts/**"
-      - "tests/**"
-      - "index/**"
-      - "catalog/YEAR_INDEX.md"
-      - "catalog/stats.json"
-      - "catalog/README.md"
-      - "catalog/legacy_markdown_paths.csv"
-      - "catalog/QUESTION_DEDUP.md"
-      - "catalog/reviewed_problem_groups.csv"
-      - "metadata/**"
-      - "derivative/reviewed/**"
+      - '.github/workflows/audit-archive.yml'
+      - '.gitmodules'
+      - 'sources.json'
+      - 'scripts/**'
+      - 'tests/**'
+      - 'index/**'
+      - 'catalog/YEAR_INDEX.md'
+      - 'catalog/stats.json'
+      - 'catalog/README.md'
+      - 'catalog/legacy_markdown_paths.csv'
+      - 'catalog/QUESTION_DEDUP.md'
+      - 'catalog/reviewed_problem_groups.csv'
+      - 'metadata/**'
+      - 'derivative/reviewed/**'
+      - 'papers/**'
+      - 'topics/**'
+      - 'catalog/normalized_files.csv'
+      - 'scripts/check_published_names.py'
   pull_request:
   workflow_dispatch:
 permissions:
@@ -49,3 +53,11 @@ jobs:
         run: |
           python3 scripts/validate_question_index.py
           python3 scripts/validate_review_traceability.py
+  published-names:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          submodules: false
+          persist-credentials: false
+      - run: python3 scripts/check_published_names.py
